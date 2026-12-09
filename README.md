@@ -2,6 +2,8 @@
 
 复用作者 MicroGreen 开源框架，固定论文归档版本，在 Windows 完成软件复现。这个仓库当前保存已验证的原方法基线、运行环境、结果和第一次汇报 PPT，供小组后续合入微创新和第二次系统展示材料。
 
+公开仓库：[xmdhb/microgreen-course-project](https://github.com/xmdhb/microgreen-course-project)。已验收的原方法基线固定在标签 `baseline-v0-reproduction`。
+
 ## 来源与本组工作
 
 - 论文：*A Greener Edge: A Framework on Carbon-aware Edge ML System Design*，MobiSys 2026，DOI [10.1145/3745756.3809201](https://doi.org/10.1145/3745756.3809201)。
@@ -17,6 +19,8 @@
 已验证：Windows x64、Python 3.12.16。请准备 Python 3.12，克隆或下载后在仓库根目录执行：
 
 ```powershell
+git clone https://github.com/xmdhb/microgreen-course-project.git
+cd microgreen-course-project
 powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1
 powershell -NoProfile -ExecutionPolicy Bypass -File .\run.ps1 -Mode minimal
 ```
@@ -60,4 +64,4 @@ board/panel/regulator/switch 是制造项，capacitor 和 battery lifetime 字�
 
 - [第一次技术方案汇报 PPT](presentations/第一次技术方案汇报.pptx) 已收录并核对原件哈希。
 - 当前候选尚未收录微创新代码和第二次系统展示 PPT，后续在这个小组仓库合入；原方法基线保留为对照。
-- 最终提交需覆盖课件要求的代码、详细 README、依赖、一键脚本及两次 PPT。仓库名暂用 `microgreen-course-project`，本地候选未绑定远端。
+- 最终提交需覆盖课件要求的代码、详细 README、依赖、一键脚本及两次 PPT，后续材料统一在本仓库合入。
