@@ -1,0 +1,324 @@
+{
+  "size_inches": [
+    8.0,
+    5.5
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Total Carbon Emissions (kg CO₂e)",
+      "ylabel": "Monetary Cost ($)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        -5.0,
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0,
+        30.0
+      ],
+      "yticks": [
+        -50.0,
+        0.0,
+        50.0,
+        100.0,
+        150.0,
+        200.0,
+        250.0
+      ],
+      "xticklabels": [
+        "−5",
+        "0",
+        "5",
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "yticklabels": [
+        "−50",
+        "0",
+        "50",
+        "100",
+        "150",
+        "200",
+        "250"
+      ],
+      "lines": [],
+      "patches": [],
+      "collections": [
+        {
+          "type": "PathCollection",
+          "label": "esp32 (Solar)",
+          "offsets": [
+            [
+              8.031364566460974,
+              75.18124848685609
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32C6 (Solar)",
+          "offsets": [
+            [
+              4.136278737765023,
+              51.887034415249325
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32S3 (Solar)",
+          "offsets": [
+            [
+              3.1660262314716303,
+              46.35932046005397
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nf52840 (Solar)",
+          "offsets": [
+            [
+              5.346567627705474,
+              64.78567196898301
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nxprt1176+TPU (Solar)",
+          "offsets": [
+            [
+              1.4403015669314418,
+              81.99567401387672
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2040 (Solar)",
+          "offsets": [
+            [
+              1.4292433689500008,
+              12.132698969657165
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2350 (Solar)",
+          "offsets": [
+            [
+              0.7069874971234825,
+              9.02028503799176
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "stm32f411fe (Solar)",
+          "offsets": [
+            [
+              24.525685574265527,
+              210.48461176192828
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32 (Battery)",
+          "offsets": [
+            [
+              0.6180220702244472,
+              9.0590041088
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32C6 (Battery)",
+          "offsets": [
+            [
+              0.4215674975204471,
+              15.45539509504
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32S3 (Battery)",
+          "offsets": [
+            [
+              0.4432737603044471,
+              17.871409984
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nf52840 (Battery)",
+          "offsets": [
+            [
+              0.790349499072,
+              26.66078006528
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nxprt1176+TPU (Battery)",
+          "offsets": [
+            [
+              1.1900401236649543,
+              80.01084408537079
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2040 (Battery)",
+          "offsets": [
+            [
+              0.5181931563081515,
+              4.41390705664
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2350 (Battery)",
+          "offsets": [
+            [
+              0.4703559300483545,
+              7.07004524032
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "stm32f411fe (Battery)",
+          "offsets": [
+            [
+              1.7716777198077716,
+              20.3816274816
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32 (Hybrid)",
+          "offsets": [
+            [
+              8.031364566460974,
+              45.110870763975896
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32C6 (Hybrid)",
+          "offsets": [
+            [
+              4.136278737765023,
+              36.86325995000459
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32S3 (Hybrid)",
+          "offsets": [
+            [
+              3.1660262314716303,
+              35.35519120866523
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nf52840 (Hybrid)",
+          "offsets": [
+            [
+              5.346567627705474,
+              45.13055742189094
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nxprt1176+TPU (Hybrid)",
+          "offsets": [
+            [
+              1.4403015669314418,
+              80.99566335635016
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2040 (Hybrid)",
+          "offsets": [
+            [
+              1.4292433689500008,
+              8.124219226154757
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2350 (Hybrid)",
+          "offsets": [
+            [
+              0.7069874971234825,
+              8.019931242171458
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "stm32f411fe (Hybrid)",
+          "offsets": [
+            [
+              24.525685574265527,
+              117.43346778254988
+            ]
+          ]
+        }
+      ],
+      "texts": [],
+      "legend": [
+        "esp32 (Solar)",
+        "esp32C6 (Solar)",
+        "esp32S3 (Solar)",
+        "nf52840 (Solar)",
+        "nxprt1176+TPU (Solar)",
+        "rp2040 (Solar)",
+        "rp2350 (Solar)",
+        "stm32f411fe (Solar)",
+        "esp32 (Battery)",
+        "esp32C6 (Battery)",
+        "esp32S3 (Battery)",
+        "nf52840 (Battery)",
+        "nxprt1176+TPU (Battery)",
+        "rp2040 (Battery)",
+        "rp2350 (Battery)",
+        "stm32f411fe (Battery)",
+        "esp32 (Hybrid)",
+        "esp32C6 (Hybrid)",
+        "esp32S3 (Hybrid)",
+        "nf52840 (Hybrid)",
+        "nxprt1176+TPU (Hybrid)",
+        "rp2040 (Hybrid)",
+        "rp2350 (Hybrid)",
+        "stm32f411fe (Hybrid)"
+      ]
+    }
+  ]
+}

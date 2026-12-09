@@ -1,0 +1,2 @@
+C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\MicroGreen\framework\heterogeneousDeployment.py:102: RuntimeWarning: invalid value encountered in scalar multiply
+  irradiance_W_per_cm2 * SOLAR_PANEL_AREA_CM2 * solar_panel_efficiency

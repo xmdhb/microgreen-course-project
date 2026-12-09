@@ -1,0 +1,20 @@
+--- zenodo_v0/framework/hybrid.py
++++ MicroGreen/framework/hybrid.py
+@@ -151,7 +151,7 @@
+     )
+     for i, row in workload_df_hybrid.reset_index().iterrows():
+         total_height = row[components].sum()
+-        duty_cycle = row["battery duty cycle (%)"] + row["solar duty cycle (%)"]
++        duty_cycle = row["hybrid duty cycle (%)"]  # UI independent of other modes
+         area_cm2 = row["solar panel area capped (cm2)"]
+         caps = row.get("number of capacitors", None) * row.get("number of capacitor sets", 1) * 2 # we need to have two sets of capcitors to support "non-stop" inference, so we multiply by 2 to get the total number of capacitors used in the system.
+ 
+@@ -203,7 +203,7 @@
+     for i, row in workload_df_hybrid_reset.iterrows():
+         total_height = row[components].sum()
+         total_heights_list.append(total_height)
+-        duty_cycle = row["battery duty cycle (%)"] + row["solar duty cycle (%)"]
++        duty_cycle = row["hybrid duty cycle (%)"]  # UI independent of other modes
+         area_cm2 = row["solar panel area capped (cm2)"]
+         batteries_per_day = row["batteries needed over lifetime"] / (lifetime_years * 365)
+ 

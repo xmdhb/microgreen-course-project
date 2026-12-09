@@ -1,0 +1,26 @@
+{
+  "VOLTAGE": 3.3,
+  "CO2_PER_BATTERY_KG": 0.107,
+  "ENERGY_PER_BATTERY_J": 11250,
+  "kg_co2_per_joule": 9.511111111111112e-06,
+  "WIFI_CONNECTION_TIME_S": 8,
+  "LIFETIME_YEARS": 2,
+  "INFERENCES_PER_MINUTE": 10,
+  "BATCH_INTERVAL_MINUTES": 10,
+  "RESULT_BYTES": 4,
+  "inferences_per_batch": 100,
+  "batches_per_lifetime": 105120.0,
+  "csv_data": "device,metric,value,unit\nRP2040,BLE_transmission_current,36.475,mA\nRP2350,BLE_transmission_current,13.813,mA\nESP32,BLE_transmission_current,78.047,mA\nnRF52840,BLE_transmission_current,7.63,mA\nRP2040,idle_current,13.409,mA\nRP2350,idle_current,6.881,mA\nESP32,idle_current,46.593,mA\nnRF52840,idle_current,3.231,mA\nRP2040,BLE_throughput,57.8,kbps\nRP2350,BLE_throughput,58.0,kbps\nESP32,BLE_throughput,54.3,kbps\nnRF52840,BLE_throughput,58.1,kbps\n",
+  "device_map": {
+    "rp2040": "RP2040",
+    "rp2350": "RP2350",
+    "esp32": "ESP32",
+    "nf52840": "nRF52840"
+  },
+  "device_order": [
+    "RP2350",
+    "RP2040",
+    "ESP32",
+    "nRF52840"
+  ]
+}

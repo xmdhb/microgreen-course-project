@@ -1,0 +1,150 @@
+[
+  {
+    "figure": 3,
+    "label": "fig03",
+    "exit_code": 0,
+    "settings": {
+      "input": "database/board_carbon.csv",
+      "metric": "component mass-normalized carbon fractions"
+    }
+  },
+  {
+    "figure": 5,
+    "label": "fig05",
+    "exit_code": 0,
+    "settings": {
+      "input": "database/profiling_results.csv",
+      "units": "ms and mJ per inference"
+    }
+  },
+  {
+    "figure": 6,
+    "label": "fig06",
+    "exit_code": 0,
+    "settings": {
+      "workloads": [
+        "kws-s",
+        "kws-l",
+        "ppd-s",
+        "ppd-l"
+      ],
+      "lifetime_years": 1,
+      "power_mode": "hybrid",
+      "irradiance_uW_cm2": [
+        200,
+        10000,
+        40000
+      ],
+      "area_cap_cm2": 611,
+      "IPS_grids": "kws: arange(0.1,15,0.01); ppd-s: arange(0.1,15,0.1); ppd-l: arange(0.1,30,0.1)"
+    }
+  },
+  {
+    "figure": 7,
+    "label": "fig07",
+    "exit_code": 0,
+    "settings": {
+      "workloads": [
+        "kws-s",
+        "kws-l",
+        "ppd-s",
+        "ppd-l"
+      ],
+      "IPS_grids": "same as fig06",
+      "rank_basis": "mJ per inference times IPS, latency filter"
+    }
+  },
+  {
+    "figure": 8,
+    "label": "fig08",
+    "exit_code": 0,
+    "settings": {
+      "workload": "kws-l",
+      "ips": 1,
+      "lifetime_years": 1,
+      "power_mode": "solar only",
+      "irradiance_uW_cm2": [
+        50,
+        60000
+      ],
+      "curve": "arange(10,90000,10)",
+      "area_cap_cm2": null
+    }
+  },
+  {
+    "figure": 9,
+    "label": "fig09",
+    "exit_code": 0,
+    "settings": {
+      "workload": "kws-s",
+      "ips": [
+        0.1,
+        10
+      ],
+      "lifetime_years": 5,
+      "power_mode": "AA battery only"
+    }
+  },
+  {
+    "figure": 10,
+    "label": "fig10",
+    "exit_code": 0,
+    "settings": {
+      "workload": "ppd-s",
+      "ips": 0.16666666666666666,
+      "lifetime_years": 2,
+      "power_mode": "AA energy/carbon conversion",
+      "network": "BLE",
+      "batch_minutes": 10,
+      "result_bytes": 4,
+      "raw_bytes": 9216
+    }
+  },
+  {
+    "figure": 11,
+    "label": "fig11",
+    "exit_code": 0,
+    "settings": {
+      "workload": "kws-l",
+      "ips": 6,
+      "native_analysis_horizon_years": 5,
+      "plotted_years": "arange(0,3,0.005)",
+      "irradiance_uW_cm2": 400,
+      "area_cap_cm2": 275
+    }
+  },
+  {
+    "figure": 14,
+    "label": "fig14_simulate",
+    "exit_code": 0,
+    "settings": {
+      "ips": 6,
+      "simulation_seconds": 86400,
+      "visitor_traces": "three archived pickle files",
+      "solar_peak_uW_cm2": [
+        5000,
+        10000,
+        50000
+      ],
+      "panel_cm2": [
+        0,
+        74.58,
+        304,
+        611,
+        "average-energy-sized solar"
+      ],
+      "hardware": "Coral, image capture + PPD + visitor-triggered YOLO + hourly LoRa"
+    }
+  },
+  {
+    "figure": 14,
+    "label": "fig14_plot",
+    "exit_code": 0,
+    "settings": {
+      "deployment_months": 48,
+      "days_per_month": 30,
+      "homogeneous_definition": "3 * max(location carbon), per strategy",
+      "heterogeneous_definition": "sum over locations of minimum candidate carbon"
+    }
+  }
+]

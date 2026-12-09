@@ -1,0 +1,28 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig11",
+    "framework/main.py",
+    "--workload",
+    "kws-l",
+    "--lifetime-plot"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:22:11.164098+00:00",
+  "finished_utc": "2026-12-09T03:22:15.405622+00:00",
+  "elapsed_seconds": 4.241723499959335,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 11,
+    "settings": {
+      "workload": "kws-l",
+      "ips": 6,
+      "native_analysis_horizon_years": 5,
+      "plotted_years": "arange(0,3,0.005)",
+      "irradiance_uW_cm2": 400,
+      "area_cap_cm2": 275
+    }
+  }
+}

@@ -1,0 +1,478 @@
+{
+  "size_inches": [
+    3.5,
+    2.0
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "Embodied Carbon (kg CO2e)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2
+      ],
+      "yticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "xticklabels": [
+        "ESP32-S3",
+        "RP2350",
+        "NXP RT1176\n  +TPU"
+      ],
+      "yticklabels": [
+        "0",
+        "0",
+        "1",
+        "1"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.3228468867044471
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.4476442915203545
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 1.183281586893209
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.3228468867044471,
+          "width": 0.8,
+          "height": 1.8918866879999998
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.4476442915203545,
+          "width": 0.8,
+          "height": 0.12867528960000002
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 1.183281586893209,
+          "width": 0.8,
+          "height": 0.10099246422316799
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "0.010",
+          "position": [
+            0,
+            2.2247335747044468
+          ]
+        },
+        {
+          "text": "0.001",
+          "position": [
+            1,
+            0.5863195811203545
+          ]
+        },
+        {
+          "text": "0.001",
+          "position": [
+            2,
+            1.2942740511163768
+          ]
+        },
+        {
+          "text": "IPS\n0.1",
+          "position": [
+            0.35,
+            0.95
+          ]
+        }
+      ],
+      "legend": [
+        "board",
+        "battery"
+      ]
+    },
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2
+      ],
+      "yticks": [
+        0.0,
+        50.0,
+        100.0,
+        150.0,
+        200.0,
+        250.0
+      ],
+      "xticklabels": [
+        "ESP32-S3",
+        "RP2350",
+        "NXP RT1176\n  +TPU"
+      ],
+      "yticklabels": [
+        "0",
+        "50",
+        "100",
+        "150",
+        "200",
+        "250"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.3228468867044471
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.4476442915203545
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 1.183281586893209
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.3228468867044471,
+          "width": 0.8,
+          "height": 189.18866880000002
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.4476442915203545,
+          "width": 0.8,
+          "height": 12.867528959999998
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 1.183281586893209,
+          "width": 0.8,
+          "height": 10.0992464223168
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "0.969",
+          "position": [
+            0,
+            189.52151568670445
+          ]
+        },
+        {
+          "text": "0.066",
+          "position": [
+            1,
+            13.325173251520352
+          ]
+        },
+        {
+          "text": "0.052",
+          "position": [
+            2,
+            11.292528009210008
+          ]
+        },
+        {
+          "text": "IPS\n10",
+          "position": [
+            0.6,
+            0.95
+          ]
+        }
+      ],
+      "legend": [
+        "board embodied carbon (kg CO2e)",
+        "battery carbon over lifetime (kg CO2e)"
+      ]
+    },
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "Monetary Cost ($)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2
+      ],
+      "yticks": [
+        0.0,
+        25.0,
+        50.0,
+        75.0,
+        100.0,
+        125.0
+      ],
+      "xticklabels": [
+        "ESP32-S3",
+        "RP2350",
+        "NXP RT1176\n  +TPU"
+      ],
+      "yticklabels": [
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "100"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 17.5
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 7.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 79.99
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 17.5,
+          "width": 0.8,
+          "height": 5.834790720000001
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 7.0,
+          "width": 0.8,
+          "height": 0.39684902400000155
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 79.99,
+          "width": 0.8,
+          "height": 0.31147208592192044
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "",
+          "position": [
+            0,
+            23.344790720000002
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            1,
+            7.406849024
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            2,
+            80.31147208592192
+          ]
+        },
+        {
+          "text": "IPS\n0.1",
+          "position": [
+            0.1,
+            0.95
+          ]
+        }
+      ],
+      "legend": [
+        "board cost ($)",
+        "battery cost ($)"
+      ]
+    },
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2
+      ],
+      "yticks": [
+        0.0,
+        200.0,
+        400.0,
+        600.0,
+        800.0
+      ],
+      "xticklabels": [
+        "ESP32-S3",
+        "RP2350",
+        "NXP RT1176\n  +TPU"
+      ],
+      "yticklabels": [
+        "0",
+        "200",
+        "400",
+        "600",
+        "800"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 17.5
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 7.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 79.99
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 17.5,
+          "width": 0.8,
+          "height": 583.4790720000001
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 7.0,
+          "width": 0.8,
+          "height": 39.684902400000006
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 79.99,
+          "width": 0.8,
+          "height": 31.147208592191987
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "",
+          "position": [
+            0,
+            600.9890720000001
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            1,
+            46.694902400000004
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            2,
+            111.14720859219199
+          ]
+        },
+        {
+          "text": "IPS\n10",
+          "position": [
+            0.6,
+            0.95
+          ]
+        }
+      ],
+      "legend": [
+        "board cost ($)",
+        "battery cost ($)"
+      ]
+    }
+  ]
+}

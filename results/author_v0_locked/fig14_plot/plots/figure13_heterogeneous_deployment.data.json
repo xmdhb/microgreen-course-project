@@ -1,0 +1,473 @@
+{
+  "size_inches": [
+    3.5,
+    3.0
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Total Carbon Footprint (kg CO$_2$e)",
+      "ylabel": "",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0.0,
+        20.0,
+        40.0,
+        60.0,
+        80.0,
+        100.0
+      ],
+      "yticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "xticklabels": [
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "100"
+      ],
+      "yticklabels": [
+        "Battery Only",
+        "Hybrid (S Panel)",
+        "Hybrid (M Panel)",
+        "Hybrid (L Panel)",
+        "Solar Only",
+        "Heterogeneous"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0,
+          "y": -0.4,
+          "width": 69.4089087500837,
+          "height": 0.8
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0,
+          "y": 0.6,
+          "width": 50.41560843808984,
+          "height": 0.8
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0,
+          "y": 1.6,
+          "width": 51.145708332812326,
+          "height": 0.8
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0,
+          "y": 2.6,
+          "width": 52.12269668465568,
+          "height": 0.8
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0,
+          "y": 3.6,
+          "width": 53.28938699410213,
+          "height": 0.8
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0,
+          "y": 4.6,
+          "width": 26.356379500895365,
+          "height": 0.8
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "69.4",
+          "position": [
+            70.10299783758454,
+            0
+          ]
+        },
+        {
+          "text": "50.4",
+          "position": [
+            50.91976452247074,
+            1
+          ]
+        },
+        {
+          "text": "51.1",
+          "position": [
+            51.65716541614045,
+            2
+          ]
+        },
+        {
+          "text": "52.1",
+          "position": [
+            52.643923651502234,
+            3
+          ]
+        },
+        {
+          "text": "53.3",
+          "position": [
+            53.82228086404315,
+            4
+          ]
+        },
+        {
+          "text": "26.4",
+          "position": [
+            26.619943295904317,
+            5
+          ]
+        }
+      ],
+      "legend": []
+    },
+    {
+      "title": "Columbus Circle\nSolar Harvesting Only",
+      "xlabel": "",
+      "ylabel": "",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [],
+      "yticks": [],
+      "xticklabels": [],
+      "yticklabels": [],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 90.0,
+          "theta2": 318.88397216796875,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 318.88397216796875,
+          "theta2": 439.6658020019531,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 439.6658020019531,
+          "theta2": 449.57354736328125,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 449.57354736328125,
+          "theta2": 450.0,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "",
+          "position": [
+            -2.5035468895303175,
+            -1.1378721245918064
+          ]
+        },
+        {
+          "text": "64%",
+          "position": [
+            -1.6386852367834803,
+            -0.744789027005546
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            2.5958503347820567,
+            0.9077780782833897
+          ]
+        },
+        {
+          "text": "34%",
+          "position": [
+            1.6991020373118915,
+            0.5941820148764004
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.2578557737399952,
+            2.737884292651709
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.168778324629815,
+            1.7920697188265728
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.010232449783464768,
+            2.7499809630198224
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.006697603494631484,
+            1.7999875394311562
+          ]
+        }
+      ],
+      "legend": []
+    },
+    {
+      "title": "E 72nd St\nBattery Only",
+      "xlabel": "",
+      "ylabel": "",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [],
+      "yticks": [],
+      "xticklabels": [],
+      "yticklabels": [],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 90.0,
+          "theta2": 116.72181701660156,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 116.72181701660156,
+          "theta2": 310.9562683105469,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 310.9562683105469,
+          "theta2": 450.0,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "",
+          "position": [
+            -0.6354815346666998,
+            2.6755678311524185
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            -0.41595154996365796,
+            1.7512807622088555
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            -2.284163924394564,
+            -1.5313703557580136
+          ]
+        },
+        {
+          "text": "54%",
+          "position": [
+            -1.495089114149169,
+            -1.0023515055870633
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            2.5762156616214558,
+            0.9620877635727028
+          ]
+        },
+        {
+          "text": "39%",
+          "position": [
+            1.6862502512431345,
+            0.6297301725203145
+          ]
+        }
+      ],
+      "legend": []
+    },
+    {
+      "title": "Central Park North\nSolar Harvesting Only",
+      "xlabel": "",
+      "ylabel": "",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [],
+      "yticks": [],
+      "xticklabels": [],
+      "yticklabels": [],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 90.0,
+          "theta2": 370.42352294921875,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 370.42352294921875,
+          "theta2": 443.7279968261719,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 443.7279968261719,
+          "theta2": 449.7411804199219,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "type": "Wedge",
+          "label": "",
+          "theta1": 449.7411804199219,
+          "theta2": 450.0,
+          "r": 2.5,
+          "center": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "",
+          "position": [
+            -1.759867549466237,
+            -2.1131413129120595
+          ]
+        },
+        {
+          "text": "78%",
+          "position": [
+            -1.1519133051051733,
+            -1.3831470411788023
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            1.8728338750099314,
+            2.013701387151353
+          ]
+        },
+        {
+          "text": "20%",
+          "position": [
+            1.2258549000065004,
+            1.3180590897717948
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.15664369943045248,
+            2.7455350574029724
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.10253042144538706,
+            1.797077492118309
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.006212015612632231,
+            2.749992983784146
+          ]
+        },
+        {
+          "text": "",
+          "position": [
+            0.0040660465828138235,
+            1.7999954075678044
+          ]
+        }
+      ],
+      "legend": []
+    }
+  ]
+}

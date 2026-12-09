@@ -1,0 +1,1363 @@
+{
+  "runs": [
+    {
+      "figure": 3,
+      "label": "fig03",
+      "started_utc": "2026-12-09T03:20:54.752260+00:00",
+      "finished_utc": "2026-12-09T03:20:57.237848+00:00",
+      "elapsed_seconds": 2.4853980999905616,
+      "exit_code": 0
+    },
+    {
+      "figure": 5,
+      "label": "fig05",
+      "started_utc": "2026-12-09T03:20:57.238855+00:00",
+      "finished_utc": "2026-12-09T03:21:00.406317+00:00",
+      "elapsed_seconds": 3.167822799878195,
+      "exit_code": 0
+    },
+    {
+      "figure": 6,
+      "label": "fig06",
+      "started_utc": "2026-12-09T03:21:00.408826+00:00",
+      "finished_utc": "2026-12-09T03:21:57.358014+00:00",
+      "elapsed_seconds": 56.94902659999207,
+      "exit_code": 0
+    },
+    {
+      "figure": 7,
+      "label": "fig07",
+      "started_utc": "2026-12-09T03:21:57.366450+00:00",
+      "finished_utc": "2026-12-09T03:22:00.360954+00:00",
+      "elapsed_seconds": 2.994854499818757,
+      "exit_code": 0
+    },
+    {
+      "figure": 8,
+      "label": "fig08",
+      "started_utc": "2026-12-09T03:22:00.363166+00:00",
+      "finished_utc": "2026-12-09T03:22:05.146339+00:00",
+      "elapsed_seconds": 4.783224899787456,
+      "exit_code": 0
+    },
+    {
+      "figure": 9,
+      "label": "fig09",
+      "started_utc": "2026-12-09T03:22:05.147844+00:00",
+      "finished_utc": "2026-12-09T03:22:08.981952+00:00",
+      "elapsed_seconds": 3.8346496000885963,
+      "exit_code": 0
+    },
+    {
+      "figure": 10,
+      "label": "fig10",
+      "started_utc": "2026-12-09T03:22:08.982952+00:00",
+      "finished_utc": "2026-12-09T03:22:11.163099+00:00",
+      "elapsed_seconds": 2.1795306999702007,
+      "exit_code": 0
+    },
+    {
+      "figure": 11,
+      "label": "fig11",
+      "started_utc": "2026-12-09T03:22:11.164098+00:00",
+      "finished_utc": "2026-12-09T03:22:15.405622+00:00",
+      "elapsed_seconds": 4.241723499959335,
+      "exit_code": 0
+    },
+    {
+      "figure": 14,
+      "label": "fig14_simulate",
+      "started_utc": "2026-12-09T03:22:15.407627+00:00",
+      "finished_utc": "2026-12-09T03:25:03.841829+00:00",
+      "elapsed_seconds": 168.43493079999462,
+      "exit_code": 0
+    },
+    {
+      "figure": 14,
+      "label": "fig14_plot",
+      "started_utc": "2026-12-09T03:25:03.842830+00:00",
+      "finished_utc": "2026-12-09T03:25:07.323427+00:00",
+      "elapsed_seconds": 3.4804909001104534,
+      "exit_code": 0
+    }
+  ],
+  "fig03": [
+    {
+      "index": "Coral Dev\nMicro",
+      "rerun_IC_percent": 77.60760258058639,
+      "paper_label_percent": 77.6,
+      "difference_percentage_points": 0.007602580586393515
+    },
+    {
+      "index": "ESP32",
+      "rerun_IC_percent": 53.81715714632279,
+      "paper_label_percent": 53.8,
+      "difference_percentage_points": 0.01715714632279486
+    },
+    {
+      "index": "ESP32-C6",
+      "rerun_IC_percent": 49.85131486294117,
+      "paper_label_percent": 49.9,
+      "difference_percentage_points": -0.04868513705882549
+    },
+    {
+      "index": "ESP32-S3",
+      "rerun_IC_percent": 62.29551280342186,
+      "paper_label_percent": 62.3,
+      "difference_percentage_points": -0.004487196578139674
+    },
+    {
+      "index": "nRF  \n52840",
+      "rerun_IC_percent": 50.17223483249877,
+      "paper_label_percent": 50.2,
+      "difference_percentage_points": -0.02776516750122937
+    },
+    {
+      "index": "RP2040",
+      "rerun_IC_percent": 61.40974215811974,
+      "paper_label_percent": 49.7,
+      "difference_percentage_points": 11.709742158119738
+    },
+    {
+      "index": "RP2350",
+      "rerun_IC_percent": 57.803350839356185,
+      "paper_label_percent": 47.6,
+      "difference_percentage_points": 10.203350839356183
+    },
+    {
+      "index": "STM32\nF411FE",
+      "rerun_IC_percent": 42.12703460765477,
+      "paper_label_percent": 42.1,
+      "difference_percentage_points": 0.027034607654769616
+    }
+  ],
+  "fig05": {
+    "rows": 36,
+    "workload_counts": {
+      "kws-l": 8,
+      "kws-s": 8,
+      "pd-MobileNetV2": 2,
+      "pd-YOLOv8": 2,
+      "ppd-l": 8,
+      "ppd-s": 8
+    },
+    "kws_l_energy_efficiency_ratio_to_tpu_min": 3.360437221108009,
+    "max": 186.22201034721758,
+    "paper_ratio_range": [
+      3.38,
+      186.6
+    ]
+  },
+  "fig06_at_1ips": [
+    {
+      "workload": "kws-s",
+      "light": "Dim",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "rp2350",
+        "rp2040",
+        "nxprt1176+TPU",
+        "nf52840",
+        "esp32C6",
+        "esp32S3",
+        "esp32",
+        "stm32f411fe"
+      ],
+      "carbon_kgCO2e": [
+        0.9362688092615136,
+        1.5824373304697714,
+        1.5942157232522696,
+        4.17598903902972,
+        4.345434386210459,
+        6.5299683999608025,
+        8.007921944748771,
+        13.867831046701712
+      ]
+    },
+    {
+      "workload": "kws-s",
+      "light": "Medium",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "rp2040",
+        "rp2350",
+        "nf52840",
+        "esp32C6",
+        "nxprt1176+TPU",
+        "esp32S3",
+        "esp32",
+        "stm32f411fe"
+      ],
+      "carbon_kgCO2e": [
+        0.534915330469772,
+        0.5831160092615136,
+        0.6267622390297215,
+        0.9826623862104604,
+        1.31703918352827,
+        1.337634399960805,
+        1.584903944748774,
+        3.095600629296273
+      ]
+    },
+    {
+      "workload": "kws-s",
+      "light": "Bright",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "rp2040",
+        "nf52840",
+        "rp2350",
+        "esp32C6",
+        "esp32S3",
+        "nxprt1176+TPU",
+        "esp32",
+        "stm32f411fe"
+      ],
+      "carbon_kgCO2e": [
+        0.518881830469772,
+        0.5724373390297216,
+        0.5777106092615136,
+        0.9311913862104604,
+        1.2581598999608048,
+        1.3127966854712698,
+        1.4865924447487742,
+        2.9244737292962726
+      ]
+    },
+    {
+      "workload": "kws-l",
+      "light": "Dim",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "nxprt1176+TPU",
+        "rp2350",
+        "esp32S3",
+        "rp2040",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        1.7846465234341362,
+        2.170483658246413,
+        10.22424722285414,
+        10.401862775138325,
+        13.587396896379396,
+        24.61227529579541
+      ]
+    },
+    {
+      "workload": "kws-l",
+      "light": "Medium",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "rp2350",
+        "rp2040",
+        "nxprt1176+TPU",
+        "esp32S3",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        0.6121660582464136,
+        1.1935475751383302,
+        1.3209218657581363,
+        1.9613772228541468,
+        2.7212569591815656,
+        5.507110622612006
+      ]
+    },
+    {
+      "workload": "kws-l",
+      "light": "Bright",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "rp2350",
+        "rp2040",
+        "nxprt1176+TPU",
+        "esp32S3",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        0.5883142582464136,
+        1.0526039751383305,
+        1.3138240393651366,
+        1.8349047228541469,
+        2.5491598591815654,
+        5.146498622612007
+      ]
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Dim",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "esp32S3",
+        "rp2040",
+        "esp32C6",
+        "nxprt1176",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        6.021889259925034,
+        13.15751028259227,
+        25.06415448589205,
+        27.10334283527045,
+        29.530688878673228,
+        47.71174915725912
+      ]
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Medium",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "esp32S3",
+        "rp2040",
+        "nxprt1176",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        0.857955659925034,
+        2.484914326940627,
+        3.3024918575601943,
+        6.114968100962016,
+        6.77223409809682,
+        13.797775444142198
+      ]
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Bright",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "esp32S3",
+        "rp2040",
+        "nxprt1176",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        0.7789158599250341,
+        2.3174540269406267,
+        2.8826409575601946,
+        5.665571503865016,
+        6.37481749809682,
+        13.051949944142198
+      ]
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Dim",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "nxprt1176+TPU",
+        "esp32S3",
+        "rp2040",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        6.296129244202757,
+        12.636630724907093,
+        13.798240007749529,
+        25.863833318916345,
+        28.846162732106645,
+        51.59840835929739
+      ]
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Medium",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "esp32S3",
+        "nxprt1176+TPU",
+        "rp2040",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        0.9922516442027582,
+        2.6552487824903475,
+        2.836117056143093,
+        3.41758531096302,
+        7.384826217065384,
+        15.457688272408138
+      ]
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Bright",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "esp32S3",
+        "nxprt1176+TPU",
+        "rp2040",
+        "esp32C6",
+        "esp32"
+      ],
+      "carbon_kgCO2e": [
+        0.9110698442027582,
+        2.477380882490347,
+        2.686109193866093,
+        2.98135441096302,
+        6.9576610170653845,
+        14.645813572408136
+      ]
+    }
+  ],
+  "fig06_winner_segments": [
+    {
+      "workload": "kws-s",
+      "light": "Dim",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 9.459999999999996,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Dim",
+      "ips_from_inclusive": 9.469999999999995,
+      "ips_through_inclusive": 14.989999999999991,
+      "winner": "nxprt1176+TPU"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Medium",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 0.17999999999999997,
+      "winner": "nf52840"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Medium",
+      "ips_from_inclusive": 0.18999999999999995,
+      "ips_through_inclusive": 4.109999999999998,
+      "winner": "rp2040"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Medium",
+      "ips_from_inclusive": 4.119999999999997,
+      "ips_through_inclusive": 14.989999999999991,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Bright",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 0.2699999999999999,
+      "winner": "nf52840"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Bright",
+      "ips_from_inclusive": 0.2799999999999999,
+      "ips_through_inclusive": 13.179999999999993,
+      "winner": "rp2040"
+    },
+    {
+      "workload": "kws-s",
+      "light": "Bright",
+      "ips_from_inclusive": 13.189999999999992,
+      "ips_through_inclusive": 14.989999999999991,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "kws-l",
+      "light": "Dim",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 0.6499999999999997,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "kws-l",
+      "light": "Dim",
+      "ips_from_inclusive": 0.6599999999999997,
+      "ips_through_inclusive": 14.989999999999991,
+      "winner": "nxprt1176+TPU"
+    },
+    {
+      "workload": "kws-l",
+      "light": "Medium",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 14.989999999999991,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "kws-l",
+      "light": "Bright",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 14.989999999999991,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Dim",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 5.2,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Dim",
+      "ips_from_inclusive": 5.3,
+      "ips_through_inclusive": 12.9,
+      "winner": "esp32S3"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Dim",
+      "ips_from_inclusive": 13.0,
+      "ips_through_inclusive": 14.9,
+      "winner": "no_latency_feasible_device"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Medium",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 5.2,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Medium",
+      "ips_from_inclusive": 5.3,
+      "ips_through_inclusive": 12.9,
+      "winner": "esp32S3"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Medium",
+      "ips_from_inclusive": 13.0,
+      "ips_through_inclusive": 14.9,
+      "winner": "no_latency_feasible_device"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Bright",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 5.2,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Bright",
+      "ips_from_inclusive": 5.3,
+      "ips_through_inclusive": 12.9,
+      "winner": "esp32S3"
+    },
+    {
+      "workload": "ppd-s",
+      "light": "Bright",
+      "ips_from_inclusive": 13.0,
+      "ips_through_inclusive": 14.9,
+      "winner": "no_latency_feasible_device"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Dim",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 5.0,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Dim",
+      "ips_from_inclusive": 5.1,
+      "ips_through_inclusive": 29.200000000000003,
+      "winner": "nxprt1176+TPU"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Dim",
+      "ips_from_inclusive": 29.300000000000004,
+      "ips_through_inclusive": 29.900000000000002,
+      "winner": "no_latency_feasible_device"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Medium",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 5.0,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Medium",
+      "ips_from_inclusive": 5.1,
+      "ips_through_inclusive": 29.200000000000003,
+      "winner": "nxprt1176+TPU"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Medium",
+      "ips_from_inclusive": 29.300000000000004,
+      "ips_through_inclusive": 29.900000000000002,
+      "winner": "no_latency_feasible_device"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Bright",
+      "ips_from_inclusive": 0.1,
+      "ips_through_inclusive": 5.0,
+      "winner": "rp2350"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Bright",
+      "ips_from_inclusive": 5.1,
+      "ips_through_inclusive": 29.200000000000003,
+      "winner": "nxprt1176+TPU"
+    },
+    {
+      "workload": "ppd-l",
+      "light": "Bright",
+      "ips_from_inclusive": 29.300000000000004,
+      "ips_through_inclusive": 29.900000000000002,
+      "winner": "no_latency_feasible_device"
+    }
+  ],
+  "fig07_at_1ips": [
+    {
+      "workload": "kws-s",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "nxprt1176+TPU",
+        "rp2350",
+        "rp2040",
+        "esp32C6",
+        "nf52840",
+        "esp32S3",
+        "esp32",
+        "stm32f411fe"
+      ],
+      "ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0
+      ]
+    },
+    {
+      "workload": "kws-l",
+      "actual_ips": 0.9999999999999996,
+      "order": [
+        "nxprt1176+TPU",
+        "rp2350",
+        "esp32S3",
+        "rp2040",
+        "esp32C6",
+        "esp32"
+      ],
+      "ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ]
+    },
+    {
+      "workload": "ppd-s",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "esp32S3",
+        "esp32C6",
+        "rp2040",
+        "nxprt1176",
+        "esp32"
+      ],
+      "ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ]
+    },
+    {
+      "workload": "ppd-l",
+      "actual_ips": 1.0,
+      "order": [
+        "rp2350",
+        "nxprt1176+TPU",
+        "esp32S3",
+        "esp32C6",
+        "rp2040",
+        "esp32"
+      ],
+      "ranks": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ]
+    }
+  ],
+  "fig08": [
+    {
+      "light": "indoor",
+      "irradiance_uW_cm2": 50,
+      "device": "nxprt1176+TPU",
+      "total_carbon_kgCO2e": 3.204211802034136,
+      "solar_panel_cm2": 112.66391099999998,
+      "cost_USD": 93.26047293267236
+    },
+    {
+      "light": "indoor",
+      "irradiance_uW_cm2": 50,
+      "device": "rp2350",
+      "total_carbon_kgCO2e": 6.940843658246414,
+      "solar_panel_cm2": 378.6,
+      "cost_USD": 46.99550379917604
+    },
+    {
+      "light": "indoor",
+      "irradiance_uW_cm2": 50,
+      "device": "esp32S3",
+      "total_carbon_kgCO2e": 35.51874722285415,
+      "solar_panel_cm2": 2007.5,
+      "cost_USD": 247.89454600539776
+    },
+    {
+      "light": "indoor",
+      "irradiance_uW_cm2": 50,
+      "device": "rp2040",
+      "total_carbon_kgCO2e": 38.59058277513832,
+      "solar_panel_cm2": 2237.2,
+      "cost_USD": 237.8038969657164
+    },
+    {
+      "light": "indoor",
+      "irradiance_uW_cm2": 50,
+      "device": "esp32C6",
+      "total_carbon_kgCO2e": 48.38435415918156,
+      "solar_panel_cm2": 2731.7,
+      "cost_USD": 329.91494152493243
+    },
+    {
+      "light": "indoor",
+      "irradiance_uW_cm2": 50,
+      "device": "esp32",
+      "total_carbon_kgCO2e": 101.189494622612,
+      "solar_panel_cm2": 5724.0,
+      "cost_USD": 661.6548486856094
+    },
+    {
+      "light": "outdoor",
+      "irradiance_uW_cm2": 60000,
+      "device": "rp2350",
+      "total_carbon_kgCO2e": 0.5856640582464137,
+      "solar_panel_cm2": 0.3155,
+      "cost_USD": 9.167053799176037
+    },
+    {
+      "light": "outdoor",
+      "irradiance_uW_cm2": 60000,
+      "device": "rp2040",
+      "total_carbon_kgCO2e": 1.0369435751383305,
+      "solar_panel_cm2": 1.8643333333333332,
+      "cost_USD": 14.270330299049734
+    },
+    {
+      "light": "outdoor",
+      "irradiance_uW_cm2": 60000,
+      "device": "nxprt1176+TPU",
+      "total_carbon_kgCO2e": 1.3130353919881366,
+      "solar_panel_cm2": 0.0938865924999999,
+      "cost_USD": 82.00347049192236
+    },
+    {
+      "light": "outdoor",
+      "irradiance_uW_cm2": 60000,
+      "device": "esp32S3",
+      "total_carbon_kgCO2e": 1.8208522228541464,
+      "solar_panel_cm2": 1.6729166666666666,
+      "cost_USD": 47.31183767206442
+    },
+    {
+      "light": "outdoor",
+      "irradiance_uW_cm2": 60000,
+      "device": "esp32C6",
+      "total_carbon_kgCO2e": 2.530037959181566,
+      "solar_panel_cm2": 2.2764166666666665,
+      "cost_USD": 56.97258319159906
+    },
+    {
+      "light": "outdoor",
+      "irradiance_uW_cm2": 60000,
+      "device": "esp32",
+      "total_carbon_kgCO2e": 5.106430622612009,
+      "solar_panel_cm2": 4.77,
+      "cost_USD": 89.73184868560948
+    }
+  ],
+  "fig09": [
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "esp32",
+      "carbon_kgCO2e": 2.6149485867044477,
+      "cost_USD": 15.21774944,
+      "AA_per_day": 0.011984640000000001,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "esp32C6",
+      "carbon_kgCO2e": 1.4829616707044473,
+      "cost_USD": 18.72885376,
+      "AA_per_day": 0.00627456,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "esp32S3",
+      "carbon_kgCO2e": 2.214733574704447,
+      "cost_USD": 23.33479072,
+      "AA_per_day": 0.00968832,
+      "shown_in_native_figure": true
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "nf52840",
+      "carbon_kgCO2e": 1.52884368096,
+      "cost_USD": 28.938378944,
+      "AA_per_day": 0.006622464,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "rp2040",
+      "carbon_kgCO2e": 0.7656636328521516,
+      "cost_USD": 5.17713376,
+      "AA_per_day": 0.0019545600000000006,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "rp2350",
+      "carbon_kgCO2e": 0.5763195811203545,
+      "cost_USD": 7.396849024,
+      "AA_per_day": 0.0006589440000000002,
+      "shown_in_native_figure": true
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "stm32f411fe",
+      "carbon_kgCO2e": 4.586757120767771,
+      "cost_USD": 29.063648064,
+      "AA_per_day": 0.020861184,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 0.1,
+      "lifetime_years": 5,
+      "device": "nxprt1176+TPU",
+      "carbon_kgCO2e": 1.2842740511163768,
+      "cost_USD": 80.30147208592192,
+      "AA_per_day": 0.0005171807155199999,
+      "shown_in_native_figure": true
+    },
+    {
+      "ips": 10,
+      "lifetime_years": 5,
+      "device": "esp32",
+      "carbon_kgCO2e": 234.30470561070445,
+      "cost_USD": 729.774944,
+      "AA_per_day": 1.1984640000000002,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 10,
+      "lifetime_years": 5,
+      "device": "esp32C6",
+      "carbon_kgCO2e": 122.78416736670448,
+      "cost_USD": 392.835376,
+      "AA_per_day": 0.627456,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 10,
+      "lifetime_years": 5,
+      "device": "esp32S3",
+      "carbon_kgCO2e": 189.51151568670448,
+      "cost_USD": 600.9790720000001,
+      "AA_per_day": 0.968832,
+      "shown_in_native_figure": true
+    },
+    {
+      "ips": 10,
+      "lifetime_years": 5,
+      "device": "rp2040",
+      "carbon_kgCO2e": 38.55165732885216,
+      "cost_USD": 121.713376,
+      "AA_per_day": 0.19545600000000002,
+      "shown_in_native_figure": false
+    },
+    {
+      "ips": 10,
+      "lifetime_years": 5,
+      "device": "rp2350",
+      "carbon_kgCO2e": 13.315173251520353,
+      "cost_USD": 46.684902400000006,
+      "AA_per_day": 0.0658944,
+      "shown_in_native_figure": true
+    },
+    {
+      "ips": 10,
+      "lifetime_years": 5,
+      "device": "nxprt1176+TPU",
+      "carbon_kgCO2e": 11.282528009210008,
+      "cost_USD": 111.13720859219198,
+      "AA_per_day": 0.05171807155199999,
+      "shown_in_native_figure": true
+    }
+  ],
+  "fig09_feasible_10ips": [
+    "esp32",
+    "esp32C6",
+    "esp32S3",
+    "rp2040",
+    "rp2350",
+    "nxprt1176+TPU"
+  ],
+  "fig10": [
+    {
+      "device": "ESP32",
+      "strategy": "Local Inference",
+      "carbon_kgco2": 11.851402294890365,
+      "scaled_to_1ips_same_2years_kgCO2e": 71.10841376934219
+    },
+    {
+      "device": "nRF52840",
+      "strategy": "Local Inference",
+      "carbon_kgco2": 24.01307539931605,
+      "scaled_to_1ips_same_2years_kgCO2e": 144.0784523958963
+    },
+    {
+      "device": "RP2040",
+      "strategy": "Local Inference",
+      "carbon_kgco2": 6.669683119559308,
+      "scaled_to_1ips_same_2years_kgCO2e": 40.01809871735585
+    },
+    {
+      "device": "RP2350",
+      "strategy": "Local Inference",
+      "carbon_kgco2": 1.2568735525563146,
+      "scaled_to_1ips_same_2years_kgCO2e": 7.541241315337888
+    },
+    {
+      "device": "ESP32",
+      "strategy": "Offload Raw Data",
+      "carbon_kgco2": 34.96386099538996,
+      "scaled_to_1ips_same_2years_kgCO2e": 209.78316597233976
+    },
+    {
+      "device": "nRF52840",
+      "strategy": "Offload Raw Data",
+      "carbon_kgco2": 3.1945626225750363,
+      "scaled_to_1ips_same_2years_kgCO2e": 19.167375735450218
+    },
+    {
+      "device": "RP2040",
+      "strategy": "Offload Raw Data",
+      "carbon_kgco2": 15.350780527045536,
+      "scaled_to_1ips_same_2years_kgCO2e": 92.10468316227322
+    },
+    {
+      "device": "RP2350",
+      "strategy": "Offload Raw Data",
+      "carbon_kgco2": 5.793259982548569,
+      "scaled_to_1ips_same_2years_kgCO2e": 34.75955989529141
+    }
+  ],
+  "fig11": [
+    {
+      "mode": "solar",
+      "device_label": "esp32C6 (solar)",
+      "at_0_year_kgCO2e": 53.42431418159405,
+      "at_1_year_kgCO2e": 53.42431418159405,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 53.42431418159405
+    },
+    {
+      "mode": "solar",
+      "device_label": "esp32S3 (solar)",
+      "at_0_year_kgCO2e": 34.25482521254857,
+      "at_1_year_kgCO2e": 34.25482521254857,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 34.25482521254857
+    },
+    {
+      "mode": "solar",
+      "device_label": "rp2350 (solar)",
+      "at_0_year_kgCO2e": 5.9950012242783535,
+      "at_1_year_kgCO2e": 5.9950012242783535,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 5.9950012242783535
+    },
+    {
+      "mode": "solar",
+      "device_label": "nxprt1176+TPU (solar)",
+      "at_0_year_kgCO2e": 3.2471454116753717,
+      "at_1_year_kgCO2e": 3.2471454116753717,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 3.2471454116753717
+    },
+    {
+      "mode": "battery",
+      "device_label": "esp32C6 (battery)",
+      "at_0_year_kgCO2e": 0.2576969667044471,
+      "at_1_year_kgCO2e": 49.41885621150443,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 147.49536890488042
+    },
+    {
+      "mode": "battery",
+      "device_label": "esp32S3 (battery)",
+      "at_0_year_kgCO2e": 0.3228468867044471,
+      "at_1_year_kgCO2e": 36.45090896670444,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 108.52639281630444
+    },
+    {
+      "mode": "battery",
+      "device_label": "rp2350 (battery)",
+      "at_0_year_kgCO2e": 0.4476442915203545,
+      "at_1_year_kgCO2e": 7.261135849920356,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 20.854051508928357
+    },
+    {
+      "mode": "battery",
+      "device_label": "nxprt1176+TPU (battery)",
+      "at_0_year_kgCO2e": 1.183281586893209,
+      "at_1_year_kgCO2e": 3.210842618416793,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 7.255826876306344
+    },
+    {
+      "mode": "hybrid",
+      "device_label": "esp32C6 (hybrid)",
+      "at_0_year_kgCO2e": 228.52726566422012,
+      "at_1_year_kgCO2e": 441.3393978882201,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 865.8996016751
+    },
+    {
+      "mode": "hybrid",
+      "device_label": "esp32S3 (hybrid)",
+      "at_0_year_kgCO2e": 159.92979184518086,
+      "at_1_year_kgCO2e": 307.57643824518084,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 602.1314978131808
+    },
+    {
+      "mode": "hybrid",
+      "device_label": "rp2350 (hybrid)",
+      "at_0_year_kgCO2e": 6.914122504290879,
+      "at_1_year_kgCO2e": 7.987916296290881,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 10.130134911330885
+    },
+    {
+      "mode": "hybrid",
+      "device_label": "nxprt1176+TPU (hybrid)",
+      "at_0_year_kgCO2e": 3.2471454116753704,
+      "at_1_year_kgCO2e": 3.247145411675369,
+      "at_last_year": 2.995,
+      "at_last_year_kgCO2e": 3.2471454116753664
+    }
+  ],
+  "fig14": {
+    "labels": [
+      "Battery Only",
+      "Hybrid (S Panel)",
+      "Hybrid (M Panel)",
+      "Hybrid (L Panel)",
+      "Solar Only",
+      "Heterogeneous"
+    ],
+    "totals_kgCO2e": [
+      69.4089087500837,
+      50.41560843808984,
+      51.145708332812326,
+      52.12269668465568,
+      53.28938699410213,
+      26.356379500895365
+    ],
+    "native_reduction_percent": 47.7217863327765,
+    "paper_rounded": [
+      69.4,
+      50.4,
+      51.1,
+      52.1,
+      53.3,
+      26.4
+    ],
+    "location_sum_totals": [
+      49.83346132720777,
+      38.64916846581428,
+      29.941475160363744,
+      40.58233794431153,
+      27.498975466129597
+    ],
+    "location_sum_reduction_percent": 4.155049218621121
+  },
+  "fig14_12months": {
+    "labels": [
+      "Battery Only",
+      "Hybrid (S Panel)",
+      "Hybrid (M Panel)",
+      "Hybrid (L Panel)",
+      "Solar Only",
+      "Heterogeneous"
+    ],
+    "totals_kgCO2e": [
+      29.701671539080124,
+      24.648847963954758,
+      31.925129527316006,
+      41.661937303237565,
+      53.28938699410213,
+      15.732242845266878
+    ],
+    "native_reduction_percent": 36.17453088163421,
+    "location_sum_totals": [
+      21.955667594916676,
+      19.99286802821694,
+      23.53461555853164,
+      37.095418150505495,
+      27.498975466129597
+    ],
+    "location_sum_reduction_percent": 21.310725289322306
+  },
+  "traces": [
+    {
+      "path": "MicroGreen\\framework\\synthetic_traces\\solar_pkl\\synthetic_irradiance_day_0_10000_1s_sinwave.pkl",
+      "sha256": "2a8798f866a67d11f84911bd723b439b0d4ce56f6b8b365639035a2ae55b4952",
+      "rows": 86400,
+      "columns": [
+        "sec",
+        "irr,microW/cm^2",
+        "hh",
+        "mm",
+        "ss"
+      ],
+      "numeric_min": {
+        "sec": 0.0,
+        "irr,microW/cm^2": 0.0,
+        "hh": 0.0,
+        "mm": 0.0,
+        "ss": 0.0
+      },
+      "numeric_max": {
+        "sec": 86399.0,
+        "irr,microW/cm^2": 10000.0,
+        "hh": 23.0,
+        "mm": 59.0,
+        "ss": 59.0
+      },
+      "numeric_sum": {
+        "sec": 3732436800.0,
+        "irr,microW/cm^2": 432000000.0,
+        "hh": 993600.0,
+        "mm": 2548800.0,
+        "ss": 2548800.0
+      }
+    },
+    {
+      "path": "MicroGreen\\framework\\synthetic_traces\\solar_pkl\\synthetic_irradiance_day_0_50000_1s_sinwave.pkl",
+      "sha256": "5451811eb1f8ef50bb395077036df38d65ef454bfae2fa311f3de7e20933b5b8",
+      "rows": 86400,
+      "columns": [
+        "sec",
+        "irr,microW/cm^2",
+        "hh",
+        "mm",
+        "ss"
+      ],
+      "numeric_min": {
+        "sec": 0.0,
+        "irr,microW/cm^2": 0.0,
+        "hh": 0.0,
+        "mm": 0.0,
+        "ss": 0.0
+      },
+      "numeric_max": {
+        "sec": 86399.0,
+        "irr,microW/cm^2": 50000.0,
+        "hh": 23.0,
+        "mm": 59.0,
+        "ss": 59.0
+      },
+      "numeric_sum": {
+        "sec": 3732436800.0,
+        "irr,microW/cm^2": 2160000000.0,
+        "hh": 993600.0,
+        "mm": 2548800.0,
+        "ss": 2548800.0
+      }
+    },
+    {
+      "path": "MicroGreen\\framework\\synthetic_traces\\solar_pkl\\synthetic_irradiance_day_0_5000_1s_sinwave.pkl",
+      "sha256": "0aadc93989b07031b5e92787f66c4d01f992a0beb8a67515e22e7c8f4ee70429",
+      "rows": 86400,
+      "columns": [
+        "sec",
+        "irr,microW/cm^2",
+        "hh",
+        "mm",
+        "ss"
+      ],
+      "numeric_min": {
+        "sec": 0.0,
+        "irr,microW/cm^2": 0.0,
+        "hh": 0.0,
+        "mm": 0.0,
+        "ss": 0.0
+      },
+      "numeric_max": {
+        "sec": 86399.0,
+        "irr,microW/cm^2": 5000.0,
+        "hh": 23.0,
+        "mm": 59.0,
+        "ss": 59.0
+      },
+      "numeric_sum": {
+        "sec": 3732436800.0,
+        "irr,microW/cm^2": 216000000.0,
+        "hh": 993600.0,
+        "mm": 2548800.0,
+        "ss": 2548800.0
+      }
+    },
+    {
+      "path": "MicroGreen\\framework\\synthetic_traces\\visitorFlow_pkl\\large_Columbus_Circle.pkl",
+      "sha256": "2e64d71bc10e7ec2816dbf0912d90d2d5c34876ef0ae730019f73f57a551d5e1",
+      "rows": 86400,
+      "columns": [
+        "Second",
+        "Hour",
+        "daily visits",
+        "Weekday visits",
+        "Weekend visits"
+      ],
+      "numeric_min": {
+        "Second": 0,
+        "Hour": 0,
+        "daily visits": 0,
+        "Weekday visits": 0,
+        "Weekend visits": 0
+      },
+      "numeric_max": {
+        "Second": 86399,
+        "Hour": 23,
+        "daily visits": 7,
+        "Weekday visits": 6,
+        "Weekend visits": 11
+      },
+      "numeric_sum": {
+        "Second": 3732436800,
+        "Hour": 993600,
+        "daily visits": 46572,
+        "Weekday visits": 40752,
+        "Weekend visits": 61126
+      }
+    },
+    {
+      "path": "MicroGreen\\framework\\synthetic_traces\\visitorFlow_pkl\\mid_E_72nd.pkl",
+      "sha256": "2cd6734f458f8934e562646bf409961eafeca32b715b685f3cfc4fb8cfeb738c",
+      "rows": 86400,
+      "columns": [
+        "Second",
+        "Hour",
+        "daily visits",
+        "Weekday visits",
+        "Weekend visits"
+      ],
+      "numeric_min": {
+        "Second": 0,
+        "Hour": 0,
+        "daily visits": 0,
+        "Weekday visits": 0,
+        "Weekend visits": 0
+      },
+      "numeric_max": {
+        "Second": 86399,
+        "Hour": 23,
+        "daily visits": 6,
+        "Weekday visits": 6,
+        "Weekend visits": 6
+      },
+      "numeric_sum": {
+        "Second": 3732436800,
+        "Hour": 993600,
+        "daily visits": 19964,
+        "Weekday visits": 17470,
+        "Weekend visits": 26194
+      }
+    },
+    {
+      "path": "MicroGreen\\framework\\synthetic_traces\\visitorFlow_pkl\\small_Central_Park_North.pkl",
+      "sha256": "7ee6a26d58469712fc8464951c0c43daef950e171042c1244d64a0adba28c0d8",
+      "rows": 86400,
+      "columns": [
+        "Second",
+        "Hour",
+        "daily visits",
+        "Weekday visits",
+        "Weekend visits"
+      ],
+      "numeric_min": {
+        "Second": 0,
+        "Hour": 0,
+        "daily visits": 0,
+        "Weekday visits": 0,
+        "Weekend visits": 0
+      },
+      "numeric_max": {
+        "Second": 86399,
+        "Hour": 23,
+        "daily visits": 2,
+        "Weekday visits": 2,
+        "Weekend visits": 3
+      },
+      "numeric_sum": {
+        "Second": 3732436800,
+        "Hour": 993600,
+        "daily visits": 2400,
+        "Weekday visits": 2092,
+        "Weekend visits": 3142
+      }
+    }
+  ],
+  "source_input_hashes": {
+    "MicroGreen\\database\\board_carbon.csv": "008bd56c4cb4ec888cbda45b580f72c0645bf6ba4c14ce041dd36e80117e7d85",
+    "MicroGreen\\database\\profiling_results.csv": "baeb2b7ab4842af017d25e286f7b9c603985c30e6f0f052de251a323c1ef89ef"
+  }
+}

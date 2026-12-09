@@ -1,0 +1,32 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig08",
+    "framework/main.py",
+    "--workload",
+    "kws-l",
+    "--solar-plot"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:22:00.363166+00:00",
+  "finished_utc": "2026-12-09T03:22:05.146339+00:00",
+  "elapsed_seconds": 4.783224899787456,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 8,
+    "settings": {
+      "workload": "kws-l",
+      "ips": 1,
+      "lifetime_years": 1,
+      "power_mode": "solar only",
+      "irradiance_uW_cm2": [
+        50,
+        60000
+      ],
+      "curve": "arange(10,90000,10)",
+      "area_cap_cm2": null
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig09",
+    "framework/main.py",
+    "--workload",
+    "kws-s",
+    "--battery-plot"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:22:05.147844+00:00",
+  "finished_utc": "2026-12-09T03:22:08.981952+00:00",
+  "elapsed_seconds": 3.8346496000885963,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 9,
+    "settings": {
+      "workload": "kws-s",
+      "ips": [
+        0.1,
+        10
+      ],
+      "lifetime_years": 5,
+      "power_mode": "AA battery only"
+    }
+  }
+}

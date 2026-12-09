@@ -1,0 +1,32 @@
+[
+  {
+    "workload": "kws-s",
+    "ips": 10,
+    "irradiance_uW_cm2": 400,
+    "area_cap_cm2": 275,
+    "lifetime_years": 5,
+    "rows": 6,
+    "columns": 35,
+    "exactly_equal": true
+  },
+  {
+    "workload": "kws-l",
+    "ips": 6,
+    "irradiance_uW_cm2": 400,
+    "area_cap_cm2": 275,
+    "lifetime_years": 5,
+    "rows": 4,
+    "columns": 35,
+    "exactly_equal": true
+  },
+  {
+    "workload": "ppd-l",
+    "ips": 1,
+    "irradiance_uW_cm2": 1000,
+    "area_cap_cm2": 611,
+    "lifetime_years": 1,
+    "rows": 6,
+    "columns": 35,
+    "exactly_equal": true
+  }
+]

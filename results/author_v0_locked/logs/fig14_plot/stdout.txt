@@ -1,0 +1,84 @@
+Filtered df:     total_18650_batteries_used_daily  ...  solar_trace_max_irradiance
+0                           0.320266  ...                  solar_5000
+1                           0.295834  ...                  solar_5000
+2                           0.220675  ...                  solar_5000
+3                           0.120102  ...                  solar_5000
+4                           0.000000  ...                  solar_5000
+5                           0.184059  ...                 solar_10000
+6                           0.135194  ...                 solar_10000
+7                           0.023757  ...                 solar_10000
+8                           0.016326  ...                 solar_10000
+9                           0.000000  ...                 solar_10000
+10                          0.455887  ...                 solar_50000
+11                          0.211563  ...                 solar_50000
+12                          0.018252  ...                 solar_50000
+13                          0.012691  ...                 solar_50000
+14                          0.000000  ...                 solar_50000
+
+[15 rows x 13 columns]
+df:      solar_panel_size_cm2  ... total_carbon_kgCO2e
+0               0.000000  ...           16.620533
+1              74.580000  ...           16.805203
+2             304.000000  ...           17.048569
+3             611.000000  ...           17.374232
+4             977.611675  ...           17.763129
+5               0.000000  ...           10.076625
+6              74.580000  ...            9.087465
+7             304.000000  ...            6.446453
+8             611.000000  ...           11.604053
+9             280.920308  ...            6.058714
+10              0.000000  ...           23.136303
+11             74.580000  ...           12.756501
+12            304.000000  ...            6.446453
+13            611.000000  ...           11.604053
+14            139.159498  ...            3.677132
+
+[15 rows x 11 columns]
+solar only df:     solar_panel_size_cm2  ... total_carbon_kgCO2e
+4             977.611675  ...           17.763129
+9             280.920308  ...            6.058714
+14            139.159498  ...            3.677132
+
+[3 rows x 11 columns]
+Percentage reduction of heterogeneous deployment compared to baseline: 62.03%
+Percentage reduction of heterogeneous deployment compared to hybrid small: 47.72%
+Percentage reduction of heterogeneous deployment compared to hybrid medium: 48.47%
+Percentage reduction of heterogeneous deployment compared to hybrid large: 49.43%
+Percentage reduction of heterogeneous deployment compared to solar only: 50.54%
+Plotting solar_panel for Battery Only: values=[0. 0. 0.], bottom=[0. 0. 0.]
+Plotting board for Battery Only: values=[1.23369686 1.23369686 1.23369686], bottom=[0. 0. 0.]
+Plotting capacitor for Battery Only: values=[0. 0. 0.], bottom=[1.23369686 1.23369686 1.23369686]
+Plotting switch for Battery Only: values=[0. 0. 0.], bottom=[1.23369686 1.23369686 1.23369686]
+Plotting battery_18650 for Battery Only: values=[ 8.96744534  5.15365676 12.76483523], bottom=[1.23369686 1.23369686 1.23369686]
+Plotting battery_grid_operational for Battery Only: values=[6.41939083 3.68927176 9.13777083], bottom=[10.2011422   6.38735362 13.99853209]
+Plotting solar_panel for Hybrid (Small Solar Panel): values=[1.252944 1.252944 1.252944], bottom=[0. 0. 0.]
+Plotting board for Hybrid (Small Solar Panel): values=[1.23369686 1.23369686 1.23369686], bottom=[1.252944 1.252944 1.252944]
+Plotting capacitor for Hybrid (Small Solar Panel): values=[0.1012 0.1012 0.1012], bottom=[2.48664086 2.48664086 2.48664086]
+Plotting switch for Hybrid (Small Solar Panel): values=[0.004356 0.004356 0.004356], bottom=[2.58784086 2.58784086 2.58784086]
+Plotting battery_18650 for Hybrid (Small Solar Panel): values=[8.28333723 3.78544055 5.92375415], bottom=[2.59219686 2.59219686 2.59219686]
+Plotting battery_grid_operational for Hybrid (Small Solar Panel): values=[5.92966872 2.70982753 4.24054971], bottom=[10.87553409  6.3776374   8.515951  ]
+Plotting solar_panel for Hybrid (Medium Solar Panel): values=[5.1072 5.1072 5.1072], bottom=[0. 0. 0.]
+Plotting board for Hybrid (Medium Solar Panel): values=[1.23369686 1.23369686 1.23369686], bottom=[5.1072 5.1072 5.1072]
+Plotting capacitor for Hybrid (Medium Solar Panel): values=[0.1012 0.1012 0.1012], bottom=[6.34089686 6.34089686 6.34089686]
+Plotting switch for Hybrid (Medium Solar Panel): values=[0.004356 0.004356 0.004356], bottom=[6.44209686 6.44209686 6.44209686]
+Plotting battery_18650 for Hybrid (Medium Solar Panel): values=[6.17891135 0.         0.        ], bottom=[6.44645286 6.44645286 6.44645286]
+Plotting battery_grid_operational for Hybrid (Medium Solar Panel): values=[4.42320523 0.         0.        ], bottom=[12.62536421  6.44645286  6.44645286]
+Plotting solar_panel for Hybrid (Large Solar Panel): values=[10.2648 10.2648 10.2648], bottom=[0. 0. 0.]
+Plotting board for Hybrid (Large Solar Panel): values=[1.23369686 1.23369686 1.23369686], bottom=[10.2648 10.2648 10.2648]
+Plotting capacitor for Hybrid (Large Solar Panel): values=[0.1012 0.1012 0.1012], bottom=[11.49849686 11.49849686 11.49849686]
+Plotting switch for Hybrid (Large Solar Panel): values=[0.004356 0.004356 0.004356], bottom=[11.59969686 11.59969686 11.59969686]
+Plotting battery_18650 for Hybrid (Large Solar Panel): values=[3.36285894 0.         0.        ], bottom=[11.60405286 11.60405286 11.60405286]
+Plotting battery_grid_operational for Hybrid (Large Solar Panel): values=[2.40732043 0.         0.        ], bottom=[14.96691179 11.60405286 11.60405286]
+Plotting solar_panel for solar harvesting Only: values=[16.42387614  4.71946118  2.33787957], bottom=[0. 0. 0.]
+Plotting board for solar harvesting Only: values=[1.23369686 1.23369686 1.23369686], bottom=[16.42387614  4.71946118  2.33787957]
+Plotting capacitor for solar harvesting Only: values=[0.1012 0.1012 0.1012], bottom=[17.657573    5.95315804  3.57157643]
+Plotting switch for solar harvesting Only: values=[0.004356 0.004356 0.004356], bottom=[17.758773    6.05435804  3.67277643]
+Plotting battery_18650 for solar harvesting Only: values=[0. 0. 0.], bottom=[17.763129    6.05871404  3.67713243]
+Plotting battery_grid_operational for solar harvesting Only: values=[0. 0. 0.], bottom=[17.763129    6.05871404  3.67713243]
+Plotting solar_panel for Heterogeneous Deployment: values=[0.         4.71946118 2.33787957], bottom=[0. 0. 0.]
+Plotting board for Heterogeneous Deployment: values=[1.23369686 1.23369686 1.23369686], bottom=[0.         4.71946118 2.33787957]
+Plotting capacitor for Heterogeneous Deployment: values=[0.     0.1012 0.1012], bottom=[1.23369686 5.95315804 3.57157643]
+Plotting switch for Heterogeneous Deployment: values=[0.       0.004356 0.004356], bottom=[1.23369686 6.05435804 3.67277643]
+Plotting battery_18650 for Heterogeneous Deployment: values=[8.96744534 0.         0.        ], bottom=[1.23369686 6.05871404 3.67713243]
+Plotting battery_grid_operational for Heterogeneous Deployment: values=[6.41939083 0.         0.        ], bottom=[10.2011422   6.05871404  3.67713243]
+Exported 1 native figures and numerical evidence to C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\results\author_v0_locked\fig14_plot

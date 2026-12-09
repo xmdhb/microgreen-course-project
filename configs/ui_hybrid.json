@@ -1,0 +1,8 @@
+{
+  "workload": "kws-s",
+  "ips": 10,
+  "lifetime_years": 5,
+  "irradiance_uW_cm2": 400,
+  "solar_panel_area_cap_cm2": 275,
+  "modes": ["hybrid"]
+}

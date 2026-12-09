@@ -1,0 +1,23 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig14_plot",
+    "scripts/case_study_plot.py"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:25:03.842830+00:00",
+  "finished_utc": "2026-12-09T03:25:07.323427+00:00",
+  "elapsed_seconds": 3.4804909001104534,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 14,
+    "settings": {
+      "deployment_months": 48,
+      "days_per_month": 30,
+      "homogeneous_definition": "3 * max(location carbon), per strategy",
+      "heterogeneous_definition": "sum over locations of minimum candidate carbon"
+    }
+  }
+}

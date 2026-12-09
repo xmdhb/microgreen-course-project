@@ -1,0 +1,37 @@
+,7
+Devices,nxprt1176+TPU
+Model,kws-s
+Vl,4.5
+Vh,5.5
+Total Processing Time (us),1727
+inference energy (mJ),0.67341239
+min. req. cap. size (mF),0.134682478
+number of capacitors,1
+kg CO2e (capacitor only),0.2560720949398722
+energy in capacitors (mJ),2.3499999999999996
+solar panel area (cm2),0.0336706195
+charging time per inference (s),0.5816148803954536
+number of capacitor sets,1.0000049488646703
+solar duty cycle (%),1.0362
+battery duty cycle (%),1.0362
+hybrid duty cycle (%),0.0017269999999999998
+solar panel area capped (cm2),0.0336706195
+solar energy per second (mJ),0.006734123900000001
+solar charging time per inference (s),348.9689282372722
+number of inferences powered by solar per second,0.010000000000000002
+battery energy per second (mJ),-8.673617379884035e-19
+battery per second (AA),-7.709882115452477e-26
+batteries needed over lifetime,-4.862776847858186e-18
+hybrid battery carbon over lifetime (kg CO2e),-5.20317122720826e-19
+solar panel capped embodied carbon (kg CO2e),0.0005656664075999999
+kg CO2e (board),1.183281586893209
+kg CO2e (voltage regulator),0.0
+kg CO2e (switches only),2.1557254503759002e-08
+solar panel cost ($),0.00336706195
+capacitor cost ($),1.0000049488646703
+board cost ($),79.99
+voltage regulator cost ($),0.0
+battery cost ($),-1.6047163597932016e-18
+switches cost ($),9.05642234662052e-06
+total embodied carbon (kg CO2e),1.4399193697979356
+total monetary cost ($),80.99338106723701

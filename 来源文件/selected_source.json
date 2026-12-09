@@ -1,0 +1,11 @@
+{
+  "doi": "10.5281/zenodo.19501837",
+  "version": "v0",
+  "archive_bytes": 17782173,
+  "md5": "291d3fe6bbd4aca199863c38b0aa9869",
+  "sha256": "3938afeec6e2c934b85d910fee4f79d0e68d8af2c25873018adce0eb40e87299",
+  "files": 4010,
+  "relative_root": "来源文件/zenodo_v0_original/MicroGreen-main",
+  "url": "https://zenodo.org/api/records/19501837/files/MicroGreen.zip/content",
+  "download_finished_utc": "2026-12-09T03:06:56.774961+00:00"
+}

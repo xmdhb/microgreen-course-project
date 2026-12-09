@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Original archive files unchanged",
+    "passed": true,
+    "files": 4010
+  },
+  {
+    "name": "Working source changes limited to declared two-line UI repair",
+    "passed": true,
+    "paths": [
+      "framework/hybrid.py"
+    ]
+  },
+  {
+    "name": "Original extraction has exactly the archived file set",
+    "passed": true,
+    "extra_paths": []
+  },
+  {
+    "name": "Appendix runs",
+    "passed": true,
+    "calls": 10
+  },
+  {
+    "name": "Figure and numeric export pairs",
+    "passed": true,
+    "plots": [
+      "results\\author_v0_locked\\fig03\\plots\\figure3_board_carbon_composition_stacked_bar.png",
+      "results\\author_v0_locked\\fig05\\plots\\per_inference_runtime_energy.png",
+      "results\\author_v0_locked\\fig06\\plots\\figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.png",
+      "results\\author_v0_locked\\fig07\\plots\\energy_optimal_device_rank_vs_ips.png",
+      "results\\author_v0_locked\\fig08\\plots\\Figure7_Mobisys_irradiance_plot.png",
+      "results\\author_v0_locked\\fig08\\plots\\solar_harvesting_embodied_carbon.png",
+      "results\\author_v0_locked\\fig09\\plots\\Figure8_Mobisys_battery_plot.png",
+      "results\\author_v0_locked\\fig09\\plots\\solar_harvesting_embodied_carbon.png",
+      "results\\author_v0_locked\\fig10\\plots\\figure9_networking_crossover_plot.png",
+      "results\\author_v0_locked\\fig11\\plots\\Figure10_Mobisys_lifetime_plot.png",
+      "results\\author_v0_locked\\fig11\\plots\\solar_harvesting_embodied_carbon.png",
+      "results\\author_v0_locked\\fig14_plot\\plots\\figure13_heterogeneous_deployment.png"
+    ]
+  },
+  {
+    "name": "All result JSON is standard JSON",
+    "passed": true
+  },
+  {
+    "name": "Database numeric units and cardinality",
+    "passed": true,
+    "rows": 36,
+    "runtime_unit": "us",
+    "energy_unit": "mJ"
+  },
+  {
+    "name": "Case component totals equal reported carbon",
+    "passed": true,
+    "tolerance_kgCO2e": 1e-10
+  },
+  {
+    "name": "Python entry syntax",
+    "passed": true
+  },
+  {
+    "name": "Actual UI widget states and numeric output",
+    "passed": true,
+    "states": 3
+  },
+  {
+    "name": "Fresh environment one-click install and graph-8 rerun",
+    "passed": true,
+    "elapsed_seconds": 82.79725620010868,
+    "complete_solar_tables_exactly_equal": true,
+    "evidence": "logs/fresh_environment_readme_v3; results/run_20261209_113414"
+  },
+  {
+    "name": "Portable JSON adapter and compatibility patch",
+    "passed": true
+  },
+  {
+    "name": "Nine final figure PDFs rendered and visually inspected",
+    "passed": true,
+    "render_dir": "成果/PDF渲染"
+  }
+]

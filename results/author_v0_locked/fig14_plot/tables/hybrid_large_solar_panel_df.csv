@@ -1,0 +1,4 @@
+,visitor_trace_name,solar_panel_size_cm2,solar_trace_max_irradiance,deployment_day,solar_panel,board,capacitor,switch,battery_18650,battery_grid_operational,total_carbon_kgCO2e
+0,mid_E_72nd,611.0,solar_5000,1440,10.2648,1.2336968580464862,0.1012,0.004356,3.362858935292076,2.40732043488,17.37423222821856
+1,small_Central_Park_North,611.0,solar_10000,1440,10.2648,1.2336968580464862,0.1012,0.004356,0.0,0.0,11.604052858046485
+2,large_Columbus_Circle,611.0,solar_50000,1440,10.2648,1.2336968580464862,0.1012,0.004356,0.0,0.0,11.604052858046485

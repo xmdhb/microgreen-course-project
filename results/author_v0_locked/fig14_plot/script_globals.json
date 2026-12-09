@@ -1,0 +1,363 @@
+{
+  "solar_trace_to_location": {
+    "solar_5000": "mid_E_72nd",
+    "solar_10000": "small_Central_Park_North",
+    "solar_50000": "large_Columbus_Circle"
+  },
+  "curr_dir": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen\\scripts",
+  "csv_path": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen\\scripts/../database/heterogeneous_deployment_simulation_results.csv",
+  "deployment_months": 48,
+  "deployment_days": 1440,
+  "solar_trace": "solar_50000",
+  "location": "large_Columbus_Circle",
+  "sweep_rows": [
+    {
+      "solar_panel_size_cm2": 0.0,
+      "visitor_trace_name": "mid_E_72nd",
+      "solar_trace_max_irradiance": "solar_5000",
+      "deployment_day": 1440,
+      "solar_panel": 0.0,
+      "board": 1.2336968580464862,
+      "capacitor": 0.0,
+      "switch": 0.0,
+      "battery_18650": 8.967445339878369,
+      "battery_grid_operational": 6.419390834874959,
+      "total_carbon_kgCO2e": 16.620533032799813
+    },
+    {
+      "solar_panel_size_cm2": 74.58,
+      "visitor_trace_name": "mid_E_72nd",
+      "solar_trace_max_irradiance": "solar_5000",
+      "deployment_day": 1440,
+      "solar_panel": 1.2529439999999998,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 8.283337231770274,
+      "battery_grid_operational": 5.929668722879857,
+      "total_carbon_kgCO2e": 16.805202812696614
+    },
+    {
+      "solar_panel_size_cm2": 304.0,
+      "visitor_trace_name": "mid_E_72nd",
+      "solar_trace_max_irradiance": "solar_5000",
+      "deployment_day": 1440,
+      "solar_panel": 5.1072,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 6.178911351344435,
+      "battery_grid_operational": 4.423205234879855,
+      "total_carbon_kgCO2e": 17.048569444270775
+    },
+    {
+      "solar_panel_size_cm2": 611.0,
+      "visitor_trace_name": "mid_E_72nd",
+      "solar_trace_max_irradiance": "solar_5000",
+      "deployment_day": 1440,
+      "solar_panel": 10.2648,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 3.362858935292076,
+      "battery_grid_operational": 2.40732043488,
+      "total_carbon_kgCO2e": 17.37423222821856
+    },
+    {
+      "solar_panel_size_cm2": 977.6116749992595,
+      "visitor_trace_name": "mid_E_72nd",
+      "solar_trace_max_irradiance": "solar_5000",
+      "deployment_day": 1440,
+      "solar_panel": 16.42387613998756,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 17.763128998034045
+    },
+    {
+      "solar_panel_size_cm2": 0.0,
+      "visitor_trace_name": "small_Central_Park_North",
+      "solar_trace_max_irradiance": "solar_10000",
+      "deployment_day": 1440,
+      "solar_panel": 0.0,
+      "board": 1.2336968580464862,
+      "capacitor": 0.0,
+      "switch": 0.0,
+      "battery_18650": 5.153656762222728,
+      "battery_grid_operational": 3.689271757444176,
+      "total_carbon_kgCO2e": 10.076625377713391
+    },
+    {
+      "solar_panel_size_cm2": 74.58,
+      "visitor_trace_name": "small_Central_Park_North",
+      "solar_trace_max_irradiance": "solar_10000",
+      "deployment_day": 1440,
+      "solar_panel": 1.2529439999999998,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 3.78544054600652,
+      "battery_grid_operational": 2.709827533439856,
+      "total_carbon_kgCO2e": 9.087464937492863
+    },
+    {
+      "solar_panel_size_cm2": 304.0,
+      "visitor_trace_name": "small_Central_Park_North",
+      "solar_trace_max_irradiance": "solar_10000",
+      "deployment_day": 1440,
+      "solar_panel": 5.1072,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 6.446452858046486
+    },
+    {
+      "solar_panel_size_cm2": 611.0,
+      "visitor_trace_name": "small_Central_Park_North",
+      "solar_trace_max_irradiance": "solar_10000",
+      "deployment_day": 1440,
+      "solar_panel": 10.2648,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 11.604052858046485
+    },
+    {
+      "solar_panel_size_cm2": 280.9203083336603,
+      "visitor_trace_name": "small_Central_Park_North",
+      "solar_trace_max_irradiance": "solar_10000",
+      "deployment_day": 1440,
+      "solar_panel": 4.719461180005492,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 6.058714038051979
+    },
+    {
+      "solar_panel_size_cm2": 0.0,
+      "visitor_trace_name": "large_Columbus_Circle",
+      "solar_trace_max_irradiance": "solar_50000",
+      "deployment_day": 1440,
+      "solar_panel": 0.0,
+      "board": 1.2336968580464862,
+      "capacitor": 0.0,
+      "switch": 0.0,
+      "battery_18650": 12.764835227939463,
+      "battery_grid_operational": 9.137770830708623,
+      "total_carbon_kgCO2e": 23.136302916694568
+    },
+    {
+      "solar_panel_size_cm2": 74.58,
+      "visitor_trace_name": "large_Columbus_Circle",
+      "solar_trace_max_irradiance": "solar_50000",
+      "deployment_day": 1440,
+      "solar_panel": 1.2529439999999998,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 5.923754146858313,
+      "battery_grid_operational": 4.24054971072,
+      "total_carbon_kgCO2e": 12.7565007156248
+    },
+    {
+      "solar_panel_size_cm2": 304.0,
+      "visitor_trace_name": "large_Columbus_Circle",
+      "solar_trace_max_irradiance": "solar_50000",
+      "deployment_day": 1440,
+      "solar_panel": 5.1072,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 6.446452858046486
+    },
+    {
+      "solar_panel_size_cm2": 611.0,
+      "visitor_trace_name": "large_Columbus_Circle",
+      "solar_trace_max_irradiance": "solar_50000",
+      "deployment_day": 1440,
+      "solar_panel": 10.2648,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 11.604052858046485
+    },
+    {
+      "solar_panel_size_cm2": 139.15949833316006,
+      "visitor_trace_name": "large_Columbus_Circle",
+      "solar_trace_max_irradiance": "solar_50000",
+      "deployment_day": 1440,
+      "solar_panel": 2.337879571997089,
+      "board": 1.2336968580464862,
+      "capacitor": 0.1012,
+      "switch": 0.004356,
+      "battery_18650": 0.0,
+      "battery_grid_operational": 0.0,
+      "total_carbon_kgCO2e": 3.6771324300435753
+    }
+  ],
+  "idx": 14,
+  "total_operational": 0.0,
+  "total_carbon": 3.6771324300435753,
+  "locations": [
+    "mid_E_72nd",
+    "small_Central_Park_North",
+    "large_Columbus_Circle"
+  ],
+  "x": [
+    0,
+    1,
+    2
+  ],
+  "bar_width": 0.15,
+  "num_locations": 3,
+  "columbus_circle_baseline_value": 23.136302916694568,
+  "columbus_circle_medium_value": 6.446452858046486,
+  "columbus_circle_heterogeneous_value": 3.6771324300435753,
+  "i": 5,
+  "total": 26.356379500895365,
+  "reduction_baseline": 62.027382398713215,
+  "reduction_hybrid_small": 47.7217863327765,
+  "reduction_hybrid_medium": 48.46805262840297,
+  "reduction_hybrid_large": 49.433967969169984,
+  "reduction_solar_only": 50.5410345519411,
+  "components": [
+    "solar_panel",
+    "board",
+    "capacitor",
+    "switch",
+    "battery_18650",
+    "battery_grid_operational"
+  ],
+  "component_labels": {
+    "solar_panel": "Solar Panel",
+    "board": "Board",
+    "capacitor": "Capacitor",
+    "switch": "Switches",
+    "battery_18650": "Battery (18650)",
+    "battery_grid_operational": "Grid Operational"
+  },
+  "component_colors": {
+    "solar_panel": "#4C78A8",
+    "board": "#72B7B2",
+    "capacitor": "#F58518",
+    "switch": "#E45756",
+    "battery_18650": "#54A24B",
+    "battery_grid_operational": "#B279A2"
+  },
+  "center_index": 2.5,
+  "deploy_label": "Heterogeneous Deployment",
+  "hatch_pattern": "..",
+  "offset": 0.375,
+  "x_pos": [
+    0.375,
+    1.375,
+    2.375
+  ],
+  "bottom": [
+    16.620533032799813,
+    6.058714038051979,
+    3.6771324300435753
+  ],
+  "comp": "battery_grid_operational",
+  "values": [
+    4.719461180005492,
+    1.2336968580464862,
+    0.1012,
+    0.004356,
+    0.0,
+    0.0
+  ],
+  "deployment_labels": [
+    "Battery Only",
+    "Hybrid (S Panel)",
+    "Hybrid (M Panel)",
+    "Hybrid (L Panel)",
+    "Solar Only",
+    "Heterogeneous"
+  ],
+  "aggregate_totals": [
+    69.4089087500837,
+    50.41560843808984,
+    51.145708332812326,
+    52.12269668465568,
+    53.28938699410213,
+    26.356379500895365
+  ],
+  "bar_hashes": [
+    "",
+    "//",
+    "\\\\",
+    "xx",
+    "++",
+    ".."
+  ],
+  "locations_order": [
+    "large_Columbus_Circle",
+    "mid_E_72nd",
+    "small_Central_Park_North"
+  ],
+  "location_titles": {
+    "large_Columbus_Circle": "Columbus Circle",
+    "mid_E_72nd": "E 72nd St",
+    "small_Central_Park_North": "Central Park North"
+  },
+  "y_pos": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "loc": "small_Central_Park_North",
+  "labels": [
+    "Solar Panel",
+    "Board",
+    "Capacitor",
+    "Switches",
+    "Battery (18650)",
+    "Grid Operational"
+  ],
+  "colors": [
+    "#4C78A8",
+    "#72B7B2",
+    "#F58518",
+    "#E45756",
+    "#54A24B",
+    "#B279A2"
+  ],
+  "v2": [
+    4.719461180005492,
+    1.2336968580464862,
+    0.1012,
+    0.004356
+  ],
+  "l2": [
+    "Solar Panel",
+    "Board",
+    "Capacitor",
+    "Switches"
+  ],
+  "c2": [
+    "#4C78A8",
+    "#72B7B2",
+    "#F58518",
+    "#E45756"
+  ],
+  "v": 0.0,
+  "lab": "Grid Operational",
+  "col": "#B279A2",
+  "deploy_type": "Solar Harvesting Only"
+}

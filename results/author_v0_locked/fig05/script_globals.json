@@ -1,0 +1,192 @@
+{
+  "GENERATE_PLOTS": false,
+  "AA_battery_cost": 0.33,
+  "battery_18650_cost": 1.6,
+  "capacitor_switches_cost": 1.83,
+  "solar_panel_per_cm2_cost": 0.1,
+  "per_capacitor_cost": 1,
+  "microphone_carbon": 0.018,
+  "image_sensor_carbon": 0.0423,
+  "solar_panel_emission_per_cm2": 0.0168,
+  "capacitor_switches_CO2e": 0.004356,
+  "AA_carbon": 0.107,
+  "battery_18650_carbon": 2,
+  "EDLC_carbon_per_F": 0.0506,
+  "RT1126": 0.236451,
+  "RT1050": 0.12063826530612244,
+  "whole_board_carbon": {
+    "esp32": 0.2746480107044471,
+    "esp32C6": 0.2576969667044471,
+    "esp32S3": 0.3228468867044471,
+    "nf52840": 0.23564202335999998,
+    "rp2040": 0.3839869288521515,
+    "rp2350": 0.4476442915203545,
+    "stm32f411fe": 0.5130894151677715,
+    "nxprt1176+TPU": 1.183281586893209,
+    "nxprt1176": 1.0674688521993314
+  },
+  "monetary_cost": {
+    "esp32": 8,
+    "esp32C6": 14.95,
+    "esp32S3": 17.5,
+    "nf52840": 24.95,
+    "rp2040": 4,
+    "rp2350": 7,
+    "stm32f411fe": 16.5,
+    "nxprt1176+TPU": 79.99,
+    "nxprt1176": 35
+  },
+  "device_name_mapping": {
+    "esp32": "ESP32",
+    "esp32C6": "ESP32-C6",
+    "esp32S3": "ESP32-S3",
+    "nf52840": "nRF52840",
+    "rp2040": "RP2040",
+    "rp2350": "RP2350",
+    "stm32f411fe": "STM32F4",
+    "nxprt1176+TPU": "NXP RT1176\n+TPU",
+    "nxprt1176": "NXP RT1176"
+  },
+  "voltage_regulator_cost": {
+    "esp32": 6.75,
+    "esp32C6": 6.75,
+    "esp32S3": 6.75,
+    "nf52840": 0,
+    "rp2040": 0,
+    "rp2350": 0,
+    "stm32f411fe": 6.75,
+    "nxprt1176+TPU": 0,
+    "nxprt1176": 0
+  },
+  "voltage_regulator_CO2": {
+    "esp32": 0.008478224763,
+    "esp32C6": 0.008478224763,
+    "esp32S3": 0.008478224763,
+    "nf52840": 0,
+    "rp2040": 0,
+    "rp2350": 0,
+    "stm32f411fe": 0.008478224763,
+    "nxprt1176+TPU": 0,
+    "nxprt1176": 0
+  },
+  "AA_energy": 11250,
+  "battery_18650_energy": 131868,
+  "single_capacitor_capacity": 0.47,
+  "solar_panel_efficiency": 0.2,
+  "us_grid_carbon": 380,
+  "transmission_current_A": 0.14,
+  "transmission_throughput_bytes_per_s": 4400,
+  "receiving_current_A": 0.0175,
+  "RYLR998_carbon": 0.05041527115327729,
+  "device_colors": {
+    "esp32": "slategrey",
+    "esp32C6": "darkviolet",
+    "esp32S3": "blue",
+    "nf52840": "black",
+    "rp2040": "darkgreen",
+    "rp2350": "yellowgreen",
+    "stm32f411fe": "hotpink",
+    "nxprt1176+TPU": "coral",
+    "nxprt1176": "darkred"
+  },
+  "component_colors": {
+    "capacitor": [
+      0.12156862745098039,
+      0.4666666666666667,
+      0.7058823529411765
+    ],
+    "solar panel": [
+      1.0,
+      0.4980392156862745,
+      0.054901960784313725
+    ],
+    "board": [
+      0.17254901960784313,
+      0.6274509803921569,
+      0.17254901960784313
+    ],
+    "voltage regulator": [
+      0.8392156862745098,
+      0.15294117647058825,
+      0.1568627450980392
+    ],
+    "switch": [
+      0.5803921568627451,
+      0.403921568627451,
+      0.7411764705882353
+    ],
+    "battery": [
+      0.5490196078431373,
+      0.33725490196078434,
+      0.29411764705882354
+    ]
+  },
+  "curr_dir": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen\\scripts/..",
+  "csv_path": "database/profiling_results.csv",
+  "workloads": [
+    "kws-s",
+    "kws-l",
+    "ppd-s",
+    "ppd-l",
+    "pd-MobileNetV2",
+    "pd-YOLOv8"
+  ],
+  "devices_sorted_low_to_high": [
+    "nf52840",
+    "esp32C6",
+    "esp32",
+    "esp32S3",
+    "rp2040",
+    "rp2350",
+    "stm32f411fe",
+    "nxprt1176",
+    "nxprt1176+TPU"
+  ],
+  "sorted_device_names": [
+    "nRF52840",
+    "ESP32-C6",
+    "ESP32",
+    "ESP32-S3",
+    "RP2040",
+    "RP2350",
+    "STM32F4",
+    "NXP RT1176",
+    "NXP RT1176\n+TPU"
+  ],
+  "bar_width": 0.8,
+  "bar_with_special": 0.6,
+  "axs": [
+    [
+      "Axes(0.07,0.611905;0.188718x0.338095)",
+      "Axes(0.272872,0.611905;0.188718x0.338095)",
+      "Axes(0.475744,0.611905;0.188718x0.338095)",
+      "Axes(0.678615,0.611905;0.188718x0.338095)",
+      "Axes(0.881487,0.611905;0.0471795x0.338095)",
+      "Axes(0.942821,0.611905;0.0471795x0.338095)"
+    ],
+    [
+      "Axes(0.07,0.24;0.188718x0.338095)",
+      "Axes(0.272872,0.24;0.188718x0.338095)",
+      "Axes(0.475744,0.24;0.188718x0.338095)",
+      "Axes(0.678615,0.24;0.188718x0.338095)",
+      "Axes(0.881487,0.24;0.0471795x0.338095)",
+      "Axes(0.942821,0.24;0.0471795x0.338095)"
+    ]
+  ],
+  "col": 5,
+  "wl": "pd-YOLOv8",
+  "title_name": "YOLO",
+  "plotted_devices": [
+    "nxprt1176",
+    "nxprt1176+TPU"
+  ],
+  "device": "nxprt1176+TPU",
+  "color": "coral",
+  "y_ms": 245.07,
+  "x_pos": 1,
+  "c": 5,
+  "plotted_device_names": [
+    "NXP RT1176",
+    "NXP RT1176\n+TPU"
+  ]
+}

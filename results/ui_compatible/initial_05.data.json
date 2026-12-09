@@ -1,0 +1,510 @@
+{
+  "size_inches": [
+    5.0,
+    4.0
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "Monetary Cost ($)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "yticks": [
+        0.0,
+        20.0,
+        40.0,
+        60.0,
+        80.0,
+        100.0,
+        120.0,
+        140.0,
+        160.0
+      ],
+      "xticklabels": [
+        "esp32",
+        "esp32C6",
+        "esp32S3",
+        "nf52840",
+        "rp2040",
+        "rp2350",
+        "stm32f411fe",
+        "nxprt1176+TPU"
+      ],
+      "yticklabels": [
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "100",
+        "120",
+        "140",
+        "160"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 30.0703777228802
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 15.023774465244733
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 11.004129251388742
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 19.65511454709207
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 4.008479743502407
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 1.000353795820303
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 93.0511439793784
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 1.0000106575265597
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 30.0703777228802,
+          "width": 0.8,
+          "height": 0.2862000000000009
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 15.023774465244733,
+          "width": 0.8,
+          "height": 0.13658500000000018
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 11.004129251388742,
+          "width": 0.8,
+          "height": 0.10037499999999966
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 19.65511454709207,
+          "width": 0.8,
+          "height": 0.4623449999999991
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 4.008479743502407,
+          "width": 0.8,
+          "height": 0.11186000000000007
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 1.000353795820303,
+          "width": 0.8,
+          "height": 0.018930000000001
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 93.0511439793784,
+          "width": 0.8,
+          "height": 1.0490250000000003
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 1.0000106575265597,
+          "width": 0.8,
+          "height": 0.005633195550000636
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 30.3565777228802,
+          "width": 0.8,
+          "height": 8.000000000000004
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 15.160359465244733,
+          "width": 0.8,
+          "height": 14.95
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 11.104504251388741,
+          "width": 0.8,
+          "height": 17.500000000000004
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 20.117459547092068,
+          "width": 0.8,
+          "height": 24.95
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 4.120339743502407,
+          "width": 0.8,
+          "height": 4.0000000000000036
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 1.0192837958203032,
+          "width": 0.8,
+          "height": 7.0000000000000036
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 94.1001689793784,
+          "width": 0.8,
+          "height": 16.500000000000004
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 1.0056438530765597,
+          "width": 0.8,
+          "height": 79.99
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 38.3565777228802,
+          "width": 0.8,
+          "height": 6.75
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 30.110359465244734,
+          "width": 0.8,
+          "height": 6.75
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 28.60450425138874,
+          "width": 0.8,
+          "height": 6.75
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 110.6001689793784,
+          "width": 0.8,
+          "height": 6.75
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": -5.135092351338245e-17
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": -2.054036940535298e-16
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": -5.135092351338245e-17
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": -8.216147762141192e-16
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 45.1065777228802,
+          "width": 0.8,
+          "height": 0.004293041095692729
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 36.860359465244734,
+          "width": 0.8,
+          "height": 0.002900484759855715
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 35.35450425138874,
+          "width": 0.8,
+          "height": 0.0006869572764927057
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 45.06745954709207,
+          "width": 0.8,
+          "height": 0.06309787479887063
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 8.120339743502406,
+          "width": 0.8,
+          "height": 0.003879482652351385
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 8.019283795820304,
+          "width": 0.8,
+          "height": 0.0006474463511523254
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 117.3501689793784,
+          "width": 0.8,
+          "height": 0.08329880317148763
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 80.99564385307656,
+          "width": 0.8,
+          "height": 1.950327360589199e-05
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "$45",
+          "position": [
+            0,
+            45.120870763975894
+          ]
+        },
+        {
+          "text": "$37",
+          "position": [
+            1,
+            36.87325995000459
+          ]
+        },
+        {
+          "text": "$35",
+          "position": [
+            2,
+            35.36519120866523
+          ]
+        },
+        {
+          "text": "$45",
+          "position": [
+            3,
+            45.14055742189094
+          ]
+        },
+        {
+          "text": "$8",
+          "position": [
+            4,
+            8.134219226154757
+          ]
+        },
+        {
+          "text": "$8",
+          "position": [
+            5,
+            8.029931242171457
+          ]
+        },
+        {
+          "text": "$117",
+          "position": [
+            6,
+            117.44346778254989
+          ]
+        },
+        {
+          "text": "$81",
+          "position": [
+            7,
+            81.00566335635017
+          ]
+        }
+      ],
+      "legend": [
+        "Capacitors",
+        "Solar Panel",
+        "Board",
+        "Voltage Regulator",
+        "Battery"
+      ]
+    }
+  ]
+}
