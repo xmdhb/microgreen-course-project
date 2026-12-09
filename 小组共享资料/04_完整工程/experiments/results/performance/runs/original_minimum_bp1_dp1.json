@@ -1,0 +1,861 @@
+{
+  "status": "complete",
+  "timing_seconds": [
+    0.0005678,
+    0.0004956,
+    0.0005483,
+    0.0004932,
+    0.0004886
+  ],
+  "median_seconds": 0.0004956,
+  "minimum_seconds": 0.0004886,
+  "maximum_seconds": 0.0005678,
+  "results": [
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "261.47874986403244512",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "261.47874986403244512",
+      "total_carbon_kg": "49.833461327207772",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "261.47874986403244512",
+      "selection": [
+        {
+          "site_id": "mid_E_72nd",
+          "candidate_id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          }
+        },
+        {
+          "site_id": "small_Central_Park_North",
+          "candidate_id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          }
+        },
+        {
+          "site_id": "large_Columbus_Circle",
+          "candidate_id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          }
+        }
+      ],
+      "stats": {
+        "states_generated": 16,
+        "states_expanded": 3,
+        "pruned_budget": 12,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 1,
+        "complete_states_evaluated": 1,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.0005646999925374985
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "261.47874986403244512",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "261.47874986403244512",
+      "total_carbon_kg": "49.833461327207772",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "261.47874986403244512",
+      "selection": [
+        {
+          "site_id": "mid_E_72nd",
+          "candidate_id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          }
+        },
+        {
+          "site_id": "small_Central_Park_North",
+          "candidate_id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          }
+        },
+        {
+          "site_id": "large_Columbus_Circle",
+          "candidate_id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          }
+        }
+      ],
+      "stats": {
+        "states_generated": 16,
+        "states_expanded": 3,
+        "pruned_budget": 12,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 1,
+        "complete_states_evaluated": 1,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.0004934999160468578
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "261.47874986403244512",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "261.47874986403244512",
+      "total_carbon_kg": "49.833461327207772",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "261.47874986403244512",
+      "selection": [
+        {
+          "site_id": "mid_E_72nd",
+          "candidate_id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          }
+        },
+        {
+          "site_id": "small_Central_Park_North",
+          "candidate_id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          }
+        },
+        {
+          "site_id": "large_Columbus_Circle",
+          "candidate_id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          }
+        }
+      ],
+      "stats": {
+        "states_generated": 16,
+        "states_expanded": 3,
+        "pruned_budget": 12,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 1,
+        "complete_states_evaluated": 1,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.0005459999665617943
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "261.47874986403244512",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "261.47874986403244512",
+      "total_carbon_kg": "49.833461327207772",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "261.47874986403244512",
+      "selection": [
+        {
+          "site_id": "mid_E_72nd",
+          "candidate_id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          }
+        },
+        {
+          "site_id": "small_Central_Park_North",
+          "candidate_id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          }
+        },
+        {
+          "site_id": "large_Columbus_Circle",
+          "candidate_id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          }
+        }
+      ],
+      "stats": {
+        "states_generated": 16,
+        "states_expanded": 3,
+        "pruned_budget": 12,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 1,
+        "complete_states_evaluated": 1,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.0004912998992949724
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "261.47874986403244512",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "261.47874986403244512",
+      "total_carbon_kg": "49.833461327207772",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "261.47874986403244512",
+      "selection": [
+        {
+          "site_id": "mid_E_72nd",
+          "candidate_id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          }
+        },
+        {
+          "site_id": "small_Central_Park_North",
+          "candidate_id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          }
+        },
+        {
+          "site_id": "large_Columbus_Circle",
+          "candidate_id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          }
+        }
+      ],
+      "stats": {
+        "states_generated": 16,
+        "states_expanded": 3,
+        "pruned_budget": 12,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 1,
+        "complete_states_evaluated": 1,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.0004868998657912016
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    }
+  ],
+  "process_pid": 78592
+}

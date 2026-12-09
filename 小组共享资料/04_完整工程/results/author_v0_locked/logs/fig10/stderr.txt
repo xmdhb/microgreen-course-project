@@ -1,0 +1,1 @@
+[2026-12-09T03:22:10Z WARN  fontdb] Failed to load a font face 0 from 'C:\windows\Fonts\mstmc.ttf' cause malformed font.

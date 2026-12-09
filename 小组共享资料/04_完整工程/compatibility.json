@@ -1,0 +1,6 @@
+{
+  "file": "framework/hybrid.py",
+  "original_sha256": "c6f3bb668469a128491e891fa4085bde355b369e8b44244fa8f5fe58848416cb",
+  "patched_sha256": "ee82a236e2ed799a0689f12a27c2ba3e5fe8926d75cdb08ed9f65b571f937e81",
+  "reason": "Two unused plotting labels read columns created only when other power modes ran. Use the already-computed hybrid duty column so hybrid-only UI can run. Carbon equations, returned numeric fields and plotted data unchanged."
+}

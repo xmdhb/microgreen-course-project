@@ -1,0 +1,7 @@
+Workload: kws-s, Plotted devices: ['nf52840', 'esp32C6', 'esp32', 'esp32S3', 'rp2040', 'rp2350', 'stm32f411fe', 'nxprt1176+TPU']
+Workload: kws-l, Plotted devices: ['nf52840', 'esp32C6', 'esp32', 'esp32S3', 'rp2040', 'rp2350', 'stm32f411fe', 'nxprt1176+TPU']
+Workload: ppd-s, Plotted devices: ['nf52840', 'esp32C6', 'esp32', 'esp32S3', 'rp2040', 'rp2350', 'stm32f411fe', 'nxprt1176']
+Workload: ppd-l, Plotted devices: ['nf52840', 'esp32C6', 'esp32', 'esp32S3', 'rp2040', 'rp2350', 'stm32f411fe', 'nxprt1176+TPU']
+Workload: pd-MobileNetV2, Plotted devices: ['nxprt1176', 'nxprt1176+TPU']
+Workload: pd-YOLOv8, Plotted devices: ['nxprt1176', 'nxprt1176+TPU']
+Exported 1 native figures and numerical evidence to C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\results\author_v0_locked\fig05

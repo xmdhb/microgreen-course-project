@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "cases": 10,
+  "flag_settings": 40,
+  "complete": 36,
+  "skipped_size_bound": 4,
+  "timeout": 0,
+  "failed": 0,
+  "objective_mismatches": 0
+}

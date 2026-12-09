@@ -1,0 +1,261 @@
+{
+  "status": "pass",
+  "timestamp_utc": "2026-12-09T07:19:40.400111+00:00",
+  "total_checks": 45,
+  "passed_checks": 45,
+  "failed_checks": 0,
+  "records": [
+    {
+      "check": "cost_component_sum:mid_E_72nd:mid_E_72nd__battery_only",
+      "status": "pass",
+      "computed": "87.16395627190269344",
+      "original": "87.16395627190269344"
+    },
+    {
+      "check": "carbon_component_sum:mid_E_72nd:mid_E_72nd__battery_only",
+      "status": "pass",
+      "computed": "16.6205330327998130",
+      "original": "16.620533032799813"
+    },
+    {
+      "check": "cost_component_sum:mid_E_72nd:mid_E_72nd__panel_74_58",
+      "status": "pass",
+      "computed": "97.90466978541621888",
+      "original": "97.90466978541621888"
+    },
+    {
+      "check": "carbon_component_sum:mid_E_72nd:mid_E_72nd__panel_74_58",
+      "status": "pass",
+      "computed": "16.8052028126966140",
+      "original": "16.805202812696614"
+    },
+    {
+      "check": "cost_component_sum:mid_E_72nd:mid_E_72nd__panel_304",
+      "status": "pass",
+      "computed": "119.16312908107554784",
+      "original": "119.16312908107554784"
+    },
+    {
+      "check": "carbon_component_sum:mid_E_72nd:mid_E_72nd__panel_304",
+      "status": "pass",
+      "computed": "17.0485694442707750",
+      "original": "17.048569444270775"
+    },
+    {
+      "check": "cost_component_sum:mid_E_72nd:mid_E_72nd__panel_611",
+      "status": "pass",
+      "computed": "147.6102871482336608",
+      "original": "147.6102871482336608"
+    },
+    {
+      "check": "carbon_component_sum:mid_E_72nd:mid_E_72nd__panel_611",
+      "status": "pass",
+      "computed": "17.3742322282185600",
+      "original": "17.37423222821856"
+    },
+    {
+      "check": "cost_component_sum:mid_E_72nd:mid_E_72nd__solar_average_sized",
+      "status": "pass",
+      "computed": "181.58116749992595",
+      "original": "181.58116749992595"
+    },
+    {
+      "check": "carbon_component_sum:mid_E_72nd:mid_E_72nd__solar_average_sized",
+      "status": "pass",
+      "computed": "17.7631289980340450",
+      "original": "17.763128998034045"
+    },
+    {
+      "check": "cost_component_sum:small_Central_Park_North:small_Central_Park_North__battery_only",
+      "status": "pass",
+      "computed": "84.11292540977818176",
+      "original": "84.11292540977818176"
+    },
+    {
+      "check": "carbon_component_sum:small_Central_Park_North:small_Central_Park_North__battery_only",
+      "status": "pass",
+      "computed": "10.0766253777133910",
+      "original": "10.076625377713391"
+    },
+    {
+      "check": "cost_component_sum:small_Central_Park_North:small_Central_Park_North__panel_74_58",
+      "status": "pass",
+      "computed": "94.30635243680521632",
+      "original": "94.30635243680521632"
+    },
+    {
+      "check": "carbon_component_sum:small_Central_Park_North:small_Central_Park_North__panel_74_58",
+      "status": "pass",
+      "computed": "9.0874649374928630",
+      "original": "9.087464937492863"
+    },
+    {
+      "check": "cost_component_sum:small_Central_Park_North:small_Central_Park_North__panel_304",
+      "status": "pass",
+      "computed": "114.22",
+      "original": "114.22"
+    },
+    {
+      "check": "carbon_component_sum:small_Central_Park_North:small_Central_Park_North__panel_304",
+      "status": "pass",
+      "computed": "6.4464528580464860",
+      "original": "6.446452858046486"
+    },
+    {
+      "check": "cost_component_sum:small_Central_Park_North:small_Central_Park_North__panel_611",
+      "status": "pass",
+      "computed": "144.92",
+      "original": "144.92"
+    },
+    {
+      "check": "carbon_component_sum:small_Central_Park_North:small_Central_Park_North__panel_611",
+      "status": "pass",
+      "computed": "11.6040528580464850",
+      "original": "11.604052858046485"
+    },
+    {
+      "check": "cost_component_sum:small_Central_Park_North:small_Central_Park_North__solar_average_sized",
+      "status": "pass",
+      "computed": "111.91203083336603",
+      "original": "111.91203083336603"
+    },
+    {
+      "check": "carbon_component_sum:small_Central_Park_North:small_Central_Park_North__solar_average_sized",
+      "status": "pass",
+      "computed": "6.0587140380519790",
+      "original": "6.058714038051979"
+    },
+    {
+      "check": "cost_component_sum:large_Columbus_Circle:large_Columbus_Circle__battery_only",
+      "status": "pass",
+      "computed": "90.20186818235156992",
+      "original": "90.20186818235156992"
+    },
+    {
+      "check": "carbon_component_sum:large_Columbus_Circle:large_Columbus_Circle__battery_only",
+      "status": "pass",
+      "computed": "23.1363029166945680",
+      "original": "23.136302916694568"
+    },
+    {
+      "check": "cost_component_sum:large_Columbus_Circle:large_Columbus_Circle__panel_74_58",
+      "status": "pass",
+      "computed": "96.01700331748665024",
+      "original": "96.01700331748665024"
+    },
+    {
+      "check": "carbon_component_sum:large_Columbus_Circle:large_Columbus_Circle__panel_74_58",
+      "status": "pass",
+      "computed": "12.7565007156248000",
+      "original": "12.7565007156248"
+    },
+    {
+      "check": "cost_component_sum:large_Columbus_Circle:large_Columbus_Circle__panel_304",
+      "status": "pass",
+      "computed": "114.22",
+      "original": "114.22"
+    },
+    {
+      "check": "carbon_component_sum:large_Columbus_Circle:large_Columbus_Circle__panel_304",
+      "status": "pass",
+      "computed": "6.4464528580464860",
+      "original": "6.446452858046486"
+    },
+    {
+      "check": "cost_component_sum:large_Columbus_Circle:large_Columbus_Circle__panel_611",
+      "status": "pass",
+      "computed": "144.92",
+      "original": "144.92"
+    },
+    {
+      "check": "carbon_component_sum:large_Columbus_Circle:large_Columbus_Circle__panel_611",
+      "status": "pass",
+      "computed": "11.6040528580464850",
+      "original": "11.604052858046485"
+    },
+    {
+      "check": "cost_component_sum:large_Columbus_Circle:large_Columbus_Circle__solar_average_sized",
+      "status": "pass",
+      "computed": "97.735949833316006",
+      "original": "97.735949833316006"
+    },
+    {
+      "check": "carbon_component_sum:large_Columbus_Circle:large_Columbus_Circle__solar_average_sized",
+      "status": "pass",
+      "computed": "3.6771324300435753",
+      "original": "3.6771324300435753"
+    },
+    {
+      "check": "problem_hash_matches_validation",
+      "status": "pass"
+    },
+    {
+      "check": "problem_hash_matches_scan_and_performance",
+      "status": "pass"
+    },
+    {
+      "check": "solver_source_stable:budgetopt\\__init__.py",
+      "status": "pass"
+    },
+    {
+      "check": "solver_source_stable:budgetopt\\api.py",
+      "status": "pass"
+    },
+    {
+      "check": "solver_source_stable:budgetopt\\cli.py",
+      "status": "pass"
+    },
+    {
+      "check": "solver_source_stable:budgetopt\\generate_case.py",
+      "status": "pass"
+    },
+    {
+      "check": "solver_source_stable:budgetopt\\tests\\test_budgetopt.py",
+      "status": "pass"
+    },
+    {
+      "check": "independent_validation_passed",
+      "status": "pass"
+    },
+    {
+      "check": "performance_no_failed_or_mismatched_completed_runs",
+      "status": "pass"
+    },
+    {
+      "check": "all_result_json_standard",
+      "status": "pass",
+      "files_checked": 59,
+      "failures": []
+    },
+    {
+      "check": "png_readable:01_预算与碳排",
+      "status": "pass",
+      "size_pixels": [
+        2064,
+        1198
+      ]
+    },
+    {
+      "check": "svg_parse_and_text:01_预算与碳排",
+      "status": "pass",
+      "text_nodes": 27
+    },
+    {
+      "check": "png_readable:02_剪枝状态与耗时",
+      "status": "pass",
+      "size_pixels": [
+        2467,
+        1259
+      ]
+    },
+    {
+      "check": "svg_parse_and_text:02_剪枝状态与耗时",
+      "status": "pass",
+      "text_nodes": 33
+    },
+    {
+      "check": "report_present",
+      "status": "pass"
+    }
+  ]
+}

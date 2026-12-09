@@ -1,0 +1,122 @@
+{
+  "status": "pass",
+  "timestamp_utc": "2026-12-09T07:09:13.098096+00:00",
+  "candidate_count": 15,
+  "full_combination_count": 125,
+  "sources": [
+    {
+      "role": "constants",
+      "path": "MicroGreen\\framework\\constants.py",
+      "sha256": "f97bb5f927e39bd1f47d0db60c8c03a5f61f64b275b17b2b87df864361706659"
+    },
+    {
+      "role": "simulator",
+      "path": "MicroGreen\\framework\\heterogeneousDeployment.py",
+      "sha256": "7e43ca0897bf6e9ce46593890baffa9d79047d9cab3e5de1e2433d2fe2974fc1"
+    },
+    {
+      "role": "plotter",
+      "path": "MicroGreen\\scripts\\case_study_plot.py",
+      "sha256": "b997953606d40abc3303b3d4fe2f60bc58f84378def767921c267415a6bce6a2"
+    },
+    {
+      "role": "simulation_table",
+      "path": "results\\author_v0_locked\\fig14_simulate\\tables\\results_df.csv",
+      "sha256": "f54a91c5ac52c9d3b3b06e7b54c2c4b2a5d05e16c04e1a8580d8f4dcbf483906"
+    },
+    {
+      "role": "carbon_table",
+      "path": "results\\author_v0_locked\\fig14_plot\\tables\\filtered_dfs.csv",
+      "sha256": "eb84c2c45c3c4c34163b8232a65c24d540cd5520041d7d322c05fad1c25c18d3"
+    }
+  ],
+  "constants": {
+    "battery_18650_cost": 1.6,
+    "capacitor_switches_cost": 1.83,
+    "solar_panel_per_cm2_cost": 0.1,
+    "per_capacitor_cost": 1,
+    "monetary_cost": {
+      "esp32": 8,
+      "esp32C6": 14.95,
+      "esp32S3": 17.5,
+      "nf52840": 24.95,
+      "rp2040": 4,
+      "rp2350": 7,
+      "stm32f411fe": 16.5,
+      "nxprt1176+TPU": 79.99,
+      "nxprt1176": 35
+    },
+    "voltage_regulator_cost": {
+      "esp32": 6.75,
+      "esp32C6": 6.75,
+      "esp32S3": 6.75,
+      "nf52840": 0,
+      "rp2040": 0,
+      "rp2350": 0,
+      "stm32f411fe": 6.75,
+      "nxprt1176+TPU": 0,
+      "nxprt1176": 0
+    }
+  },
+  "battery_cohorts_formula": "ceil(48*30/730) = 2",
+  "rounding": "none for costs; carbon kept as original CSV total string",
+  "excluded_priced_items": [
+    "LoRa procurement: no author price",
+    "grid charging electricity: no author price",
+    "installation/maintenance/recycling: not included in original priced-component formula"
+  ],
+  "feasibility_limits": "Original aggregate daily execution-time / assumed supply simulation only; no measured hourly finite-storage task completion guarantee.",
+  "carbon_component_roundoff_max_abs_kg": "4.2E-15",
+  "independent_pareto_switches": [
+    {
+      "budget_usd": "261.47874986403244512",
+      "total_cost_usd": "261.47874986403244512",
+      "total_carbon_kg": "49.833461327207772",
+      "candidate_ids": [
+        "battery",
+        "battery",
+        "battery"
+      ]
+    },
+    {
+      "budget_usd": "267.29388499916752544",
+      "total_cost_usd": "267.29388499916752544",
+      "total_carbon_kg": "39.453659126138004",
+      "candidate_ids": [
+        "battery",
+        "battery",
+        "hybrid_s"
+      ]
+    },
+    {
+      "budget_usd": "269.01283151499688120",
+      "total_cost_usd": "269.01283151499688120",
+      "total_carbon_kg": "30.3742908405567793",
+      "candidate_ids": [
+        "battery",
+        "battery",
+        "solar_only"
+      ]
+    },
+    {
+      "budget_usd": "279.20625854202391576",
+      "total_cost_usd": "279.20625854202391576",
+      "total_carbon_kg": "29.3851304003362513",
+      "candidate_ids": [
+        "battery",
+        "hybrid_s",
+        "solar_only"
+      ]
+    },
+    {
+      "budget_usd": "296.81193693858472944",
+      "total_cost_usd": "296.81193693858472944",
+      "total_carbon_kg": "26.3563795008953673",
+      "candidate_ids": [
+        "battery",
+        "solar_only",
+        "solar_only"
+      ]
+    }
+  ]
+}

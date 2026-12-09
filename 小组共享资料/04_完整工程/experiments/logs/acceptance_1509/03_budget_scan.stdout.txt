@@ -1,0 +1,2 @@
+PASS original budget scan: 63 budgets x 4 methods = 252 runs
+{'equal_share': {'feasible_budget_points': 61, 'matches_exact_points': 18, 'strictly_worse_points': 43, 'maximum_gap_kg': '19.4591704866509927', 'maximum_gap_budget_usd': '269.01283151499688120', 'heuristic_carbon_at_maximum_gap_kg': '49.833461327207772'}, 'greedy': {'feasible_budget_points': 61, 'matches_exact_points': 61, 'strictly_worse_points': 0, 'maximum_gap_kg': '0E-15', 'maximum_gap_budget_usd': '261.47874986403244512', 'heuristic_carbon_at_maximum_gap_kg': '49.833461327207772'}}

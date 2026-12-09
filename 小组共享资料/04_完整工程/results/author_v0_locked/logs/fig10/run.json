@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig10",
+    "scripts/network_plot.py"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:22:08.982952+00:00",
+  "finished_utc": "2026-12-09T03:22:11.163099+00:00",
+  "elapsed_seconds": 2.1795306999702007,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 10,
+    "settings": {
+      "workload": "ppd-s",
+      "ips": 0.16666666666666666,
+      "lifetime_years": 2,
+      "power_mode": "AA energy/carbon conversion",
+      "network": "BLE",
+      "batch_minutes": 10,
+      "result_bytes": 4,
+      "raw_bytes": 9216
+    }
+  }
+}

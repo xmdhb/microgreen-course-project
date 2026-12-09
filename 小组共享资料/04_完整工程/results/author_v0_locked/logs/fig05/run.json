@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig05",
+    "scripts/characterization_fig.py"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:20:57.238855+00:00",
+  "finished_utc": "2026-12-09T03:21:00.406317+00:00",
+  "elapsed_seconds": 3.167822799878195,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 5,
+    "settings": {
+      "input": "database/profiling_results.csv",
+      "units": "ms and mJ per inference"
+    }
+  }
+}

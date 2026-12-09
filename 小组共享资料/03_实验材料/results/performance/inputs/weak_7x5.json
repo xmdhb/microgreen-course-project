@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "scenario": {
+    "id": "synthetic_weak_7x5",
+    "data_kind": "synthetic_correctness_fixture",
+    "seed": 20261209,
+    "dominance": "weak",
+    "generation": "cost=j*k**site/1000, carbon=(k-1-j)*k**site/1000; all prefixes nondominated, distinct costs"
+  },
+  "sites": [
+    {
+      "id": "s0",
+      "name": "synthetic_0",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "0.004",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "0.001",
+          "carbon_kg": "0.003",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "0.002",
+          "carbon_kg": "0.002",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "0.003",
+          "carbon_kg": "0.001",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "0.004",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "name": "synthetic_1",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "0.020",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "0.005",
+          "carbon_kg": "0.015",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "0.010",
+          "carbon_kg": "0.010",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "0.015",
+          "carbon_kg": "0.005",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "0.020",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "synthetic_2",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "0.100",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "0.025",
+          "carbon_kg": "0.075",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "0.050",
+          "carbon_kg": "0.050",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "0.075",
+          "carbon_kg": "0.025",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "0.100",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "synthetic_3",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "0.500",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "0.125",
+          "carbon_kg": "0.375",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "0.250",
+          "carbon_kg": "0.250",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "0.375",
+          "carbon_kg": "0.125",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "0.500",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "name": "synthetic_4",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "2.500",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "0.625",
+          "carbon_kg": "1.875",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "1.250",
+          "carbon_kg": "1.250",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "1.875",
+          "carbon_kg": "0.625",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "2.500",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "name": "synthetic_5",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "12.500",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "3.125",
+          "carbon_kg": "9.375",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "6.250",
+          "carbon_kg": "6.250",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "9.375",
+          "carbon_kg": "3.125",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "12.500",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "name": "synthetic_6",
+      "candidates": [
+        {
+          "id": "c0",
+          "cost_usd": "0.000",
+          "carbon_kg": "62.500",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c1",
+          "cost_usd": "15.625",
+          "carbon_kg": "46.875",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c2",
+          "cost_usd": "31.250",
+          "carbon_kg": "31.250",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c3",
+          "cost_usd": "46.875",
+          "carbon_kg": "15.625",
+          "feasible": true,
+          "configuration": {}
+        },
+        {
+          "id": "c4",
+          "cost_usd": "62.500",
+          "carbon_kg": "0.000",
+          "feasible": true,
+          "configuration": {}
+        }
+      ]
+    }
+  ]
+}

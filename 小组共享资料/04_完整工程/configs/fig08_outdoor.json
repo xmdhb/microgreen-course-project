@@ -1,0 +1,8 @@
+{
+  "workload": "kws-l",
+  "ips": 1,
+  "lifetime_years": 1,
+  "irradiance_uW_cm2": 60000,
+  "solar_panel_area_cap_cm2": 611,
+  "modes": ["solar"]
+}

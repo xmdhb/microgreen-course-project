@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\实验\scripts\write_report.py", line 168, in <module>
+    main()
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\实验\scripts\write_report.py", line 36, in main
+    assert len(ref) == 1
+           ^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,252 @@
+{
+  "github_commit": "90193d7d0e59f7231260aebe9e058a67ed798b00",
+  "archive": "Zenodo 19501837 v0",
+  "critical_files": 28,
+  "critical_matches": 27,
+  "critical_differences": [
+    {
+      "path": "README.md",
+      "bytes": 4251,
+      "sha256": "728ee0459d8bebc809ea4515a1faca6a77bda7a3d7b4f785c9fb972e7f906606",
+      "git_blob_sha": "d5d481893f70ef1598c39ccbbb74574b37ddd804",
+      "github_sha": "945e86c033d3fd3ba94a953038c92fdc3cf9767b",
+      "matches_current": false
+    }
+  ],
+  "critical_details": [
+    {
+      "path": "database/board_carbon.csv",
+      "bytes": 800,
+      "sha256": "008bd56c4cb4ec888cbda45b580f72c0645bf6ba4c14ce041dd36e80117e7d85",
+      "git_blob_sha": "54e040930b9a9839a5c0aee27665ca1be05b4ae9",
+      "github_sha": "54e040930b9a9839a5c0aee27665ca1be05b4ae9",
+      "matches_current": true
+    },
+    {
+      "path": "database/profiling_results.csv",
+      "bytes": 2548,
+      "sha256": "baeb2b7ab4842af017d25e286f7b9c603985c30e6f0f052de251a323c1ef89ef",
+      "git_blob_sha": "905f91cc42d216a0105dbcf7ab3205ca03d180e1",
+      "github_sha": "905f91cc42d216a0105dbcf7ab3205ca03d180e1",
+      "matches_current": true
+    },
+    {
+      "path": "framework/battery_only.py",
+      "bytes": 7030,
+      "sha256": "0b8e630d06764b19913933e3286289921b013f703402e87958c5ab85fc2d0f6f",
+      "git_blob_sha": "6582fe8b77bf8c1e6a8586ae390f18b46b4cc447",
+      "github_sha": "6582fe8b77bf8c1e6a8586ae390f18b46b4cc447",
+      "matches_current": true
+    },
+    {
+      "path": "framework/constants.py",
+      "bytes": 6162,
+      "sha256": "f97bb5f927e39bd1f47d0db60c8c03a5f61f64b275b17b2b87df864361706659",
+      "git_blob_sha": "ccecb2d2536cfcdf4334ac9440c4618eedb7500f",
+      "github_sha": "ccecb2d2536cfcdf4334ac9440c4618eedb7500f",
+      "matches_current": true
+    },
+    {
+      "path": "framework/helper.py",
+      "bytes": 2296,
+      "sha256": "d16598d1022ee344f9c2617fdd51a4d4212a44a751399303f228493897ffd76e",
+      "git_blob_sha": "8c5b8cecc04fd79c953ba7aaab4dbb5e1df3302a",
+      "github_sha": "8c5b8cecc04fd79c953ba7aaab4dbb5e1df3302a",
+      "matches_current": true
+    },
+    {
+      "path": "framework/heterogeneousDeployment.py",
+      "bytes": 12155,
+      "sha256": "7e43ca0897bf6e9ce46593890baffa9d79047d9cab3e5de1e2433d2fe2974fc1",
+      "git_blob_sha": "433be0cd88c546fb9eb57e5abc1267d6af44f5e3",
+      "github_sha": "433be0cd88c546fb9eb57e5abc1267d6af44f5e3",
+      "matches_current": true
+    },
+    {
+      "path": "framework/hybrid.py",
+      "bytes": 10861,
+      "sha256": "c6f3bb668469a128491e891fa4085bde355b369e8b44244fa8f5fe58848416cb",
+      "git_blob_sha": "499250a5eb60bf60bb9d4f9205b6cd79d56cc1a2",
+      "github_sha": "499250a5eb60bf60bb9d4f9205b6cd79d56cc1a2",
+      "matches_current": true
+    },
+    {
+      "path": "framework/main.py",
+      "bytes": 12502,
+      "sha256": "b59755bf96e4786baf92a9c9f60bc265145cfc2c730d78aba3cfcc3f1bc4c2c9",
+      "git_blob_sha": "803260213612111150365c232c3853d52e99acd6",
+      "github_sha": "803260213612111150365c232c3853d52e99acd6",
+      "matches_current": true
+    },
+    {
+      "path": "framework/Mobisys_battery_plots.py",
+      "bytes": 11596,
+      "sha256": "6c465f88e3525bfc5b5f90d246b1146e990ec09b22dca2617477650a611cd7f4",
+      "git_blob_sha": "0a33153386950fc83188d6ff939f9a2097b69741",
+      "github_sha": "0a33153386950fc83188d6ff939f9a2097b69741",
+      "matches_current": true
+    },
+    {
+      "path": "framework/Mobisys_lifetime_plots.py",
+      "bytes": 3679,
+      "sha256": "a462b0553de4c298e31a0c7da54318c394a429f3b03a699d5836c81d3bcf0433",
+      "git_blob_sha": "39e0f5f07214e2e288239baa918e0f3dbe90d7f4",
+      "github_sha": "39e0f5f07214e2e288239baa918e0f3dbe90d7f4",
+      "matches_current": true
+    },
+    {
+      "path": "framework/Mobisys_solar_plots.py",
+      "bytes": 9813,
+      "sha256": "18176aadf95cf467124e041572045d0b93cf8458b677f28afc7268df7e2b7807",
+      "git_blob_sha": "9331524639ec4830340fa7abf3eeeaaafc659986",
+      "github_sha": "9331524639ec4830340fa7abf3eeeaaafc659986",
+      "matches_current": true
+    },
+    {
+      "path": "framework/solar_only.py",
+      "bytes": 9009,
+      "sha256": "ffbed540f9fe1bcab7da4e7a90d3341ff06fc07365bbe095349cc0b3949bf8ad",
+      "git_blob_sha": "7ab540e61511a78e193ab02a8294a6c5addad1db",
+      "github_sha": "7ab540e61511a78e193ab02a8294a6c5addad1db",
+      "matches_current": true
+    },
+    {
+      "path": "framework/synthetic_traces/solar_pkl/synthetic_irradiance_day_0_10000_1s_sinwave.pkl",
+      "bytes": 3456876,
+      "sha256": "2a8798f866a67d11f84911bd723b439b0d4ce56f6b8b365639035a2ae55b4952",
+      "git_blob_sha": "7212ccc07e2becd2ca957e0ee7d86acd522eda03",
+      "github_sha": "7212ccc07e2becd2ca957e0ee7d86acd522eda03",
+      "matches_current": true
+    },
+    {
+      "path": "framework/synthetic_traces/solar_pkl/synthetic_irradiance_day_0_50000_1s_sinwave.pkl",
+      "bytes": 3456876,
+      "sha256": "5451811eb1f8ef50bb395077036df38d65ef454bfae2fa311f3de7e20933b5b8",
+      "git_blob_sha": "f14b80b5628dd987ec602d29847a849792c8d665",
+      "github_sha": "f14b80b5628dd987ec602d29847a849792c8d665",
+      "matches_current": true
+    },
+    {
+      "path": "framework/synthetic_traces/solar_pkl/synthetic_irradiance_day_0_5000_1s_sinwave.pkl",
+      "bytes": 3456876,
+      "sha256": "0aadc93989b07031b5e92787f66c4d01f992a0beb8a67515e22e7c8f4ee70429",
+      "git_blob_sha": "564c11be7471fbc4a41214fdcc63ac307c5f16e3",
+      "github_sha": "564c11be7471fbc4a41214fdcc63ac307c5f16e3",
+      "matches_current": true
+    },
+    {
+      "path": "framework/synthetic_traces/visitorFlow_pkl/large_Columbus_Circle.pkl",
+      "bytes": 3456764,
+      "sha256": "2e64d71bc10e7ec2816dbf0912d90d2d5c34876ef0ae730019f73f57a551d5e1",
+      "git_blob_sha": "68f077e651492cafe4a135a76e45cc82dc027d04",
+      "github_sha": "68f077e651492cafe4a135a76e45cc82dc027d04",
+      "matches_current": true
+    },
+    {
+      "path": "framework/synthetic_traces/visitorFlow_pkl/mid_E_72nd.pkl",
+      "bytes": 3456764,
+      "sha256": "2cd6734f458f8934e562646bf409961eafeca32b715b685f3cfc4fb8cfeb738c",
+      "git_blob_sha": "f2f9c99d1e9845c6e22afccb3c55a691584091f3",
+      "github_sha": "f2f9c99d1e9845c6e22afccb3c55a691584091f3",
+      "matches_current": true
+    },
+    {
+      "path": "framework/synthetic_traces/visitorFlow_pkl/small_Central_Park_North.pkl",
+      "bytes": 3456764,
+      "sha256": "7ee6a26d58469712fc8464951c0c43daef950e171042c1244d64a0adba28c0d8",
+      "git_blob_sha": "ae63beb3db887b69e7ad149269ebb268923ba621",
+      "github_sha": "ae63beb3db887b69e7ad149269ebb268923ba621",
+      "matches_current": true
+    },
+    {
+      "path": "README.md",
+      "bytes": 4251,
+      "sha256": "728ee0459d8bebc809ea4515a1faca6a77bda7a3d7b4f785c9fb972e7f906606",
+      "git_blob_sha": "d5d481893f70ef1598c39ccbbb74574b37ddd804",
+      "github_sha": "945e86c033d3fd3ba94a953038c92fdc3cf9767b",
+      "matches_current": false
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 1238,
+      "sha256": "ecf5afd58808ab6306fda2dc66f29f2604a37b7457e511a93d5b155ccaa84896",
+      "git_blob_sha": "2b51a551b4499e682aed27a17ade991ea07b67fb",
+      "github_sha": "2b51a551b4499e682aed27a17ade991ea07b67fb",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/board_carbon_csv_generator.py",
+      "bytes": 4198,
+      "sha256": "899b1d076b6d3ad9468187e13112388d76a57c24e224032ef9bd390702d6aa62",
+      "git_blob_sha": "c604c2577a554cd4ac2e3c777bc6abd751b06239",
+      "github_sha": "c604c2577a554cd4ac2e3c777bc6abd751b06239",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/carbon_component_composition_plotter.py",
+      "bytes": 2481,
+      "sha256": "614d745eaf245abb683f610f84bce9a37a3760a7e54c4268d626858939d02df3",
+      "git_blob_sha": "f46d625bed51bb08d54adf293a6d0460ad3c7957",
+      "github_sha": "f46d625bed51bb08d54adf293a6d0460ad3c7957",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/case_study_plot.py",
+      "bytes": 20843,
+      "sha256": "b997953606d40abc3303b3d4fe2f60bc58f84378def767921c267415a6bce6a2",
+      "git_blob_sha": "2f123d289ef02c6cbbd3bbd0a49d2b877c0adecf",
+      "github_sha": "2f123d289ef02c6cbbd3bbd0a49d2b877c0adecf",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/characterization_fig.py",
+      "bytes": 6009,
+      "sha256": "7c5a0e080f4f4bbc1ee1ae42ea7345e97757f8ba72e011a34253e3756ddd13b7",
+      "git_blob_sha": "16654de2bd04d91ced66c1a36f4fe45f8e2c3a6a",
+      "github_sha": "16654de2bd04d91ced66c1a36f4fe45f8e2c3a6a",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/network_plot.py",
+      "bytes": 6994,
+      "sha256": "5439d39f4e6a4c4a771386ff9e01422ec158659442a4f87995263521498da1bd",
+      "git_blob_sha": "5d72169e4c98928e926a969e7462e2c1fd85fe59",
+      "github_sha": "5d72169e4c98928e926a969e7462e2c1fd85fe59",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/overall_eval_carbon.py",
+      "bytes": 16130,
+      "sha256": "f68d85baeb45255a98f18958faf4b00585ecd57fa8b41b4d6f49e66a13853a09",
+      "git_blob_sha": "56749e0c24c8d61d1f1af1dd08ba44c4dcbaf599",
+      "github_sha": "56749e0c24c8d61d1f1af1dd08ba44c4dcbaf599",
+      "matches_current": true
+    },
+    {
+      "path": "scripts/overall_eval_energy.py",
+      "bytes": 4166,
+      "sha256": "979d614f40d0b470dee5be3dd94141fb8628247b31d5a38dcd4f361111055443",
+      "git_blob_sha": "860b3bf00ba88fb6969aaab6898ec8ce12b05667",
+      "github_sha": "860b3bf00ba88fb6969aaab6898ec8ce12b05667",
+      "matches_current": true
+    },
+    {
+      "path": "setup.sh",
+      "bytes": 823,
+      "sha256": "e42454ace9d9d3d05753fe2ff1318b7b085968a4b8feef44def811dd37ebdcdd",
+      "git_blob_sha": "3f1988c55f71e2d00668c33fdae4a02228d49b0d",
+      "github_sha": "3f1988c55f71e2d00668c33fdae4a02228d49b0d",
+      "matches_current": true
+    }
+  ],
+  "archive_files": 4010,
+  "all_matches": 4009,
+  "gitlinks_in_current": [
+    {
+      "path": "EmbodiedCarbonModeling",
+      "mode": "160000",
+      "type": "commit",
+      "sha": "e628e0cc8b5eecdc4586f4660bc5379b1e366cce"
+    }
+  ]
+}

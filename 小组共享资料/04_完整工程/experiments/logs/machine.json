@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-12-09T15:02:10.6568973+08:00",
+  "cpu": [
+    {
+      "Name": "Intel(R) Core(TM) i5-14600KF",
+      "NumberOfCores": 14,
+      "NumberOfLogicalProcessors": 20,
+      "MaxClockSpeed": 3500
+    }
+  ],
+  "computer": {
+    "TotalPhysicalMemory": 34104332288
+  },
+  "os": {
+    "Caption": "Microsoft Windows 11 家庭版 中文版",
+    "Version": "10.0.26300",
+    "OSArchitecture": "64 位"
+  }
+}

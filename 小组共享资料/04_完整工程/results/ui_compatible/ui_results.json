@@ -1,0 +1,241 @@
+[
+  {
+    "phase": "initial",
+    "exceptions": [],
+    "checkboxes": [
+      {
+        "label": "Use Solar Energy Harvesting",
+        "value": true
+      },
+      {
+        "label": "Use Battery Power",
+        "value": true
+      },
+      {
+        "label": "Use Both (Hybrid Power Mode)",
+        "value": true
+      }
+    ],
+    "selectboxes": [
+      {
+        "label": "Select Workload",
+        "value": "kws-l"
+      }
+    ],
+    "sliders": [
+      {
+        "label": "Inferences Per Second",
+        "value": 0.01
+      },
+      {
+        "label": "Deployment Lifetime (Years)",
+        "value": 2.0
+      },
+      {
+        "label": "Irradiance (uW/cm²)",
+        "value": 1000
+      },
+      {
+        "label": "Max Solar Panel Area (cm²)",
+        "value": 200
+      }
+    ],
+    "subheaders": [
+      "Embodied Carbon for kws-l (Solar Harvesting Mode)",
+      "Monetary Cost for kws-l (Solar Harvesting Mode)",
+      "Embodied Carbon for kws-l (Battery Powered Mode)",
+      "Monetary Cost for kws-l (Battery Powered Mode)",
+      "Embodied Carbon for kws-l (Hybrid Power Mode)",
+      "Monetary Cost for kws-l (Hybrid Power Mode)",
+      "Total Carbon Emissions vs Monetary Cost",
+      "Total Carbon Emissions Over Deployment Lifetime"
+    ],
+    "plots": [
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_00.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_00.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_01.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_01.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_02.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_02.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_03.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_03.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_04.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_04.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_05.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_05.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_06.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_06.png"
+      },
+      {
+        "phase": "initial",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_07.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\initial_07.png"
+      }
+    ]
+  },
+  {
+    "phase": "solar_outdoor",
+    "exceptions": [],
+    "checkboxes": [
+      {
+        "label": "Use Solar Energy Harvesting",
+        "value": true
+      },
+      {
+        "label": "Use Battery Power",
+        "value": false
+      },
+      {
+        "label": "Use Both (Hybrid Power Mode)",
+        "value": false
+      }
+    ],
+    "selectboxes": [
+      {
+        "label": "Select Workload",
+        "value": "kws-l"
+      }
+    ],
+    "sliders": [
+      {
+        "label": "Inferences Per Second",
+        "value": 1.0
+      },
+      {
+        "label": "Deployment Lifetime (Years)",
+        "value": 1.0
+      },
+      {
+        "label": "Irradiance (uW/cm²)",
+        "value": 60000
+      }
+    ],
+    "subheaders": [
+      "Embodied Carbon for kws-l (Solar Harvesting Mode)",
+      "Monetary Cost for kws-l (Solar Harvesting Mode)",
+      "Total Carbon Emissions vs Monetary Cost",
+      "Total Carbon Emissions Over Deployment Lifetime"
+    ],
+    "plots": [
+      {
+        "phase": "solar_outdoor",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_08.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_08.png"
+      },
+      {
+        "phase": "solar_outdoor",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_09.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_09.png"
+      },
+      {
+        "phase": "solar_outdoor",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_10.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_10.png"
+      },
+      {
+        "phase": "solar_outdoor",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_11.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\solar_outdoor_11.png"
+      }
+    ]
+  },
+  {
+    "phase": "hybrid_only",
+    "exceptions": [],
+    "checkboxes": [
+      {
+        "label": "Use Solar Energy Harvesting",
+        "value": false
+      },
+      {
+        "label": "Use Battery Power",
+        "value": false
+      },
+      {
+        "label": "Use Both (Hybrid Power Mode)",
+        "value": true
+      }
+    ],
+    "selectboxes": [
+      {
+        "label": "Select Workload",
+        "value": "kws-s"
+      }
+    ],
+    "sliders": [
+      {
+        "label": "Inferences Per Second",
+        "value": 10.0
+      },
+      {
+        "label": "Deployment Lifetime (Years)",
+        "value": 5.0
+      },
+      {
+        "label": "Irradiance (uW/cm²)",
+        "value": 400
+      },
+      {
+        "label": "Max Solar Panel Area (cm²)",
+        "value": 275
+      }
+    ],
+    "subheaders": [
+      "Embodied Carbon for kws-s (Hybrid Power Mode)",
+      "Monetary Cost for kws-s (Hybrid Power Mode)",
+      "Total Carbon Emissions vs Monetary Cost"
+    ],
+    "plots": [
+      {
+        "phase": "hybrid_only",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_12.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_12.png"
+      },
+      {
+        "phase": "hybrid_only",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_13.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_13.png"
+      },
+      {
+        "phase": "hybrid_only",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_14.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_14.png"
+      },
+      {
+        "phase": "hybrid_only",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_15.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_15.png"
+      },
+      {
+        "phase": "hybrid_only",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_16.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_16.png"
+      },
+      {
+        "phase": "hybrid_only",
+        "data": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_17.data.json",
+        "image": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\ui_compatible\\hybrid_only_17.png"
+      }
+    ]
+  }
+]

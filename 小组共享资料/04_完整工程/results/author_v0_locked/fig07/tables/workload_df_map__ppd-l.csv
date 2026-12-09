@@ -1,0 +1,9 @@
+,Devices,Model,inference energy (mJ),Total Processing Time (us)
+24,esp32,ppd-l,128.869,622539
+25,esp32C6,ppd-l,67.804,425981
+26,esp32S3,ppd-l,28.233,87554
+27,nf52840,ppd-l,260.794,10060711
+28,rp2040,ppd-l,69.243,744845
+29,rp2350,ppd-l,12.886,198795
+30,stm32f411fe,ppd-l,565.373,12936445
+31,nxprt1176+TPU,ppd-l,23.81077179,34147

@@ -1,0 +1,2 @@
+saved: figures/energy_optimal_device_rank_vs_ips.pdf
+Exported 1 native figures and numerical evidence to C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\results\author_v0_locked\fig07

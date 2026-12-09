@@ -1,0 +1,3992 @@
+{
+  "schema_version": 1,
+  "scenario": {
+    "id": "copied_original_6",
+    "data_kind": "synthetic_scaling_by_repeated_original_candidates",
+    "original_site_count": 3,
+    "site_count": 6,
+    "seed": 20261209
+  },
+  "sites": [
+    {
+      "id": "copy_00",
+      "name": "Synthetic copy 0 of mid_E_72nd",
+      "candidates": [
+        {
+          "id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "0",
+              "unit_cost_usd": "1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "0",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "2.2418613349695917",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.58697813595134672",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "2.2418613349695917",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.58697813595134672",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 0,
+            "simulation_csv_line": 2,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 0,
+            "carbon_csv_line": 2,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.3202659814357324",
+              "num_batteries_needed_for_two_weeks": "2.2418613349695917",
+              "battery_grid_carbon_kg": "0.0044579103019965335",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.0",
+              "capacitor_switch_carbon": "0.0",
+              "battery_18650_carbon_per_2_years": "4.4837226699391834",
+              "total_embodied_carbon_kg": "5.71741952798567",
+              "SOLAR_PANEL_AREA_CM2": "0.0",
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "0.0",
+              "board": "1.2336968580464862",
+              "capacitor": "0.0",
+              "switch": "0.0",
+              "battery_18650": "8.967445339878369",
+              "battery_grid_operational": "6.419390834874959",
+              "total_carbon_kgCO2e": "16.620533032799813"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__panel_74_58",
+          "cost_usd": "97.90466978541621888",
+          "carbon_kg": "16.805202812696614",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_74_58",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "74.58",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "2.0708343079425684",
+            "battery_18650_replacement_quantity": "2.0708343079425684",
+            "battery_18650_lifetime_quantity": "4.1416686158851368",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "7.458",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "3.31333489270810944",
+            "battery_replacement": "3.31333489270810944",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "74.58",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "7.458",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "2.0708343079425684",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.31333489270810944",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "2.0708343079425684",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.31333489270810944",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "1.2529439999999998",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "8.283337231770274",
+            "battery_grid_operational": "5.929668722879857",
+            "author_float_reconciliation": "-0.0000000000000030"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 3,
+            "simulation_csv_line": 5,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 1,
+            "carbon_csv_line": 3,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.2958335490035437",
+              "num_batteries_needed_for_two_weeks": "2.0708343079425684",
+              "battery_grid_carbon_kg": "0.004117825501999926",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "4.141668615885137",
+              "total_embodied_carbon_kg": "6.733865473931623",
+              "SOLAR_PANEL_AREA_CM2": "74.58",
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "1.2529439999999998",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "8.283337231770274",
+              "battery_grid_operational": "5.929668722879857",
+              "total_carbon_kgCO2e": "16.805202812696614"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__panel_304",
+          "cost_usd": "119.16312908107554784",
+          "carbon_kg": "17.048569444270775",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_304",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "304.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "1.5447278378361087",
+            "battery_18650_replacement_quantity": "1.5447278378361087",
+            "battery_18650_lifetime_quantity": "3.0894556756722174",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "30.40",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "2.47156454053777392",
+            "battery_replacement": "2.47156454053777392",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "304.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "30.40",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "1.5447278378361087",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.47156454053777392",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "1.5447278378361087",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.47156454053777392",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "5.1072",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "6.178911351344435",
+            "battery_grid_operational": "4.423205234879855",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 6,
+            "simulation_csv_line": 8,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 2,
+            "carbon_csv_line": 4,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.22067548184547936",
+              "num_batteries_needed_for_two_weeks": "1.5447278378361087",
+              "battery_grid_carbon_kg": "0.0030716703019999657",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "3.0894556756722173",
+              "total_embodied_carbon_kg": "9.535908533718704",
+              "SOLAR_PANEL_AREA_CM2": "304.0",
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "5.1072",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "6.178911351344435",
+              "battery_grid_operational": "4.423205234879855",
+              "total_carbon_kgCO2e": "17.048569444270775"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__panel_611",
+          "cost_usd": "147.6102871482336608",
+          "carbon_kg": "17.37423222821856",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_611",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "611.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0.840714733823019",
+            "battery_18650_replacement_quantity": "0.840714733823019",
+            "battery_18650_lifetime_quantity": "1.681429467646038",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "61.10",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "1.3451435741168304",
+            "battery_replacement": "1.3451435741168304",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "611.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "61.10",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0.840714733823019",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.3451435741168304",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0.840714733823019",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.3451435741168304",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "10.2648",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "3.362858935292076",
+            "battery_grid_operational": "2.40732043488",
+            "author_float_reconciliation": "-0.0000000000000022"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 9,
+            "simulation_csv_line": 11,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 3,
+            "carbon_csv_line": 5,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.12010218127218215",
+              "num_batteries_needed_for_two_weeks": "0.840714733823019",
+              "battery_grid_carbon_kg": "0.0016717503020000123",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "1.681429467646038",
+              "total_embodied_carbon_kg": "13.285482325692524",
+              "SOLAR_PANEL_AREA_CM2": "611.0",
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "10.2648",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "3.362858935292076",
+              "battery_grid_operational": "2.40732043488",
+              "total_carbon_kgCO2e": "17.37423222821856"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__solar_average_sized",
+          "cost_usd": "181.58116749992595",
+          "carbon_kg": "17.763128998034045",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "solar_average_sized",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "977.6116749992595",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "97.76116749992595",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "977.6116749992595",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "97.76116749992595",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "16.42387613998756",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 12,
+            "simulation_csv_line": 14,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 4,
+            "carbon_csv_line": 6,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "17.763128998034045",
+              "SOLAR_PANEL_AREA_CM2": "977.6116749992595",
+              "solar_panel_size_cm2": "977.6116749992595",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "977.6116749992595",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "16.42387613998756",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "17.763128998034045"
+            },
+            "nonfinite_source_field_excluded": [
+              "solar_panel_carbon"
+            ],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        }
+      ]
+    },
+    {
+      "id": "copy_01",
+      "name": "Synthetic copy 1 of small_Central_Park_North",
+      "candidates": [
+        {
+          "id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "0",
+              "unit_cost_usd": "1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "0",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "1.2884141905556818",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.06146270488909088",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "1.2884141905556818",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.06146270488909088",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 1,
+            "simulation_csv_line": 3,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 5,
+            "carbon_csv_line": 7,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.18405924651945957",
+              "num_batteries_needed_for_two_weeks": "1.2884141905556818",
+              "battery_grid_carbon_kg": "0.002561994276002966",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.0",
+              "capacitor_switch_carbon": "0.0",
+              "battery_18650_carbon_per_2_years": "2.5768283811113637",
+              "total_embodied_carbon_kg": "3.81052523915785",
+              "SOLAR_PANEL_AREA_CM2": "0.0",
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "0.0",
+              "board": "1.2336968580464862",
+              "capacitor": "0.0",
+              "switch": "0.0",
+              "battery_18650": "5.153656762222728",
+              "battery_grid_operational": "3.689271757444176",
+              "total_carbon_kgCO2e": "10.076625377713391"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__panel_74_58",
+          "cost_usd": "94.30635243680521632",
+          "carbon_kg": "9.087464937492863",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_74_58",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "74.58",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0.9463601365016301",
+            "battery_18650_replacement_quantity": "0.9463601365016301",
+            "battery_18650_lifetime_quantity": "1.8927202730032602",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "7.458",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "1.51417621840260816",
+            "battery_replacement": "1.51417621840260816",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "74.58",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "7.458",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0.9463601365016301",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.51417621840260816",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0.9463601365016301",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.51417621840260816",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "1.2529439999999998",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "3.78544054600652",
+            "battery_grid_operational": "2.709827533439856",
+            "author_float_reconciliation": "0.0000000000000010"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 4,
+            "simulation_csv_line": 6,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 6,
+            "carbon_csv_line": 8,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.13519438165438077",
+              "num_batteries_needed_for_two_weeks": "0.9463601365016301",
+              "battery_grid_carbon_kg": "0.001881824675999988",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "1.8927202730032602",
+              "total_embodied_carbon_kg": "4.484917131049746",
+              "SOLAR_PANEL_AREA_CM2": "74.58",
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "1.2529439999999998",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "3.78544054600652",
+              "battery_grid_operational": "2.709827533439856",
+              "total_carbon_kgCO2e": "9.087464937492863"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__panel_304",
+          "cost_usd": "114.22",
+          "carbon_kg": "6.446452858046486",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_304",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "304.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "30.40",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "304.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "30.40",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "5.1072",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000002"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 7,
+            "simulation_csv_line": 9,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 7,
+            "carbon_csv_line": 9,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.02375710028577194",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "6.446452858046486",
+              "SOLAR_PANEL_AREA_CM2": "304.0",
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "5.1072",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "6.446452858046486"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__panel_611",
+          "cost_usd": "144.92",
+          "carbon_kg": "11.604052858046485",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_611",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "611.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "61.10",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "611.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "61.10",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "10.2648",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 10,
+            "simulation_csv_line": 12,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 8,
+            "carbon_csv_line": 10,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.016326309725271944",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "11.604052858046485",
+              "SOLAR_PANEL_AREA_CM2": "611.0",
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "10.2648",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "11.604052858046485"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__solar_average_sized",
+          "cost_usd": "111.91203083336603",
+          "carbon_kg": "6.058714038051979",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "solar_average_sized",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "280.9203083336603",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "28.09203083336603",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "280.9203083336603",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "28.09203083336603",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "4.719461180005492",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "0.0000000000000008"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 13,
+            "simulation_csv_line": 15,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 9,
+            "carbon_csv_line": 11,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "6.058714038051979",
+              "SOLAR_PANEL_AREA_CM2": "280.9203083336603",
+              "solar_panel_size_cm2": "280.9203083336603",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "280.9203083336603",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "4.719461180005492",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "6.058714038051979"
+            },
+            "nonfinite_source_field_excluded": [
+              "solar_panel_carbon"
+            ],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        }
+      ]
+    },
+    {
+      "id": "copy_02",
+      "name": "Synthetic copy 2 of large_Columbus_Circle",
+      "candidates": [
+        {
+          "id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "0",
+              "unit_cost_usd": "1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "0",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "3.1912088069848656",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "5.10593409117578496",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "3.1912088069848656",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "5.10593409117578496",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 2,
+            "simulation_csv_line": 4,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 10,
+            "carbon_csv_line": 12,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.4558870488664858",
+              "num_batteries_needed_for_two_weeks": "3.1912088069848656",
+              "battery_grid_carbon_kg": "0.006345674187992163",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.0",
+              "capacitor_switch_carbon": "0.0",
+              "battery_18650_carbon_per_2_years": "6.382417613969731",
+              "total_embodied_carbon_kg": "7.616114472016218",
+              "SOLAR_PANEL_AREA_CM2": "0.0",
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "0.0",
+              "board": "1.2336968580464862",
+              "capacitor": "0.0",
+              "switch": "0.0",
+              "battery_18650": "12.764835227939463",
+              "battery_grid_operational": "9.137770830708623",
+              "total_carbon_kgCO2e": "23.136302916694568"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__panel_74_58",
+          "cost_usd": "96.01700331748665024",
+          "carbon_kg": "12.7565007156248",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_74_58",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "74.58",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "1.4809385367145782",
+            "battery_18650_replacement_quantity": "1.4809385367145782",
+            "battery_18650_lifetime_quantity": "2.9618770734291564",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "7.458",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "2.36950165874332512",
+            "battery_replacement": "2.36950165874332512",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "74.58",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "7.458",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "1.4809385367145782",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.36950165874332512",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "1.4809385367145782",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.36950165874332512",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "1.2529439999999998",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "5.923754146858313",
+            "battery_grid_operational": "4.24054971072",
+            "author_float_reconciliation": "0.0000000000000010"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 5,
+            "simulation_csv_line": 7,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 11,
+            "carbon_csv_line": 13,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.21156272454272526",
+              "num_batteries_needed_for_two_weeks": "1.4809385367145782",
+              "battery_grid_carbon_kg": "0.00294482618800001",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "2.9618770734291564",
+              "total_embodied_carbon_kg": "5.554073931475642",
+              "SOLAR_PANEL_AREA_CM2": "74.58",
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "1.2529439999999998",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "5.923754146858313",
+              "battery_grid_operational": "4.24054971072",
+              "total_carbon_kgCO2e": "12.7565007156248"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__panel_304",
+          "cost_usd": "114.22",
+          "carbon_kg": "6.446452858046486",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_304",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "304.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "30.40",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "304.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "30.40",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "5.1072",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000002"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 8,
+            "simulation_csv_line": 10,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 12,
+            "carbon_csv_line": 14,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0182519192261911",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "6.446452858046486",
+              "SOLAR_PANEL_AREA_CM2": "304.0",
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "5.1072",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "6.446452858046486"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__panel_611",
+          "cost_usd": "144.92",
+          "carbon_kg": "11.604052858046485",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_611",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "611.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "61.10",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "611.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "61.10",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "10.2648",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 11,
+            "simulation_csv_line": 13,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 13,
+            "carbon_csv_line": 15,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.012690820237306086",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "11.604052858046485",
+              "SOLAR_PANEL_AREA_CM2": "611.0",
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "10.2648",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "11.604052858046485"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__solar_average_sized",
+          "cost_usd": "97.735949833316006",
+          "carbon_kg": "3.6771324300435753",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "solar_average_sized",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "139.15949833316006",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "13.915949833316006",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "139.15949833316006",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "13.915949833316006",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "2.337879571997089",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "0.0000000000000001"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 14,
+            "simulation_csv_line": 16,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 14,
+            "carbon_csv_line": 16,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "3.6771324300435753",
+              "SOLAR_PANEL_AREA_CM2": "139.15949833316006",
+              "solar_panel_size_cm2": "139.15949833316006",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "139.15949833316006",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "2.337879571997089",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "3.6771324300435753"
+            },
+            "nonfinite_source_field_excluded": [
+              "solar_panel_carbon"
+            ],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        }
+      ]
+    },
+    {
+      "id": "copy_03",
+      "name": "Synthetic copy 3 of mid_E_72nd",
+      "candidates": [
+        {
+          "id": "mid_E_72nd__battery_only",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "2.2418613349695917",
+            "battery_18650_replacement_quantity": "2.2418613349695917",
+            "battery_18650_lifetime_quantity": "4.4837226699391834",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "3.58697813595134672",
+            "battery_replacement": "3.58697813595134672",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "0",
+              "unit_cost_usd": "1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "0",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "2.2418613349695917",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.58697813595134672",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "2.2418613349695917",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.58697813595134672",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "8.967445339878369",
+            "battery_grid_operational": "6.419390834874959",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 0,
+            "simulation_csv_line": 2,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 0,
+            "carbon_csv_line": 2,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.3202659814357324",
+              "num_batteries_needed_for_two_weeks": "2.2418613349695917",
+              "battery_grid_carbon_kg": "0.0044579103019965335",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.0",
+              "capacitor_switch_carbon": "0.0",
+              "battery_18650_carbon_per_2_years": "4.4837226699391834",
+              "total_embodied_carbon_kg": "5.71741952798567",
+              "SOLAR_PANEL_AREA_CM2": "0.0",
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "0.0",
+              "board": "1.2336968580464862",
+              "capacitor": "0.0",
+              "switch": "0.0",
+              "battery_18650": "8.967445339878369",
+              "battery_grid_operational": "6.419390834874959",
+              "total_carbon_kgCO2e": "16.620533032799813"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__panel_74_58",
+          "cost_usd": "97.90466978541621888",
+          "carbon_kg": "16.805202812696614",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_74_58",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "74.58",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "2.0708343079425684",
+            "battery_18650_replacement_quantity": "2.0708343079425684",
+            "battery_18650_lifetime_quantity": "4.1416686158851368",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "7.458",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "3.31333489270810944",
+            "battery_replacement": "3.31333489270810944",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "74.58",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "7.458",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "2.0708343079425684",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.31333489270810944",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "2.0708343079425684",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "3.31333489270810944",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "1.2529439999999998",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "8.283337231770274",
+            "battery_grid_operational": "5.929668722879857",
+            "author_float_reconciliation": "-0.0000000000000030"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 3,
+            "simulation_csv_line": 5,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 1,
+            "carbon_csv_line": 3,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.2958335490035437",
+              "num_batteries_needed_for_two_weeks": "2.0708343079425684",
+              "battery_grid_carbon_kg": "0.004117825501999926",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "4.141668615885137",
+              "total_embodied_carbon_kg": "6.733865473931623",
+              "SOLAR_PANEL_AREA_CM2": "74.58",
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "1.2529439999999998",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "8.283337231770274",
+              "battery_grid_operational": "5.929668722879857",
+              "total_carbon_kgCO2e": "16.805202812696614"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__panel_304",
+          "cost_usd": "119.16312908107554784",
+          "carbon_kg": "17.048569444270775",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_304",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "304.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "1.5447278378361087",
+            "battery_18650_replacement_quantity": "1.5447278378361087",
+            "battery_18650_lifetime_quantity": "3.0894556756722174",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "30.40",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "2.47156454053777392",
+            "battery_replacement": "2.47156454053777392",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "304.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "30.40",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "1.5447278378361087",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.47156454053777392",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "1.5447278378361087",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.47156454053777392",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "5.1072",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "6.178911351344435",
+            "battery_grid_operational": "4.423205234879855",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 6,
+            "simulation_csv_line": 8,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 2,
+            "carbon_csv_line": 4,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.22067548184547936",
+              "num_batteries_needed_for_two_weeks": "1.5447278378361087",
+              "battery_grid_carbon_kg": "0.0030716703019999657",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "3.0894556756722173",
+              "total_embodied_carbon_kg": "9.535908533718704",
+              "SOLAR_PANEL_AREA_CM2": "304.0",
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "5.1072",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "6.178911351344435",
+              "battery_grid_operational": "4.423205234879855",
+              "total_carbon_kgCO2e": "17.048569444270775"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__panel_611",
+          "cost_usd": "147.6102871482336608",
+          "carbon_kg": "17.37423222821856",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_611",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "611.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0.840714733823019",
+            "battery_18650_replacement_quantity": "0.840714733823019",
+            "battery_18650_lifetime_quantity": "1.681429467646038",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "61.10",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "1.3451435741168304",
+            "battery_replacement": "1.3451435741168304",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "611.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "61.10",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0.840714733823019",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.3451435741168304",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0.840714733823019",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.3451435741168304",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "10.2648",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "3.362858935292076",
+            "battery_grid_operational": "2.40732043488",
+            "author_float_reconciliation": "-0.0000000000000022"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 9,
+            "simulation_csv_line": 11,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 3,
+            "carbon_csv_line": 5,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.12010218127218215",
+              "num_batteries_needed_for_two_weeks": "0.840714733823019",
+              "battery_grid_carbon_kg": "0.0016717503020000123",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "1.681429467646038",
+              "total_embodied_carbon_kg": "13.285482325692524",
+              "SOLAR_PANEL_AREA_CM2": "611.0",
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "10.2648",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "3.362858935292076",
+              "battery_grid_operational": "2.40732043488",
+              "total_carbon_kgCO2e": "17.37423222821856"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "mid_E_72nd__solar_average_sized",
+          "cost_usd": "181.58116749992595",
+          "carbon_kg": "17.763128998034045",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "solar_average_sized",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "977.6116749992595",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "mid_E_72nd",
+            "solar_trace_name": "solar_5000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "46700400.63818182"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "97.76116749992595",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "977.6116749992595",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "97.76116749992595",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "16.42387613998756",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 12,
+            "simulation_csv_line": 14,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 4,
+            "carbon_csv_line": 6,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "17.763128998034045",
+              "SOLAR_PANEL_AREA_CM2": "977.6116749992595",
+              "solar_panel_size_cm2": "977.6116749992595",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "977.6116749992595",
+              "visitor_trace_name": "mid_E_72nd",
+              "solar_trace_max_irradiance": "solar_5000",
+              "deployment_day": "1440",
+              "solar_panel": "16.42387613998756",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "17.763128998034045"
+            },
+            "nonfinite_source_field_excluded": [
+              "solar_panel_carbon"
+            ],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        }
+      ]
+    },
+    {
+      "id": "copy_04",
+      "name": "Synthetic copy 4 of small_Central_Park_North",
+      "candidates": [
+        {
+          "id": "small_Central_Park_North__battery_only",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "1.2884141905556818",
+            "battery_18650_replacement_quantity": "1.2884141905556818",
+            "battery_18650_lifetime_quantity": "2.5768283811113636",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "2.06146270488909088",
+            "battery_replacement": "2.06146270488909088",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "0",
+              "unit_cost_usd": "1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "0",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "1.2884141905556818",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.06146270488909088",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "1.2884141905556818",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.06146270488909088",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "5.153656762222728",
+            "battery_grid_operational": "3.689271757444176",
+            "author_float_reconciliation": "0.0000000000000008"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 1,
+            "simulation_csv_line": 3,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 5,
+            "carbon_csv_line": 7,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.18405924651945957",
+              "num_batteries_needed_for_two_weeks": "1.2884141905556818",
+              "battery_grid_carbon_kg": "0.002561994276002966",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.0",
+              "capacitor_switch_carbon": "0.0",
+              "battery_18650_carbon_per_2_years": "2.5768283811113637",
+              "total_embodied_carbon_kg": "3.81052523915785",
+              "SOLAR_PANEL_AREA_CM2": "0.0",
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "0.0",
+              "board": "1.2336968580464862",
+              "capacitor": "0.0",
+              "switch": "0.0",
+              "battery_18650": "5.153656762222728",
+              "battery_grid_operational": "3.689271757444176",
+              "total_carbon_kgCO2e": "10.076625377713391"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__panel_74_58",
+          "cost_usd": "94.30635243680521632",
+          "carbon_kg": "9.087464937492863",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_74_58",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "74.58",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0.9463601365016301",
+            "battery_18650_replacement_quantity": "0.9463601365016301",
+            "battery_18650_lifetime_quantity": "1.8927202730032602",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "7.458",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "1.51417621840260816",
+            "battery_replacement": "1.51417621840260816",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "74.58",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "7.458",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0.9463601365016301",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.51417621840260816",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0.9463601365016301",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "1.51417621840260816",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "1.2529439999999998",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "3.78544054600652",
+            "battery_grid_operational": "2.709827533439856",
+            "author_float_reconciliation": "0.0000000000000010"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 4,
+            "simulation_csv_line": 6,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 6,
+            "carbon_csv_line": 8,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.13519438165438077",
+              "num_batteries_needed_for_two_weeks": "0.9463601365016301",
+              "battery_grid_carbon_kg": "0.001881824675999988",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "1.8927202730032602",
+              "total_embodied_carbon_kg": "4.484917131049746",
+              "SOLAR_PANEL_AREA_CM2": "74.58",
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "1.2529439999999998",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "3.78544054600652",
+              "battery_grid_operational": "2.709827533439856",
+              "total_carbon_kgCO2e": "9.087464937492863"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__panel_304",
+          "cost_usd": "114.22",
+          "carbon_kg": "6.446452858046486",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_304",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "304.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "30.40",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "304.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "30.40",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "5.1072",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000002"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 7,
+            "simulation_csv_line": 9,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 7,
+            "carbon_csv_line": 9,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.02375710028577194",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "6.446452858046486",
+              "SOLAR_PANEL_AREA_CM2": "304.0",
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "5.1072",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "6.446452858046486"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__panel_611",
+          "cost_usd": "144.92",
+          "carbon_kg": "11.604052858046485",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_611",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "611.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "61.10",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "611.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "61.10",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "10.2648",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 10,
+            "simulation_csv_line": 12,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 8,
+            "carbon_csv_line": 10,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.016326309725271944",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "11.604052858046485",
+              "SOLAR_PANEL_AREA_CM2": "611.0",
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "10.2648",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "11.604052858046485"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "small_Central_Park_North__solar_average_sized",
+          "cost_usd": "111.91203083336603",
+          "carbon_kg": "6.058714038051979",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "solar_average_sized",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "280.9203083336603",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "small_Central_Park_North",
+            "solar_trace_name": "solar_10000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "25979966.498181816"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "28.09203083336603",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "280.9203083336603",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "28.09203083336603",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "4.719461180005492",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "0.0000000000000008"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 13,
+            "simulation_csv_line": 15,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 9,
+            "carbon_csv_line": 11,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "6.058714038051979",
+              "SOLAR_PANEL_AREA_CM2": "280.9203083336603",
+              "solar_panel_size_cm2": "280.9203083336603",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "280.9203083336603",
+              "visitor_trace_name": "small_Central_Park_North",
+              "solar_trace_max_irradiance": "solar_10000",
+              "deployment_day": "1440",
+              "solar_panel": "4.719461180005492",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "6.058714038051979"
+            },
+            "nonfinite_source_field_excluded": [
+              "solar_panel_carbon"
+            ],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        }
+      ]
+    },
+    {
+      "id": "copy_05",
+      "name": "Synthetic copy 5 of large_Columbus_Circle",
+      "candidates": [
+        {
+          "id": "large_Columbus_Circle__battery_only",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "battery_only",
+            "power_mode": "battery",
+            "solar_panel_area_cm2": "0",
+            "capacitor_count": "0",
+            "switch_count": "0",
+            "battery_18650_initial_quantity": "3.1912088069848656",
+            "battery_18650_replacement_quantity": "3.1912088069848656",
+            "battery_18650_lifetime_quantity": "6.3824176139697312",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "0",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_initial": "5.10593409117578496",
+            "battery_replacement": "5.10593409117578496",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "0",
+              "unit_cost_usd": "1",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "0",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "3.1912088069848656",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "5.10593409117578496",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "3.1912088069848656",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "5.10593409117578496",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "0",
+            "board": "1.2336968580464862",
+            "capacitor": "0",
+            "switch": "0",
+            "battery_18650": "12.764835227939463",
+            "battery_grid_operational": "9.137770830708623",
+            "author_float_reconciliation": "-0.0000000000000042"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 2,
+            "simulation_csv_line": 4,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 10,
+            "carbon_csv_line": 12,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.4558870488664858",
+              "num_batteries_needed_for_two_weeks": "3.1912088069848656",
+              "battery_grid_carbon_kg": "0.006345674187992163",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.0",
+              "capacitor_switch_carbon": "0.0",
+              "battery_18650_carbon_per_2_years": "6.382417613969731",
+              "total_embodied_carbon_kg": "7.616114472016218",
+              "SOLAR_PANEL_AREA_CM2": "0.0",
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "0.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "0.0",
+              "board": "1.2336968580464862",
+              "capacitor": "0.0",
+              "switch": "0.0",
+              "battery_18650": "12.764835227939463",
+              "battery_grid_operational": "9.137770830708623",
+              "total_carbon_kgCO2e": "23.136302916694568"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__panel_74_58",
+          "cost_usd": "96.01700331748665024",
+          "carbon_kg": "12.7565007156248",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_74_58",
+            "power_mode": "hybrid",
+            "solar_panel_area_cm2": "74.58",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "1.4809385367145782",
+            "battery_18650_replacement_quantity": "1.4809385367145782",
+            "battery_18650_lifetime_quantity": "2.9618770734291564",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [
+              730
+            ],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "7.458",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "2.36950165874332512",
+            "battery_replacement": "2.36950165874332512",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "74.58",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "7.458",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "1.4809385367145782",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.36950165874332512",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "1.4809385367145782",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "2.36950165874332512",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "1.2529439999999998",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "5.923754146858313",
+            "battery_grid_operational": "4.24054971072",
+            "author_float_reconciliation": "0.0000000000000010"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 5,
+            "simulation_csv_line": 7,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 11,
+            "carbon_csv_line": 13,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.21156272454272526",
+              "num_batteries_needed_for_two_weeks": "1.4809385367145782",
+              "battery_grid_carbon_kg": "0.00294482618800001",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "2.9618770734291564",
+              "total_embodied_carbon_kg": "5.554073931475642",
+              "SOLAR_PANEL_AREA_CM2": "74.58",
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "74.58",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "1.2529439999999998",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "5.923754146858313",
+              "battery_grid_operational": "4.24054971072",
+              "total_carbon_kgCO2e": "12.7565007156248"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__panel_304",
+          "cost_usd": "114.22",
+          "carbon_kg": "6.446452858046486",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_304",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "304.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "30.40",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "304.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "30.40",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "5.1072",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000002"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 8,
+            "simulation_csv_line": 10,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 12,
+            "carbon_csv_line": 14,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0182519192261911",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "6.446452858046486",
+              "SOLAR_PANEL_AREA_CM2": "304.0",
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "304.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "5.1072",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "6.446452858046486"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__panel_611",
+          "cost_usd": "144.92",
+          "carbon_kg": "11.604052858046485",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "panel_611",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "611.0",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "61.10",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "611.0",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "61.10",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "10.2648",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "-0.0000000000000012"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 11,
+            "simulation_csv_line": 13,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 13,
+            "carbon_csv_line": 15,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.012690820237306086",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "11.604052858046485",
+              "SOLAR_PANEL_AREA_CM2": "611.0",
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "611.0",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "10.2648",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "11.604052858046485"
+            },
+            "nonfinite_source_field_excluded": [],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        },
+        {
+          "id": "large_Columbus_Circle__solar_average_sized",
+          "cost_usd": "97.735949833316006",
+          "carbon_kg": "3.6771324300435753",
+          "feasible": true,
+          "configuration": {
+            "board": "nxprt1176+TPU",
+            "candidate_strategy": "solar_average_sized",
+            "power_mode": "solar",
+            "solar_panel_area_cm2": "139.15949833316006",
+            "capacitor_count": "2",
+            "switch_count": "1",
+            "battery_18650_initial_quantity": "0",
+            "battery_18650_replacement_quantity": "0",
+            "battery_18650_lifetime_quantity": "0",
+            "battery_quantity_is_continuous_author_model": true,
+            "battery_provisioning_formula_days": 7,
+            "battery_group_lifetime_days": 730,
+            "battery_replacement_days": [],
+            "visitor_trace_name": "large_Columbus_Circle",
+            "solar_trace_name": "solar_50000",
+            "ips": 6,
+            "deployment_days": 1440,
+            "native_daily_execution_time_ms": "67331740.17818181"
+          },
+          "cost_components": {
+            "board": "79.99",
+            "solar_panel": "13.915949833316006",
+            "capacitor": "2",
+            "switch": "1.83",
+            "battery_initial": "0",
+            "battery_replacement": "0",
+            "voltage_regulator": "0"
+          },
+          "cost_component_details": {
+            "board": {
+              "quantity": "1",
+              "unit_cost_usd": "79.99",
+              "amount_usd": "79.99",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "solar_panel": {
+              "quantity": "139.15949833316006",
+              "unit_cost_usd": "0.1",
+              "amount_usd": "13.915949833316006",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "capacitor": {
+              "quantity": "2",
+              "unit_cost_usd": "1",
+              "amount_usd": "2",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "switch": {
+              "quantity": "1",
+              "unit_cost_usd": "1.83",
+              "amount_usd": "1.83",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_initial": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "battery_replacement": {
+              "quantity": "0",
+              "unit_cost_usd": "1.6",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            },
+            "voltage_regulator": {
+              "quantity": "1",
+              "unit_cost_usd": "0",
+              "amount_usd": "0",
+              "formula": "quantity * unit_cost_usd"
+            }
+          },
+          "carbon_components": {
+            "solar_panel": "2.337879571997089",
+            "board": "1.2336968580464862",
+            "capacitor": "0.1012",
+            "switch": "0.004356",
+            "battery_18650": "0",
+            "battery_grid_operational": "0",
+            "author_float_reconciliation": "0.0000000000000001"
+          },
+          "provenance": {
+            "simulation_source_id": "simulation_table",
+            "simulation_row_index": 14,
+            "simulation_csv_line": 16,
+            "carbon_source_id": "carbon_table",
+            "carbon_row_index": 14,
+            "carbon_csv_line": 16,
+            "raw_simulation_row": {
+              "total_18650_batteries_used_daily": "0.0",
+              "num_batteries_needed_for_two_weeks": "0.0",
+              "battery_grid_carbon_kg": "0.0",
+              "board_carbon": "1.2336968580464862",
+              "capacitor_carbon": "0.1012",
+              "capacitor_switch_carbon": "0.004356",
+              "battery_18650_carbon_per_2_years": "0.0",
+              "total_embodied_carbon_kg": "3.6771324300435753",
+              "SOLAR_PANEL_AREA_CM2": "139.15949833316006",
+              "solar_panel_size_cm2": "139.15949833316006",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000"
+            },
+            "raw_carbon_row": {
+              "solar_panel_size_cm2": "139.15949833316006",
+              "visitor_trace_name": "large_Columbus_Circle",
+              "solar_trace_max_irradiance": "solar_50000",
+              "deployment_day": "1440",
+              "solar_panel": "2.337879571997089",
+              "board": "1.2336968580464862",
+              "capacitor": "0.1012",
+              "switch": "0.004356",
+              "battery_18650": "0.0",
+              "battery_grid_operational": "0.0",
+              "total_carbon_kgCO2e": "3.6771324300435753"
+            },
+            "nonfinite_source_field_excluded": [
+              "solar_panel_carbon"
+            ],
+            "panel_carbon_source": "carbon_table.solar_panel（原有限面积绘图结果），不读取模拟表的无限分支标记",
+            "cost_formula": "board + area*0.1 + capacitor_count*1 + switch_count*1.83 + battery_quantity*1.6*ceil(1440/730) + regulator",
+            "cost_price_source_id": "constants",
+            "cost_time_source": "plot_code:60-62",
+            "carbon_reconciliation_explanation": "原总碳与各浮点导出组件之十进制和的差；仅对账，非新增物理排放",
+            "feasibility_evidence": "原脚本退出0且每日总执行时间不超过86400000 ms；不证明逐时供能、有限储能或无限面积分支的电容寿命"
+          }
+        }
+      ]
+    }
+  ]
+}

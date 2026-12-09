@@ -1,0 +1,218 @@
+[
+  {
+    "figure": 3,
+    "source": "results\\author_v0_locked\\fig03\\plots\\figure3_board_carbon_composition_stacked_bar.png",
+    "destination": "成果\\图件\\fig03_组件碳排构成.png",
+    "sha256": "d5f57686722ff5fe658324303dbe99a486df95940efa63fd5aa8e639e4f7c0e1"
+  },
+  {
+    "figure": 3,
+    "source": "results\\author_v0_locked\\fig03\\plots\\figure3_board_carbon_composition_stacked_bar.pdf",
+    "destination": "成果\\图件\\fig03_组件碳排构成.original.pdf",
+    "sha256": "486992e0720ecdd420b7a9a57e086c90496fbf6165c18e7f3987d1b90d22258c"
+  },
+  {
+    "figure": 3,
+    "source": "results\\author_v0_locked\\fig03\\plots\\figure3_board_carbon_composition_stacked_bar.data.json",
+    "destination": "成果\\图件\\fig03_组件碳排构成.data.json",
+    "sha256": "a64b09d87634734832f9c2acb3db77c244277384f1e80abd61d37e565ba2f771"
+  },
+  {
+    "figure": 3,
+    "source": "results\\author_v0_locked\\fig03\\plots\\figure3_board_carbon_composition_stacked_bar.readable.pdf",
+    "destination": "成果\\图件\\fig03_组件碳排构成.pdf",
+    "sha256": "0f426da3b86fba89cd1d6e59726bfbd7e8c6461e3e78a0cd13166d5dcfac6c71"
+  },
+  {
+    "figure": 5,
+    "source": "results\\author_v0_locked\\fig05\\plots\\per_inference_runtime_energy.png",
+    "destination": "成果\\图件\\fig05_推理时延与能耗.png",
+    "sha256": "1797e1f980993ee7ab8dd2ba9305c54eca009f702d6a1df9563f4152595d1e60"
+  },
+  {
+    "figure": 5,
+    "source": "results\\author_v0_locked\\fig05\\plots\\per_inference_runtime_energy.pdf",
+    "destination": "成果\\图件\\fig05_推理时延与能耗.original.pdf",
+    "sha256": "d3df0919924a4f34f08373392a833204c467694da07783d30c8b438cd642f808"
+  },
+  {
+    "figure": 5,
+    "source": "results\\author_v0_locked\\fig05\\plots\\per_inference_runtime_energy.data.json",
+    "destination": "成果\\图件\\fig05_推理时延与能耗.data.json",
+    "sha256": "745dbaf826bb17f3857b42e58fc7e1389eea7c7e249dda33dbceb8a545dcffce"
+  },
+  {
+    "figure": 5,
+    "source": "results\\author_v0_locked\\fig05\\plots\\per_inference_runtime_energy.readable.pdf",
+    "destination": "成果\\图件\\fig05_推理时延与能耗.pdf",
+    "sha256": "74ccb6c5151dc90a7246bc04cbb55085b0142a53a5a919f716451383d99b0f48"
+  },
+  {
+    "figure": 6,
+    "source": "results\\author_v0_locked\\fig06\\plots\\figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.png",
+    "destination": "成果\\图件\\fig06_碳排排名.png",
+    "sha256": "1f2a2c712b51f680429e33e6a7caa364782ef4e8671a03dd23772c301ad76668"
+  },
+  {
+    "figure": 6,
+    "source": "results\\author_v0_locked\\fig06\\plots\\figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.pdf",
+    "destination": "成果\\图件\\fig06_碳排排名.original.pdf",
+    "sha256": "bc31864eacbd9e70478d71cce37e7792efcf51fcbae82f7e9255322bc4d59410"
+  },
+  {
+    "figure": 6,
+    "source": "results\\author_v0_locked\\fig06\\plots\\figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.data.json",
+    "destination": "成果\\图件\\fig06_碳排排名.data.json",
+    "sha256": "bc4965a33b08d2136ffba785abad6a148dfed02ce3816a115e89b88fc3a6c7b9"
+  },
+  {
+    "figure": 6,
+    "source": "results\\author_v0_locked\\fig06\\plots\\figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.readable.pdf",
+    "destination": "成果\\图件\\fig06_碳排排名.pdf",
+    "sha256": "aff3332e35ba13899423c1669c46552be075a3e877c5d5210c27851193999654"
+  },
+  {
+    "figure": 7,
+    "source": "results\\author_v0_locked\\fig07\\plots\\energy_optimal_device_rank_vs_ips.png",
+    "destination": "成果\\图件\\fig07_能效排名.png",
+    "sha256": "21f1d14faf8da59eebb9a10410e19c311c3e74db2c083b4fdbabe4a589873fd4"
+  },
+  {
+    "figure": 7,
+    "source": "results\\author_v0_locked\\fig07\\plots\\energy_optimal_device_rank_vs_ips.pdf",
+    "destination": "成果\\图件\\fig07_能效排名.original.pdf",
+    "sha256": "0b928f2a00200bcf10b461eb987e6f60b501808bf28849bb8b8ee78abd663db9"
+  },
+  {
+    "figure": 7,
+    "source": "results\\author_v0_locked\\fig07\\plots\\energy_optimal_device_rank_vs_ips.data.json",
+    "destination": "成果\\图件\\fig07_能效排名.data.json",
+    "sha256": "a7d269a3c4b8b32464ada75234f8f7bf80d1df264c74ac7b1c404762986198a2"
+  },
+  {
+    "figure": 7,
+    "source": "results\\author_v0_locked\\fig07\\plots\\energy_optimal_device_rank_vs_ips.readable.pdf",
+    "destination": "成果\\图件\\fig07_能效排名.pdf",
+    "sha256": "088d2ade7e7863246bd28247991caed437115bd5e160a75ee6c29d7432cf7de1"
+  },
+  {
+    "figure": 8,
+    "source": "results\\author_v0_locked\\fig08\\plots\\Figure7_Mobisys_irradiance_plot.png",
+    "destination": "成果\\图件\\fig08_光照选型.png",
+    "sha256": "4a409529abb7954907e0591c23d849b63693ee24e1a475efa8c5dd762f861d33"
+  },
+  {
+    "figure": 8,
+    "source": "results\\author_v0_locked\\fig08\\plots\\Figure7_Mobisys_irradiance_plot.pdf",
+    "destination": "成果\\图件\\fig08_光照选型.original.pdf",
+    "sha256": "1c71317d9b4020e0bef0dcb1c27cfb1d0da1dec3ead4d83fcc4d27b7656bf409"
+  },
+  {
+    "figure": 8,
+    "source": "results\\author_v0_locked\\fig08\\plots\\Figure7_Mobisys_irradiance_plot.data.json",
+    "destination": "成果\\图件\\fig08_光照选型.data.json",
+    "sha256": "6306ca23514f715dc404e2cad18a649f85445678102a9922540c93ee5bfc8cac"
+  },
+  {
+    "figure": 8,
+    "source": "results\\author_v0_locked\\fig08\\plots\\Figure7_Mobisys_irradiance_plot.readable.pdf",
+    "destination": "成果\\图件\\fig08_光照选型.pdf",
+    "sha256": "ad1871204236108924d8f05f881c122cb87f84cb3a6d61da04008c08f08f3da2"
+  },
+  {
+    "figure": 9,
+    "source": "results\\author_v0_locked\\fig09\\plots\\Figure8_Mobisys_battery_plot.png",
+    "destination": "成果\\图件\\fig09_电池碳排与成本.png",
+    "sha256": "c9b9f6665ebfe4c634ac74f9c574b300317f8d96ed70aa1f863c704ee0f116f9"
+  },
+  {
+    "figure": 9,
+    "source": "results\\author_v0_locked\\fig09\\plots\\Figure8_Mobisys_battery_plot.pdf",
+    "destination": "成果\\图件\\fig09_电池碳排与成本.original.pdf",
+    "sha256": "e5e461e6919f7c69788196d05d4e1c725de13d9cb63543f3108c2ec96af57c5c"
+  },
+  {
+    "figure": 9,
+    "source": "results\\author_v0_locked\\fig09\\plots\\Figure8_Mobisys_battery_plot.data.json",
+    "destination": "成果\\图件\\fig09_电池碳排与成本.data.json",
+    "sha256": "a09b00896b75d2a0b3be18c973c53e53d8b1764e52e66be3bc41faac44368f6d"
+  },
+  {
+    "figure": 9,
+    "source": "results\\author_v0_locked\\fig09\\plots\\Figure8_Mobisys_battery_plot.readable.pdf",
+    "destination": "成果\\图件\\fig09_电池碳排与成本.pdf",
+    "sha256": "27094cde46f249670e2bb3a7ad1ddfdeed0e03a330199ef7fda3b091bdb9d72e"
+  },
+  {
+    "figure": 10,
+    "source": "results\\author_v0_locked\\fig10\\plots\\figure9_networking_crossover_plot.png",
+    "destination": "成果\\图件\\fig10_本地与BLE卸载.png",
+    "sha256": "e9024d7511aec761851149486702e9d737d5ee1ba59b3c3e53674c9e28e0de01"
+  },
+  {
+    "figure": 10,
+    "source": "results\\author_v0_locked\\fig10\\plots\\figure9_networking_crossover_plot.pdf",
+    "destination": "成果\\图件\\fig10_本地与BLE卸载.original.pdf",
+    "sha256": "d976eddb69a5e837e59c29807e4dd5d2dc7bee520e6572565d73cf90d82fc62e"
+  },
+  {
+    "figure": 10,
+    "source": "results\\author_v0_locked\\fig10\\plots\\figure9_networking_crossover_plot.vega.json",
+    "destination": "成果\\图件\\fig10_本地与BLE卸载.vega.json",
+    "sha256": "c0bb427b61e929eec1b1a89ad74ed242b72859fd3637103084eeb9dce4e3c517"
+  },
+  {
+    "figure": 10,
+    "source": "results\\author_v0_locked\\fig10\\plots\\figure9_networking_crossover_plot.pdf",
+    "destination": "成果\\图件\\fig10_本地与BLE卸载.pdf",
+    "sha256": "d976eddb69a5e837e59c29807e4dd5d2dc7bee520e6572565d73cf90d82fc62e"
+  },
+  {
+    "figure": 11,
+    "source": "results\\author_v0_locked\\fig11\\plots\\Figure10_Mobisys_lifetime_plot.png",
+    "destination": "成果\\图件\\fig11_寿命曲线.png",
+    "sha256": "19b4e6ea571c1941c5ba66c2e19167ce016cfad9853982e04a5ee0b5704d6fa9"
+  },
+  {
+    "figure": 11,
+    "source": "results\\author_v0_locked\\fig11\\plots\\Figure10_Mobisys_lifetime_plot.pdf",
+    "destination": "成果\\图件\\fig11_寿命曲线.original.pdf",
+    "sha256": "3dda8bd2f4ac8135c314e67664bd500a8930c17978978224967b54c7d4f3b01a"
+  },
+  {
+    "figure": 11,
+    "source": "results\\author_v0_locked\\fig11\\plots\\Figure10_Mobisys_lifetime_plot.data.json",
+    "destination": "成果\\图件\\fig11_寿命曲线.data.json",
+    "sha256": "4c53e5c2e2b63d12b5beca975a12030a8a490969a9ad7191482bf61a964f6631"
+  },
+  {
+    "figure": 11,
+    "source": "results\\author_v0_locked\\fig11\\plots\\Figure10_Mobisys_lifetime_plot.readable.pdf",
+    "destination": "成果\\图件\\fig11_寿命曲线.pdf",
+    "sha256": "80761b758167a20681561e78652b9d6281ef05aaa92269b6c28d0317dbc765c6"
+  },
+  {
+    "figure": 14,
+    "source": "results\\author_v0_locked\\fig14_plot\\plots\\figure13_heterogeneous_deployment.png",
+    "destination": "成果\\图件\\fig14_异构部署_6IPS_48个月.png",
+    "sha256": "cfef344aa183b7af92d06207e2f5a974d605a5903cf03a9844f1fa94d9fa397c"
+  },
+  {
+    "figure": 14,
+    "source": "results\\author_v0_locked\\fig14_plot\\plots\\figure13_heterogeneous_deployment.pdf",
+    "destination": "成果\\图件\\fig14_异构部署_6IPS_48个月.original.pdf",
+    "sha256": "ef11514f8251cad7ce79617bac2b02bb044b1a9b3247a6332f575a12c8696b0f"
+  },
+  {
+    "figure": 14,
+    "source": "results\\author_v0_locked\\fig14_plot\\plots\\figure13_heterogeneous_deployment.data.json",
+    "destination": "成果\\图件\\fig14_异构部署_6IPS_48个月.data.json",
+    "sha256": "04e08a44fd2f6b288bd55e2058c9f87f87d2e1f9ad130bb09a8d171f2aa37d42"
+  },
+  {
+    "figure": 14,
+    "source": "results\\author_v0_locked\\fig14_plot\\plots\\figure13_heterogeneous_deployment.readable.pdf",
+    "destination": "成果\\图件\\fig14_异构部署_6IPS_48个月.pdf",
+    "sha256": "76b0b4ec7b7074d66a6c194aea76924f63dd6751c74875a739c1e183d1f7eec9"
+  }
+]

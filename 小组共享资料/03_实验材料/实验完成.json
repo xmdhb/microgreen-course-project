@@ -1,0 +1,254 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-09T15:24:08.185953+08:00",
+  "timezone": "Asia/Shanghai",
+  "scope": "预算联合选型_20261209/实验，独立实验与图表任务",
+  "report_path": "实验报告.md",
+  "presentation_notes_path": "汇报要点.md",
+  "readme_path": "README.md",
+  "design_path": "实验设计.md",
+  "work_log_path": "工作记录.md",
+  "results_paths": {
+    "source_audit": "results/source_audit.json",
+    "independent_validation": "results/validation/summary.json",
+    "all_original_125": "results/validation/original_all_125_combinations.csv",
+    "budget_scan": "results/budget_scan/scan.csv",
+    "pareto_switches": "results/budget_scan/pareto_switches.json",
+    "performance": "results/performance/summary.csv",
+    "artifact_verification": "results/artifact_verification.json",
+    "inventory": "results/delivery_inventory.json"
+  },
+  "figure_paths": [
+    "figures/01_预算与碳排.png",
+    "figures/01_预算与碳排.svg",
+    "figures/02_剪枝状态与耗时.png",
+    "figures/02_剪枝状态与耗时.svg"
+  ],
+  "editable_chart_data_paths": [
+    "figures/chart_data/01_budget_curve.csv",
+    "figures/chart_data/02_pruning_comparison.csv"
+  ],
+  "validation": {
+    "correctness_passed": 3337,
+    "correctness_total": 3337,
+    "correctness_failed": 0,
+    "exact_flag_solve_checks": 1904,
+    "artifact_accounting_passed": 45,
+    "artifact_accounting_total": 45,
+    "source_candidates": 15,
+    "original_combinations_enumerated": 125,
+    "original_boundary_budgets": 240,
+    "targeted_budget_cases": 36,
+    "seeded_problems": 40,
+    "seed": 20261209,
+    "seeded_budget_cases": 200,
+    "script_syntax_files": 10,
+    "solver_and_input_stable": true,
+    "visual_review": {
+      "status": "pass",
+      "reviewed_png_count": 2,
+      "scope": "核对中文、轴与单位、图例、脚注、无裁切；CO2下标字体修复后再查看预算图",
+      "plotting_stderr_final": "empty"
+    }
+  },
+  "budget_results": {
+    "budget_points": 63,
+    "method_runs": 252,
+    "feasible_budget_points": 61,
+    "minimum_feasible_budget_usd": "261.47874986403244512",
+    "sufficient_budget_usd": "296.81193693858472944",
+    "unconstrained_carbon_lower_bound_kg": "26.3563795008953673",
+    "equal_share_sufficient_budget_usd": "344.87606613479598984",
+    "pareto_switch_count": 5,
+    "greedy_matches_exact_points": 61,
+    "equal_share_worse_points": 43,
+    "equal_share_max_gap_kg": "19.4591704866509927",
+    "equal_share_max_gap_budget_usd": "269.01283151499688120"
+  },
+  "performance": {
+    "cases": 10,
+    "settings": 40,
+    "complete": 36,
+    "planned_size_bound_skips": 4,
+    "timeouts": 0,
+    "failed": 0,
+    "objective_mismatches": 0,
+    "warmups_per_setting": 1,
+    "timed_repeats": 5,
+    "timed_calls": 180,
+    "state_bound_for_no_dominance": 600000,
+    "batch_deadline_seconds": 20,
+    "copied_8x5": {
+      "states_unpruned": 488281,
+      "states_both_pruned": 201,
+      "median_unpruned_ms": 575.5131,
+      "median_both_pruned_ms": 1.4032
+    },
+    "weak_7x5": {
+      "states_all_settings": 97656,
+      "median_unpruned_ms": 110.8523,
+      "median_both_pruned_ms": 208.597
+    }
+  },
+  "verified_input": {
+    "problem_path": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程\\budgetopt\\data\\central_park_case.json",
+    "problem_sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+    "api_sha256": "8d7c5648e6561f41cdf4e363715a7c94f88cd798b25d651b8c8234710ea9e793"
+  },
+  "validation_commands": [
+    {
+      "stage": "01_source_audit",
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\audit_sources.py",
+        "--baseline",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:09:13.024394+00:00",
+      "end_utc": "2026-12-09T07:09:13.109634+00:00",
+      "exit_code": 0
+    },
+    {
+      "stage": "02_independent_validation",
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\validate_solver.py",
+        "--engineering",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程",
+        "--problem",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程\\budgetopt\\data\\central_park_case.json"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:09:13.111636+00:00",
+      "end_utc": "2026-12-09T07:09:15.699367+00:00",
+      "exit_code": 0
+    },
+    {
+      "stage": "03_budget_scan",
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\run_budget_scan.py",
+        "--engineering",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程",
+        "--problem",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程\\budgetopt\\data\\central_park_case.json"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:09:15.699367+00:00",
+      "end_utc": "2026-12-09T07:09:15.968588+00:00",
+      "exit_code": 0
+    },
+    {
+      "stage": "04_performance",
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\run_performance.py",
+        "--engineering",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程",
+        "--problem",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\工程\\budgetopt\\data\\central_park_case.json"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:09:15.969111+00:00",
+      "end_utc": "2026-12-09T07:09:34.260390+00:00",
+      "exit_code": 0
+    },
+    {
+      "stage": "05_plot_results",
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\plot_results.py"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:09:34.262631+00:00",
+      "end_utc": "2026-12-09T07:09:35.892747+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\plot_results.py"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:19:38.928873+00:00",
+      "end_utc": "2026-12-09T07:19:40.132181+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\write_report.py"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:19:40.141294+00:00",
+      "end_utc": "2026-12-09T07:19:40.228912+00:00",
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-X",
+        "utf8",
+        "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\verify_artifacts.py"
+      ],
+      "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验",
+      "start_utc": "2026-12-09T07:19:40.229914+00:00",
+      "end_utc": "2026-12-09T07:19:40.410875+00:00",
+      "exit_code": 0
+    }
+  ],
+  "last_report_text_generation": {
+    "command": [
+      "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\实验\\scripts\\write_report.py"
+    ],
+    "observed_exit_code": 0,
+    "evidence": "logs/report_final_text.txt"
+  },
+  "historical_failures": {
+    "preliminary_unfrozen_api": "接口预检问题.md；最终3337项已通过",
+    "report_generation": "logs/report_generation.txt；按地点匹配修复后重生成成功",
+    "font": "logs/acceptance_1509/05_plot_results.stderr.txt；数学下标修复后最终stderr为空"
+  },
+  "limitations": [
+    "费用是作者已定价组件的四年建模费用；分数电池和面积按原精度；排除缺作者单价的LoRa采购、电网电费等，非完整采购报价。",
+    "沿用作者日总执行时间与供能假设，未证明有限储能逐时任务完成率；没有新增硬件实测。",
+    "精确与剪枝安全性要求费用/碳排可加、后续候选独立；大规模未做独立笛卡尔积枚举。",
+    "原案例贪心61/61可行扫描点已最优；无支配合成输入双剪枝约慢1.88倍，最坏仍可指数增长。",
+    "4组无支配设置因预设规模界限未运行，无计时、目标或最优性声明；未计入加速比。",
+    "max_frontier_size是通过预算检查后、支配删除前的最大单层状态批次，不是进程峰值内存或支配后保留前沿；短调用耗时受桌面背景负载影响。"
+  ],
+  "outstanding_experiment_items": [],
+  "integration_owner": "总领统一集成、演示、PPT和发布",
+  "no_git_commit_or_push": true,
+  "no_messages_to_other_chats": true,
+  "no_dependency_changes": true,
+  "no_archive_generated": true,
+  "no_scheduled_tasks": true
+}

@@ -1,0 +1,9 @@
+Devices,total embodied carbon (kg CO2e)
+esp32,
+esp32C6,
+esp32S3,
+nf52840,
+rp2040,
+rp2350,
+stm32f411fe,
+nxprt1176+TPU,

@@ -1,0 +1,1784 @@
+{
+  "targeted": [
+    {
+      "name": "fractional_exact_boundary@.3",
+      "budget_usd": ".3",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "fractional_exact_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".1",
+                "carbon_kg": "1.00000000000000001",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".2",
+                "carbon_kg": "2.00000000000000002",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "fractional_exact_boundary@.299999999999999999",
+      "budget_usd": ".299999999999999999",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "fractional_exact_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".1",
+                "carbon_kg": "1.00000000000000001",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".2",
+                "carbon_kg": "2.00000000000000002",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "fractional_exact_boundary@.300000000000000001",
+      "budget_usd": ".300000000000000001",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "fractional_exact_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".1",
+                "carbon_kg": "1.00000000000000001",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".2",
+                "carbon_kg": "2.00000000000000002",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "original_precision_boundary@87.52408165096443608",
+      "budget_usd": "87.52408165096443608",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "original_precision_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "79.99000000000000000",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "7.53408165096443608",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "original_precision_boundary@87.52408165096443607",
+      "budget_usd": "87.52408165096443607",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "original_precision_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "79.99000000000000000",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "7.53408165096443608",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "zero_free_upgrade@0",
+      "budget_usd": "0",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "zero_free_upgrade",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "8",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "x",
+                "cost_usd": "1",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "zero_free_upgrade@.999999",
+      "budget_usd": ".999999",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "zero_free_upgrade",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "8",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "x",
+                "cost_usd": "1",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "zero_free_upgrade@1",
+      "budget_usd": "1",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "zero_free_upgrade",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "8",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "x",
+                "cost_usd": "1",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "complete_tie_id@2",
+      "budget_usd": "2",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "complete_tie_id",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "y",
+                "cost_usd": "1",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "b",
+                "cost_usd": "1",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "complete_tie_id@9",
+      "budget_usd": "9",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "complete_tie_id",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "y",
+                "cost_usd": "1",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "b",
+                "cost_usd": "1",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "carbon_tie_lower_cost@3",
+      "budget_usd": "3",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "carbon_tie_lower_cost",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "expensive",
+                "cost_usd": "2",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "cross_site_cost_tie@1",
+      "budget_usd": "1",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "cross_site_cost_tie",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "1",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "1",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "cross_site_cost_tie@2",
+      "budget_usd": "2",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "cross_site_cost_tie",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "1",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "z",
+                "cost_usd": "0",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "a",
+                "cost_usd": "1",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_feasible_candidate@0",
+      "budget_usd": "0",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "no_feasible_candidate",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "0",
+                "feasible": false,
+                "configuration": {}
+              },
+              {
+                "id": "b",
+                "cost_usd": "2",
+                "carbon_kg": "1",
+                "feasible": false,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_feasible_candidate@10",
+      "budget_usd": "10",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "no_feasible_candidate",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "0",
+                "feasible": false,
+                "configuration": {}
+              },
+              {
+                "id": "b",
+                "cost_usd": "2",
+                "carbon_kg": "1",
+                "feasible": false,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "a",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "skip_infeasible_clean@0",
+      "budget_usd": "0",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "skip_infeasible_clean",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "invalid",
+                "cost_usd": "0",
+                "carbon_kg": "0",
+                "feasible": false,
+                "configuration": {}
+              },
+              {
+                "id": "valid",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "skip_infeasible_clean@1",
+      "budget_usd": "1",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "skip_infeasible_clean",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "invalid",
+                "cost_usd": "0",
+                "carbon_kg": "0",
+                "feasible": false,
+                "configuration": {}
+              },
+              {
+                "id": "valid",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "strict_dominance@1",
+      "budget_usd": "1",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "strict_dominance",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "dominated",
+                "cost_usd": "3",
+                "carbon_kg": "8",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "best",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "equal_carbon",
+                "cost_usd": "2",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "strict_dominance@3",
+      "budget_usd": "3",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "strict_dominance",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "dominated",
+                "cost_usd": "3",
+                "carbon_kg": "8",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "best",
+                "cost_usd": "1",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "equal_carbon",
+                "cost_usd": "2",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "expensive_lower_carbon_must_survive@1",
+      "budget_usd": "1",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "expensive_lower_carbon_must_survive",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "2",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "1",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "expensive_lower_carbon_must_survive@3",
+      "budget_usd": "3",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "expensive_lower_carbon_must_survive",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "2",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "1",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "incomparable_partial_states@4",
+      "budget_usd": "4",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "incomparable_partial_states",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "9",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "6",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "name": "synthetic_2",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "2",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "incomparable_partial_states@7",
+      "budget_usd": "7",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "incomparable_partial_states",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "9",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "6",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "name": "synthetic_2",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "2",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "incomparable_partial_states@10",
+      "budget_usd": "10",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "incomparable_partial_states",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "9",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "1",
+                "carbon_kg": "6",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "name": "synthetic_2",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "2",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "equal_share_no_redistribution@4",
+      "budget_usd": "4",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "equal_share_no_redistribution",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": "4",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "greedy_affordable_scan@2",
+      "budget_usd": "2",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "greedy_affordable_scan",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "too_expensive",
+                "cost_usd": "10",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "affordable",
+                "cost_usd": "2",
+                "carbon_kg": "9",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "greedy_multiple_upgrades@2",
+      "budget_usd": "2",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "greedy_multiple_upgrades",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "12",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "middle",
+                "cost_usd": "2",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "final",
+                "cost_usd": "5",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "upgrade",
+                "cost_usd": "2",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "greedy_multiple_upgrades@4",
+      "budget_usd": "4",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "greedy_multiple_upgrades",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "12",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "middle",
+                "cost_usd": "2",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "final",
+                "cost_usd": "5",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "upgrade",
+                "cost_usd": "2",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "greedy_multiple_upgrades@7",
+      "budget_usd": "7",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "greedy_multiple_upgrades",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "12",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "middle",
+                "cost_usd": "2",
+                "carbon_kg": "5",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "final",
+                "cost_usd": "5",
+                "carbon_kg": "0",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "10",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "upgrade",
+                "cost_usd": "2",
+                "carbon_kg": "4",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "greedy_tie_deterministic@1",
+      "budget_usd": "1",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "greedy_tie_deterministic",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "upgrade",
+                "cost_usd": "1",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "base",
+                "cost_usd": "0",
+                "carbon_kg": "2",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "upgrade",
+                "cost_usd": "1",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty_candidate_group@0",
+      "budget_usd": "0",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "empty_candidate_group",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": []
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "empty_candidate_group@10",
+      "budget_usd": "10",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "empty_candidate_group",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": []
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": "0",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "single_site_fraction_boundary@.01499999999999999999",
+      "budget_usd": ".01499999999999999999",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "single_site_fraction_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": ".01",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": ".015",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "single_site_fraction_boundary@.015",
+      "budget_usd": ".015",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "single_site_fraction_boundary",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "cheap",
+                "cost_usd": ".01",
+                "carbon_kg": "3",
+                "feasible": true,
+                "configuration": {}
+              },
+              {
+                "id": "clean",
+                "cost_usd": ".015",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "more_than_default_decimal_precision@.999999999999999999999999999999999999",
+      "budget_usd": ".999999999999999999999999999999999999",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "more_than_default_decimal_precision",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".333333333333333333333333333333333333",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".333333333333333333333333333333333333",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "name": "synthetic_2",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".333333333333333333333333333333333333",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "more_than_default_decimal_precision@.999999999999999999999999999999999998",
+      "budget_usd": ".999999999999999999999999999999999998",
+      "problem": {
+        "schema_version": 1,
+        "scenario": {
+          "id": "more_than_default_decimal_precision",
+          "data_kind": "synthetic_correctness_fixture"
+        },
+        "sites": [
+          {
+            "id": "s0",
+            "name": "synthetic_0",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".333333333333333333333333333333333333",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s1",
+            "name": "synthetic_1",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".333333333333333333333333333333333333",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          },
+          {
+            "id": "s2",
+            "name": "synthetic_2",
+            "candidates": [
+              {
+                "id": "only",
+                "cost_usd": ".333333333333333333333333333333333333",
+                "carbon_kg": "1",
+                "feasible": true,
+                "configuration": {}
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "seed": 20261209,
+  "random_problem_count": 40,
+  "random_budget_cases": 200
+}

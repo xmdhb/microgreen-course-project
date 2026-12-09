@@ -1,0 +1,11 @@
+{
+  "font": "Microsoft YaHei",
+  "matplotlib_version": "3.10.8",
+  "figures": [
+    "01_预算与碳排.png",
+    "01_预算与碳排.svg",
+    "02_剪枝状态与耗时.png",
+    "02_剪枝状态与耗时.svg"
+  ],
+  "note": "Only saved real experiment rows plotted; floating conversion for plotting only, full source precision retained in chart_data and results."
+}

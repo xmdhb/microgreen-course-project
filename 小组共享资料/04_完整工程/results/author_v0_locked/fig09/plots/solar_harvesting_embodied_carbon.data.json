@@ -1,0 +1,440 @@
+{
+  "size_inches": [
+    5.0,
+    3.0
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "Embodied Carbon (kg CO2e)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "yticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "xticklabels": [
+        "esp32",
+        "esp32C6",
+        "esp32S3",
+        "nf52840",
+        "rp2040",
+        "rp2350",
+        "stm32f411fe",
+        "nxprt1176+TPU"
+      ],
+      "yticklabels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.35,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 2.305003604671698
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 1.2805067425362457
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 1.792577305424187
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.5133730322674819
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.2561001304997893
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.256075258996495
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 3.08899293977455
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.2560720949398722
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.35,
+          "y": 2.305003604671698,
+          "width": 0.7,
+          "height": 0.013108200000000014
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.65,
+          "y": 1.2805067425362457,
+          "width": 0.7,
+          "height": 0.006862799999999947
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.65,
+          "y": 1.792577305424187,
+          "width": 0.7,
+          "height": 0.010596599999999956
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.65,
+          "y": 0.5133730322674819,
+          "width": 0.7,
+          "height": 0.007243320000000164
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.65,
+          "y": 0.2561001304997893,
+          "width": 0.7,
+          "height": 0.0021377999999998565
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.65,
+          "y": 0.256075258996495,
+          "width": 0.7,
+          "height": 0.000720719999999897
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.65,
+          "y": 3.08899293977455,
+          "width": 0.7,
+          "height": 0.022816919999999907
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.65,
+          "y": 0.2560720949398722,
+          "width": 0.7,
+          "height": 0.0005656664076001405
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.35,
+          "y": 2.318111804671698,
+          "width": 0.7,
+          "height": 0.2746480107044471
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.65,
+          "y": 1.2873695425362457,
+          "width": 0.7,
+          "height": 0.2576969667044473
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.65,
+          "y": 1.8031739054241869,
+          "width": 0.7,
+          "height": 0.32284688670444694
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.65,
+          "y": 0.5206163522674819,
+          "width": 0.7,
+          "height": 0.23564202336000006
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.65,
+          "y": 0.2582379304997893,
+          "width": 0.7,
+          "height": 0.38398692885215135
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.65,
+          "y": 0.25679597899649503,
+          "width": 0.7,
+          "height": 0.44764429152035445
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.65,
+          "y": 3.11180985977455,
+          "width": 0.7,
+          "height": 0.5130894151677716
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.65,
+          "y": 0.2566377613474722,
+          "width": 0.7,
+          "height": 1.1832815868932087
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.35,
+          "y": 2.5927598153761453,
+          "width": 0.7,
+          "height": 0.008478224762999975
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.65,
+          "y": 1.5450665092406928,
+          "width": 0.7,
+          "height": 0.008478224762999975
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.65,
+          "y": 2.126020792128634,
+          "width": 0.7,
+          "height": 0.008478224762999975
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.65,
+          "y": 3.6248992749423214,
+          "width": 0.7,
+          "height": 0.008478224762999975
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.65,
+          "y": 0.0,
+          "width": 0.7,
+          "height": 0.0
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.35,
+          "y": 2.6012380401391453,
+          "width": 0.7,
+          "height": 6.920713642166731e-07
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.65,
+          "y": 1.5535447340036928,
+          "width": 0.7,
+          "height": 5.191873073684405e-07
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.65,
+          "y": 2.134499016891634,
+          "width": 0.7,
+          "height": 1.9808404028154314e-07
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.65,
+          "y": 0.7562583756274819,
+          "width": 0.7,
+          "height": 1.0473426156121235e-05
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.65,
+          "y": 0.6422248593519408,
+          "width": 0.7,
+          "height": 4.984678816377652e-07
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.65,
+          "y": 0.7044402705168495,
+          "width": 0.7,
+          "height": 7.538076429725038e-08
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.65,
+          "y": 3.6333774997053214,
+          "width": 0.7,
+          "height": 2.2883950379970486e-05
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.65,
+          "y": 1.4399193482406811,
+          "width": 0.7,
+          "height": 2.1557254648030266e-08
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "2.60 kg\n1 cm²",
+          "position": [
+            0,
+            2.6112387322105093
+          ]
+        },
+        {
+          "text": "1.55 kg\n0 cm²",
+          "position": [
+            1,
+            1.5635452531910001
+          ]
+        },
+        {
+          "text": "2.13 kg\n1 cm²",
+          "position": [
+            2,
+            2.144499214975674
+          ]
+        },
+        {
+          "text": "0.76 kg\n0 cm²",
+          "position": [
+            3,
+            0.7662688490536382
+          ]
+        },
+        {
+          "text": "0.64 kg\n0 cm²",
+          "position": [
+            4,
+            0.6522253578198224
+          ]
+        },
+        {
+          "text": "0.70 kg\n0 cm²",
+          "position": [
+            5,
+            0.7144403458976136
+          ]
+        },
+        {
+          "text": "3.63 kg\n1 cm²",
+          "position": [
+            6,
+            3.643400383655701
+          ]
+        },
+        {
+          "text": "1.44 kg\n0 cm²",
+          "position": [
+            7,
+            1.4499193697979356
+          ]
+        }
+      ],
+      "legend": [
+        "Capacitor",
+        "Solar Panel",
+        "Board",
+        "Voltage Regulator",
+        "Switches"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "timestamp_utc": "2026-12-09T07:09:15.958527+00:00",
+  "problem_sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+  "candidate_count": 15,
+  "independent_combinations": 125,
+  "budget_points": 63,
+  "method_runs": 252,
+  "grid_rule": "41 equally spaced Decimal points [minimum feasible cost, minimum cost among unconstrained carbon optima], all Pareto switch costs and switch-minus-1e-17, minimum-minus-0.01, sufficient-plus-10%-range, deterministic equal-share sufficient budget minimum+n*max(cleanest_i-cheapest_i), and every equal-share candidate quota threshold within that range plus threshold-minus-1e-17; duplicates removed; fixed for all methods",
+  "minimum_feasible_budget_usd": "261.47874986403244512",
+  "sufficient_budget_usd": "296.81193693858472944",
+  "equal_share_sufficient_budget_usd": "344.87606613479598984",
+  "unconstrained_carbon_lower_bound_kg": "26.3563795008953673",
+  "pareto_switch_count": 5,
+  "source_mapping": [
+    {
+      "public_site_id": "mid_E_72nd",
+      "source_site_id": "mid_E_72nd"
+    },
+    {
+      "public_site_id": "small_Central_Park_North",
+      "source_site_id": "small_Central_Park_North"
+    },
+    {
+      "public_site_id": "large_Columbus_Circle",
+      "source_site_id": "large_Columbus_Circle"
+    }
+  ],
+  "gaps": {
+    "equal_share": {
+      "feasible_budget_points": 61,
+      "matches_exact_points": 18,
+      "strictly_worse_points": 43,
+      "maximum_gap_kg": "19.4591704866509927",
+      "maximum_gap_budget_usd": "269.01283151499688120",
+      "heuristic_carbon_at_maximum_gap_kg": "49.833461327207772"
+    },
+    "greedy": {
+      "feasible_budget_points": 61,
+      "matches_exact_points": 61,
+      "strictly_worse_points": 0,
+      "maximum_gap_kg": "0E-15",
+      "maximum_gap_budget_usd": "261.47874986403244512",
+      "heuristic_carbon_at_maximum_gap_kg": "49.833461327207772"
+    }
+  },
+  "scope": "Original 3 sites x 5 candidates, 6 IPS, 48x30 days. Priced-component lifetime model budget; no hourly finite-storage success guarantee. Unconstrained is only a lower-bound reference, excluded from feasible main comparison even when affordable."
+}

@@ -1,0 +1,12 @@
+,1
+visitor_trace_name,small_Central_Park_North
+solar_panel_size_cm2,280.9203083336603
+solar_trace_max_irradiance,solar_10000
+deployment_day,1440
+solar_panel,4.719461180005492
+board,1.2336968580464862
+capacitor,0.1012
+switch,0.004356
+battery_18650,0.0
+battery_grid_operational,0.0
+total_carbon_kgCO2e,6.058714038051979

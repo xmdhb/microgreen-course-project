@@ -1,0 +1,416 @@
+{
+  "status": "complete",
+  "timing_seconds": [
+    0.2133363,
+    0.208597,
+    0.2045478,
+    0.2138089,
+    0.2016856
+  ],
+  "median_seconds": 0.208597,
+  "minimum_seconds": 0.2016856,
+  "maximum_seconds": 0.2138089,
+  "results": [
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "78.124",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "78.124",
+      "total_carbon_kg": "0",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "0",
+      "selection": [
+        {
+          "site_id": "s0",
+          "candidate_id": "c4",
+          "cost_usd": "0.004",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s1",
+          "candidate_id": "c4",
+          "cost_usd": "0.020",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s2",
+          "candidate_id": "c4",
+          "cost_usd": "0.100",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s3",
+          "candidate_id": "c4",
+          "cost_usd": "0.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s4",
+          "candidate_id": "c4",
+          "cost_usd": "2.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s5",
+          "candidate_id": "c4",
+          "cost_usd": "12.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s6",
+          "candidate_id": "c4",
+          "cost_usd": "62.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        }
+      ],
+      "stats": {
+        "states_generated": 97656,
+        "states_expanded": 19531,
+        "pruned_budget": 0,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 78125,
+        "complete_states_evaluated": 78125,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.21332850004546344
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "78.124",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "78.124",
+      "total_carbon_kg": "0",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "0",
+      "selection": [
+        {
+          "site_id": "s0",
+          "candidate_id": "c4",
+          "cost_usd": "0.004",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s1",
+          "candidate_id": "c4",
+          "cost_usd": "0.020",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s2",
+          "candidate_id": "c4",
+          "cost_usd": "0.100",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s3",
+          "candidate_id": "c4",
+          "cost_usd": "0.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s4",
+          "candidate_id": "c4",
+          "cost_usd": "2.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s5",
+          "candidate_id": "c4",
+          "cost_usd": "12.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s6",
+          "candidate_id": "c4",
+          "cost_usd": "62.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        }
+      ],
+      "stats": {
+        "states_generated": 97656,
+        "states_expanded": 19531,
+        "pruned_budget": 0,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 78125,
+        "complete_states_evaluated": 78125,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.20858930004760623
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "78.124",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "78.124",
+      "total_carbon_kg": "0",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "0",
+      "selection": [
+        {
+          "site_id": "s0",
+          "candidate_id": "c4",
+          "cost_usd": "0.004",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s1",
+          "candidate_id": "c4",
+          "cost_usd": "0.020",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s2",
+          "candidate_id": "c4",
+          "cost_usd": "0.100",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s3",
+          "candidate_id": "c4",
+          "cost_usd": "0.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s4",
+          "candidate_id": "c4",
+          "cost_usd": "2.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s5",
+          "candidate_id": "c4",
+          "cost_usd": "12.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s6",
+          "candidate_id": "c4",
+          "cost_usd": "62.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        }
+      ],
+      "stats": {
+        "states_generated": 97656,
+        "states_expanded": 19531,
+        "pruned_budget": 0,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 78125,
+        "complete_states_evaluated": 78125,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.20447200001217425
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "78.124",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "78.124",
+      "total_carbon_kg": "0",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "0",
+      "selection": [
+        {
+          "site_id": "s0",
+          "candidate_id": "c4",
+          "cost_usd": "0.004",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s1",
+          "candidate_id": "c4",
+          "cost_usd": "0.020",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s2",
+          "candidate_id": "c4",
+          "cost_usd": "0.100",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s3",
+          "candidate_id": "c4",
+          "cost_usd": "0.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s4",
+          "candidate_id": "c4",
+          "cost_usd": "2.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s5",
+          "candidate_id": "c4",
+          "cost_usd": "12.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s6",
+          "candidate_id": "c4",
+          "cost_usd": "62.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        }
+      ],
+      "stats": {
+        "states_generated": 97656,
+        "states_expanded": 19531,
+        "pruned_budget": 0,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 78125,
+        "complete_states_evaluated": 78125,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.21380140003748238
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    },
+    {
+      "method": "exact",
+      "status": "optimal",
+      "budget_usd": "78.124",
+      "feasible": true,
+      "optimality_proven": true,
+      "total_cost_usd": "78.124",
+      "total_carbon_kg": "0",
+      "remaining_budget_usd": "0",
+      "minimum_possible_cost_usd": "0",
+      "selection": [
+        {
+          "site_id": "s0",
+          "candidate_id": "c4",
+          "cost_usd": "0.004",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s1",
+          "candidate_id": "c4",
+          "cost_usd": "0.020",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s2",
+          "candidate_id": "c4",
+          "cost_usd": "0.100",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s3",
+          "candidate_id": "c4",
+          "cost_usd": "0.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s4",
+          "candidate_id": "c4",
+          "cost_usd": "2.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s5",
+          "candidate_id": "c4",
+          "cost_usd": "12.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        },
+        {
+          "site_id": "s6",
+          "candidate_id": "c4",
+          "cost_usd": "62.500",
+          "carbon_kg": "0",
+          "configuration": {}
+        }
+      ],
+      "stats": {
+        "states_generated": 97656,
+        "states_expanded": 19531,
+        "pruned_budget": 0,
+        "pruned_dominance": 0,
+        "pruned_equivalent": 0,
+        "max_frontier_size": 78125,
+        "complete_states_evaluated": 78125,
+        "rejected_heuristic_budget": 0,
+        "elapsed_seconds": 0.20161489979363978
+      },
+      "pruning": {
+        "applicable": true,
+        "budget_pruning": true,
+        "dominance_pruning": true
+      },
+      "reason": null,
+      "sites_without_feasible_candidates": []
+    }
+  ],
+  "process_pid": 70316
+}

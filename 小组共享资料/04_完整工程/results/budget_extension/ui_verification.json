@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "method": "Streamlit AppTest with real widget reruns and independent Cartesian-product oracle",
+  "tests": [
+    {
+      "name": "default_comparison",
+      "passed": true,
+      "budget_usd": "280",
+      "carbon_kg": "29.3851304003362513",
+      "cost_usd": "279.20625854202391576",
+      "feasible": true,
+      "dominance_pruning": false,
+      "budget_pruning": true
+    },
+    {
+      "name": "minimum_budget_button",
+      "passed": true,
+      "budget_usd": "261.47874986403244512",
+      "carbon_kg": "49.833461327207772",
+      "cost_usd": "261.47874986403244512",
+      "feasible": true,
+      "dominance_pruning": false,
+      "budget_pruning": true
+    },
+    {
+      "name": "independent_budget_button",
+      "passed": true,
+      "budget_usd": "296.81193693858472944",
+      "carbon_kg": "26.3563795008953673",
+      "cost_usd": "296.81193693858472944",
+      "feasible": true,
+      "dominance_pruning": false,
+      "budget_pruning": true
+    },
+    {
+      "name": "exact_minimum_budget",
+      "passed": true,
+      "budget_usd": "261.47874986403244512",
+      "carbon_kg": "49.833461327207772",
+      "cost_usd": "261.47874986403244512",
+      "feasible": true,
+      "dominance_pruning": false,
+      "budget_pruning": true
+    },
+    {
+      "name": "just_below_minimum",
+      "passed": true,
+      "budget_usd": "261.47874986403244511",
+      "carbon_kg": null,
+      "cost_usd": null,
+      "feasible": false,
+      "dominance_pruning": false,
+      "budget_pruning": true
+    },
+    {
+      "name": "loose_budget",
+      "passed": true,
+      "budget_usd": "1000",
+      "carbon_kg": "26.3563795008953673",
+      "cost_usd": "296.81193693858472944",
+      "feasible": true,
+      "dominance_pruning": false,
+      "budget_pruning": true
+    },
+    {
+      "name": "enable_dominance",
+      "passed": true,
+      "budget_usd": "1000",
+      "carbon_kg": "26.3563795008953673",
+      "cost_usd": "296.81193693858472944",
+      "feasible": true,
+      "dominance_pruning": true,
+      "budget_pruning": true
+    },
+    {
+      "name": "disable_budget_check",
+      "passed": true,
+      "budget_usd": "1000",
+      "carbon_kg": "26.3563795008953673",
+      "cost_usd": "296.81193693858472944",
+      "feasible": true,
+      "dominance_pruning": true,
+      "budget_pruning": false
+    },
+    {
+      "name": "reject_NaN",
+      "passed": true
+    },
+    {
+      "name": "reject_not_a_number",
+      "passed": true
+    },
+    {
+      "name": "reject_-1",
+      "passed": true
+    },
+    {
+      "name": "recover_after_invalid_input",
+      "passed": true,
+      "budget_usd": "280",
+      "carbon_kg": "29.3851304003362513",
+      "cost_usd": "279.20625854202391576",
+      "feasible": true,
+      "dominance_pruning": true,
+      "budget_pruning": false
+    }
+  ],
+  "elapsed_seconds": 1.408916800050065,
+  "problem_sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "visual_browser_inspection": false
+}

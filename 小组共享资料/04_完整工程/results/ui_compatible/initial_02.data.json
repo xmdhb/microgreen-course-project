@@ -1,0 +1,245 @@
+{
+  "size_inches": [
+    4.5,
+    3.0
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Devices",
+      "ylabel": "Embodied Carbon (kg CO2e)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "yticks": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5
+      ],
+      "xticklabels": [
+        "esp32",
+        "esp32C6",
+        "esp32S3",
+        "nf52840",
+        "rp2040",
+        "rp2350",
+        "stm32f411fe",
+        "nxprt1176+TPU"
+      ],
+      "yticklabels": [
+        "0.0",
+        "0.25",
+        "0.5",
+        "0.75",
+        "1.0",
+        "1.25"
+      ],
+      "lines": [],
+      "patches": [
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.2746480107044471
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.2576969667044471
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.3228468867044471
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.23564202335999998
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.3839869288521515
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.4476442915203545
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 0.5130894151677715
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 0.0,
+          "width": 0.8,
+          "height": 1.183281586893209
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": -0.4,
+          "y": 0.2746480107044471,
+          "width": 0.8,
+          "height": 0.3433740595200001
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 0.6,
+          "y": 0.2576969667044471,
+          "width": 0.8,
+          "height": 0.163870530816
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 1.6,
+          "y": 0.3228468867044471,
+          "width": 0.8,
+          "height": 0.12042687359999998
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 2.6,
+          "y": 0.23564202335999998,
+          "width": 0.8,
+          "height": 0.5547074757120001
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 3.6,
+          "y": 0.3839869288521515,
+          "width": 0.8,
+          "height": 0.13420622745600003
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 4.6,
+          "y": 0.4476442915203545,
+          "width": 0.8,
+          "height": 0.02271163852800001
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 5.6,
+          "y": 0.5130894151677715,
+          "width": 0.8,
+          "height": 1.2585883046400002
+        },
+        {
+          "type": "Rectangle",
+          "label": "_nolegend_",
+          "x": 6.6,
+          "y": 1.183281586893209,
+          "width": 0.8,
+          "height": 0.0067585367717452605
+        }
+      ],
+      "collections": [],
+      "texts": [
+        {
+          "text": "0.6kg\n0.004",
+          "position": [
+            0,
+            0.6280220702244472
+          ]
+        },
+        {
+          "text": "0.4kg\n0.002",
+          "position": [
+            1,
+            0.4315674975204471
+          ]
+        },
+        {
+          "text": "0.4kg\n0.002",
+          "position": [
+            2,
+            0.4532737603044471
+          ]
+        },
+        {
+          "text": "0.8kg\n0.007",
+          "position": [
+            3,
+            0.800349499072
+          ]
+        },
+        {
+          "text": "0.5kg\n0.002",
+          "position": [
+            4,
+            0.5281931563081516
+          ]
+        },
+        {
+          "text": "0.5kg\n0.000",
+          "position": [
+            5,
+            0.48035593004835453
+          ]
+        },
+        {
+          "text": "1.8kg\n0.016",
+          "position": [
+            6,
+            1.7816777198077716
+          ]
+        },
+        {
+          "text": "1.2kg\n0.000",
+          "position": [
+            7,
+            1.2000401236649543
+          ]
+        }
+      ],
+      "legend": [
+        "Board",
+        "Battery"
+      ]
+    }
+  ]
+}

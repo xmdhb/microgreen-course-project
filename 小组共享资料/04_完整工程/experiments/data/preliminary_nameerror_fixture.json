@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "scenario": {"id": "equal_share_no_redistribution", "data_kind": "synthetic_correctness_fixture"},
+  "sites": [
+    {"id": "s0", "name": "synthetic_0", "candidates": [
+      {"id": "cheap", "cost_usd": "0", "carbon_kg": "10", "feasible": true},
+      {"id": "clean", "cost_usd": "4", "carbon_kg": "0", "feasible": true}
+    ]},
+    {"id": "s1", "name": "synthetic_1", "candidates": [
+      {"id": "only", "cost_usd": "0", "carbon_kg": "1", "feasible": true}
+    ]}
+  ]
+}

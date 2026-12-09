@@ -1,0 +1,37 @@
+{
+  "timestamp_utc": "2026-12-09T07:09:34.155894+00:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpu_count": 20,
+  "timing": "perf_counter_ns around public solve only; one unrecorded warm-up then five sequential repeats in fresh child process for each case/flags; median, min, max and all timings saved; single benchmark driver, no concurrent benchmark calls",
+  "seed": 20261209,
+  "state_bound": 600000,
+  "batch_deadline_seconds": 20,
+  "repeats": 5,
+  "problem_sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+  "solver_sources": [
+    {
+      "path": "budgetopt\\__init__.py",
+      "sha256": "ca03abe78935a95dd19d69bd88ed3148fec75d6e273326f40e1b4998c080989a"
+    },
+    {
+      "path": "budgetopt\\api.py",
+      "sha256": "8d7c5648e6561f41cdf4e363715a7c94f88cd798b25d651b8c8234710ea9e793"
+    },
+    {
+      "path": "budgetopt\\cli.py",
+      "sha256": "52f702805c2435453e4fcdb61fd7b3f8e0d8f9a5b2fde4f389dfbd5a6fe9270e"
+    },
+    {
+      "path": "budgetopt\\generate_case.py",
+      "sha256": "0513a2b0731e918dab20a801daf4ac7b9665dc616977e35d10de6a03cd239aeb"
+    },
+    {
+      "path": "budgetopt\\tests\\test_budgetopt.py",
+      "sha256": "ef45f1a345b9d433fecfc1a3692dd2a097971647e840f3294f1ceaa33adac45f"
+    }
+  ]
+}

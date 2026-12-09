@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "speaker_notes": [
+    {
+      "part": "ppt/notesSlides/notesSlide1.xml",
+      "bold_headings": true,
+      "native_bullets": 4,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide2.xml",
+      "bold_headings": true,
+      "native_bullets": 4,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide3.xml",
+      "bold_headings": true,
+      "native_bullets": 4,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide4.xml",
+      "bold_headings": true,
+      "native_bullets": 4,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide5.xml",
+      "bold_headings": true,
+      "native_bullets": 4,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide6.xml",
+      "bold_headings": true,
+      "native_bullets": 5,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide7.xml",
+      "bold_headings": true,
+      "native_bullets": 5,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide8.xml",
+      "bold_headings": true,
+      "native_bullets": 4,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide9.xml",
+      "bold_headings": true,
+      "native_bullets": 5,
+      "two_blank_lines_before_sources": true
+    },
+    {
+      "part": "ppt/notesSlides/notesSlide10.xml",
+      "bold_headings": true,
+      "native_bullets": 6,
+      "two_blank_lines_before_sources": true
+    }
+  ],
+  "runtime_files_compared": 51,
+  "runtime_mismatches": [],
+  "protected_changes": "",
+  "link_failures": [],
+  "minimum_effective_visible_shape_font_pt": 15.997499999999999,
+  "second_ppt_sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+  "first_ppt_sha256": "edd776258af68d9be34363c3b5ecde91130a65fbb47055996fc2e113b52136c9",
+  "baseline_tag": "f3408faa3ed3e24813467eaf551b5fb4d39d2b92",
+  "minimum_explicit_ppt_text_font_pt": 16.0
+}

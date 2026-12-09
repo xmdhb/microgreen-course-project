@@ -1,0 +1,73 @@
+workload-df:
+          Devices  Model  ...  number of capacitor sets  solar duty cycle (%)
+0          esp32  kws-s  ...                  1.000159              0.017485
+1        esp32C6  kws-s  ...                  1.000119              0.013919
+2        esp32S3  kws-s  ...                  1.000045              0.004815
+3        nf52840  kws-s  ...                  1.002404              0.285167
+4         rp2040  kws-s  ...                  1.000114              0.028540
+5         rp2350  kws-s  ...                  1.000017              0.012802
+6    stm32f411fe  kws-s  ...                  1.005253              0.549217
+7  nxprt1176+TPU  kws-s  ...                  1.000005              0.001727
+
+[8 rows x 14 columns]
+workload_df_solar:
+          Devices  Model  ...  switch cost ($)  total monetary cost ($)
+0          esp32  kws-s  ...         0.000291                32.831176
+1        esp32C6  kws-s  ...         0.000218                31.742260
+2        esp32S3  kws-s  ...         0.000083                38.313795
+3        nf52840  kws-s  ...         0.004400                29.007132
+4         rp2040  kws-s  ...         0.000209                 6.013163
+5         rp2350  kws-s  ...         0.000032                 9.004356
+6    stm32f411fe  kws-s  ...         0.009614                47.521511
+7  nxprt1176+TPU  kws-s  ...         0.000009                81.993386
+
+[8 rows x 25 columns]
+workload_df_solar:
+          Devices  Model  ...  switch cost ($)  total monetary cost ($)
+0          esp32  kws-s  ...         0.000291                32.831176
+1        esp32C6  kws-s  ...         0.000218                31.742260
+2        esp32S3  kws-s  ...         0.000083                38.313795
+3        nf52840  kws-s  ...         0.004400                29.007132
+4         rp2040  kws-s  ...         0.000209                 6.013163
+5         rp2350  kws-s  ...         0.000032                 9.004356
+6    stm32f411fe  kws-s  ...         0.009614                47.521511
+7  nxprt1176+TPU  kws-s  ...         0.000009                81.993386
+
+[8 rows x 25 columns]
+workload-df:
+          Devices  Model  ...  number of capacitor sets  solar duty cycle (%)
+0          esp32  kws-s  ...                  1.015888                1.7485
+1        esp32C6  kws-s  ...                  1.011919                1.3919
+2        esp32S3  kws-s  ...                  1.004547                0.4815
+3        nf52840  kws-s  ...                  1.240437               28.5167
+4         rp2040  kws-s  ...                  1.011443                2.8540
+5         rp2350  kws-s  ...                  1.001731                1.2802
+6    stm32f411fe  kws-s  ...                  1.525343               54.9217
+7  nxprt1176+TPU  kws-s  ...                  1.000495                0.1727
+
+[8 rows x 14 columns]
+workload-df:
+          Devices  Model  ...  number of capacitor sets  solar duty cycle (%)
+0          esp32  kws-s  ...                  1.015888                1.7485
+1        esp32C6  kws-s  ...                  1.011919                1.3919
+2        esp32S3  kws-s  ...                  1.004547                0.4815
+3        nf52840  kws-s  ...                  1.240437               28.5167
+4         rp2040  kws-s  ...                  1.011443                2.8540
+5         rp2350  kws-s  ...                  1.001731                1.2802
+6    stm32f411fe  kws-s  ...                  1.525343               54.9217
+7  nxprt1176+TPU  kws-s  ...                  1.000495                0.1727
+
+[8 rows x 14 columns]
+workload-df:
+          Devices  Model  ...  number of capacitor sets  solar duty cycle (%)
+0          esp32  kws-s  ...                  1.095327               10.4910
+1        esp32C6  kws-s  ...                  1.071513                8.3514
+2        esp32S3  kws-s  ...                  1.027284                2.8890
+3        nf52840  kws-s  ...                  2.442621              171.1002
+4         rp2040  kws-s  ...                  1.068659               17.1240
+5         rp2350  kws-s  ...                  1.010383                7.6812
+6    stm32f411fe  kws-s  ...                  4.152059              329.5302
+7  nxprt1176+TPU  kws-s  ...                  1.002969                1.0362
+
+[8 rows x 14 columns]
+Exported 2 native figures and numerical evidence to C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\results\author_v0_locked\fig09

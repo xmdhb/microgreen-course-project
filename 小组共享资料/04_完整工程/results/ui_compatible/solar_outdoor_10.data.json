@@ -1,0 +1,132 @@
+{
+  "size_inches": [
+    8.0,
+    5.5
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Total Carbon Emissions (kg CO₂e)",
+      "ylabel": "Monetary Cost ($)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0
+      ],
+      "yticks": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0,
+        100.0
+      ],
+      "xticklabels": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "yticklabels": [
+        "0",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70",
+        "80",
+        "90",
+        "100"
+      ],
+      "lines": [],
+      "patches": [],
+      "collections": [
+        {
+          "type": "PathCollection",
+          "label": "esp32 (Solar)",
+          "offsets": [
+            [
+              5.106430622612009,
+              89.73184868560948
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32C6 (Solar)",
+          "offsets": [
+            [
+              2.530037959181566,
+              56.972583191599064
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32S3 (Solar)",
+          "offsets": [
+            [
+              1.8208522228541464,
+              47.31183767206442
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nxprt1176+TPU (Solar)",
+          "offsets": [
+            [
+              1.3130353919881366,
+              82.00347049192236
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2040 (Solar)",
+          "offsets": [
+            [
+              1.0369435751383305,
+              14.270330299049734
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2350 (Solar)",
+          "offsets": [
+            [
+              0.5856640582464137,
+              9.167053799176035
+            ]
+          ]
+        }
+      ],
+      "texts": [],
+      "legend": [
+        "esp32 (Solar)",
+        "esp32C6 (Solar)",
+        "esp32S3 (Solar)",
+        "nxprt1176+TPU (Solar)",
+        "rp2040 (Solar)",
+        "rp2350 (Solar)"
+      ]
+    }
+  ]
+}

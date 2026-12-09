@@ -1,0 +1,3276 @@
+{
+  "source_commit": "5d709593fc46ee9880b43e139cf5421595a61f4a",
+  "original_engineering_files": 567,
+  "file_count_excluding_this_manifest": 653,
+  "files": [
+    {
+      "path": "01_汇报材料/第一次技术方案汇报.pptx",
+      "sha256": "edd776258af68d9be34363c3b5ecde91130a65fbb47055996fc2e113b52136c9",
+      "bytes": 628497
+    },
+    {
+      "path": "01_汇报材料/第二次系统展示.pptx",
+      "sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+      "bytes": 73940
+    },
+    {
+      "path": "01_汇报材料/系统展示指南.md",
+      "sha256": "db2f2724137de8f14cacaff94048e3895ffb8e3658432819a4bf2b55a25eac53",
+      "bytes": 5488
+    },
+    {
+      "path": "02_论文资料/论文中文翻译.md",
+      "sha256": "d9e6c80aaa28c5c1d9140e0bffe954a77d368348c77fa598936043bb3c2b7330",
+      "bytes": 85391
+    },
+    {
+      "path": "02_论文资料/论文原文.pdf",
+      "sha256": "d16e6a9388dd887ef0f7f74fedf6c29bacbdedb5df3af33e93cd762c419c3bd7",
+      "bytes": 29741380
+    },
+    {
+      "path": "02_论文资料/逐句对照.md",
+      "sha256": "f79a33a2b6e9bf0711592ee19824997ec6a18e263bdc01dd55d50e6badb12fc2",
+      "bytes": 138258
+    },
+    {
+      "path": "03_实验材料/figures/01_预算与碳排.png",
+      "sha256": "68f2b02ff058de58a5ca6698a93bbcc9ebe559cb9b3774e7d3857d17bfba2123",
+      "bytes": 189131
+    },
+    {
+      "path": "03_实验材料/figures/01_预算与碳排.svg",
+      "sha256": "7b7530ce11d5198629bbcd7b8afe89bf000b37caf16c5dd7334ff3f89a656415",
+      "bytes": 30326
+    },
+    {
+      "path": "03_实验材料/figures/02_剪枝状态与耗时.png",
+      "sha256": "0c7ef5ed2e41c53d692477df68577eb04b37a714f1fc2865f75aec6ea21490cc",
+      "bytes": 201488
+    },
+    {
+      "path": "03_实验材料/figures/02_剪枝状态与耗时.svg",
+      "sha256": "29d5f6ded032e47a978cd1bdf5f78962bb2f19d88e3c493932fe880617b0bc97",
+      "bytes": 39100
+    },
+    {
+      "path": "03_实验材料/figures/chart_data/01_budget_curve.csv",
+      "sha256": "155c107610330bc571600228ccf5d109a31048ade0ff66ab62e55e202bd872e4",
+      "bytes": 47789
+    },
+    {
+      "path": "03_实验材料/figures/chart_data/02_pruning_comparison.csv",
+      "sha256": "bbae538de84a2b86991ce88870c3b5110b3200387edc797dcc0d55097bd4baaa",
+      "bytes": 4665
+    },
+    {
+      "path": "03_实验材料/figures/figure_manifest.json",
+      "sha256": "d95d6bffb5fbee8fc35927bf9069e0762ad40daf9a2b3b43a57836bb41f67943",
+      "bytes": 379
+    },
+    {
+      "path": "03_实验材料/README.md",
+      "sha256": "97c9dc85fd8df5536c9915b5ecc8456bf335608554d7e84234285b99e6376dd1",
+      "bytes": 706
+    },
+    {
+      "path": "03_实验材料/results/artifact_verification.json",
+      "sha256": "de793d73709c64ec3405a280927a5f9a429582694f3fcf22060b360e40d50026",
+      "bytes": 8166
+    },
+    {
+      "path": "03_实验材料/results/budget_scan/full_results.json",
+      "sha256": "5c892e277b647010f40dbea8a2c114ee665fb719d98af0911b017bf49369ee21",
+      "bytes": 1637628
+    },
+    {
+      "path": "03_实验材料/results/budget_scan/pareto_switches.json",
+      "sha256": "17a43b90fca1ed410aaa21dafb5bca992025bd8f720cd0e63c8e3f0381e487f2",
+      "bytes": 1579
+    },
+    {
+      "path": "03_实验材料/results/budget_scan/scan.csv",
+      "sha256": "abbdc1a4308de40dd108bf6af91c5ddc9982ab2efdf68fded0d3c4b1b931b054",
+      "bytes": 102776
+    },
+    {
+      "path": "03_实验材料/results/budget_scan/summary.json",
+      "sha256": "168f70b3b6b66f80cc1bbde68c8848254563524acc051c4437e5396b7b260631",
+      "bytes": 2220
+    },
+    {
+      "path": "03_实验材料/results/delivery_inventory.json",
+      "sha256": "eb6ab46f460c74727b2080bd352b19f199d465188d612295fcfe40e938315197",
+      "bytes": 21279
+    },
+    {
+      "path": "03_实验材料/results/performance/commands.json",
+      "sha256": "e9ffe4949e6d1da614674518f7d9a4200df21157d36295681b2e137d8485f516",
+      "bytes": 44233
+    },
+    {
+      "path": "03_实验材料/results/performance/environment.json",
+      "sha256": "77c6eea28c5eb9b4ae8351f4766c9fa23d16d35449f0bc560f4b4eb8da403224",
+      "bytes": 1630
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/copied_20x5.json",
+      "sha256": "1d83ad40b980f6952f033c0f6eb8e349b3365e6db6094161d6a6bfc94cd7c6e1",
+      "bytes": 577165
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/copied_6x5.json",
+      "sha256": "d6ac0c8ce553d6209b6aecc55234ab0282c6ea281f6b40f98500d2929ccc410d",
+      "bytes": 173279
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/copied_8x5.json",
+      "sha256": "56074245e66b36b80bdb75f89aa6654013a3aabb1b142f548bfa22635d7dd917",
+      "bytes": 231093
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/original_mid.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/original_minimum.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/original_sufficient.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/strong_12x8.json",
+      "sha256": "7d6b79543fda8f06f70808c06745b4f40c829b8c0662c9b3b1b5950d42b69166",
+      "bytes": 17644
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/strong_6x8.json",
+      "sha256": "89255a3a22887a27df7c046a96b6605b01d96593c82b1621ede1d7802993f37e",
+      "bytes": 8973
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/weak_5x5.json",
+      "sha256": "6c3049d8b18a032afba19a1664dfad9f1634cb2b579b2808f0a18711764b3c60",
+      "bytes": 5067
+    },
+    {
+      "path": "03_实验材料/results/performance/inputs/weak_7x5.json",
+      "sha256": "fbf30590cfd70b0b6291a10e325bb4ae2b9e2296ad204a21319341094e04d87a",
+      "bytes": 6977
+    },
+    {
+      "path": "03_实验材料/results/performance/mismatches.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "bytes": 4
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_20x5_bp0_dp1.json",
+      "sha256": "73b845f0504e1a042c6343f7668493b8f816d13de122e6cfce26a0b6fd038ed6",
+      "bytes": 189337
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_20x5_bp1_dp1.json",
+      "sha256": "ceda9f6abf7313257a0057e7fefc39aaa81e481b13f12ba773a1f59deb899f27",
+      "bytes": 189337
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_6x5_bp0_dp0.json",
+      "sha256": "7c37778d8e92b4d737c720f9ff35171420185c9a1d230a45a5cacdab945c7ab9",
+      "bytes": 60730
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_6x5_bp0_dp1.json",
+      "sha256": "0edf518f7af691a7fc58c2d4495164d7ed6508252fe0832751729c78a99d5c74",
+      "bytes": 60682
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_6x5_bp1_dp0.json",
+      "sha256": "aa3d922a7d3cfd5b12e53b05473ca0acace23abe6671c3a08749251533babd77",
+      "bytes": 60703
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_6x5_bp1_dp1.json",
+      "sha256": "af6756b7cf2d6bacb18603c5b060faeda425abe238f652bac9d3b7e52cbd89cc",
+      "bytes": 60682
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_8x5_bp0_dp0.json",
+      "sha256": "d5e9e3672b25d808f41730872388b30bae96994549886e5fae2e666c6ea816a3",
+      "bytes": 78846
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_8x5_bp0_dp1.json",
+      "sha256": "391b5333b879e1c1168a01157082d4a0af9e92cd53dcfd8c34a3a7bb4f8c278a",
+      "bytes": 78799
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_8x5_bp1_dp0.json",
+      "sha256": "38ed08a487ef806ae2e4c02eabce0657daee5f49c8ccb270f0b759ae6ef9a9de",
+      "bytes": 78820
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/copied_8x5_bp1_dp1.json",
+      "sha256": "4d98f5ce8256871218ed973ca65451273d2cdf72bcc54cefb195f01d9f61f69e",
+      "bytes": 78787
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_mid_bp0_dp0.json",
+      "sha256": "fd8b30772dbe2cd07461c1fd6a952f7eefa0acf23f785538029c82c89ece3c3f",
+      "bytes": 33006
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_mid_bp0_dp1.json",
+      "sha256": "189fbfbe1f4a6e1bb476692a859cf7b185347714178268eda752dfd9a264a0ae",
+      "bytes": 32983
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_mid_bp1_dp0.json",
+      "sha256": "f86957a2056eece40d6ee5db4db27ab6c15df8a88bb10331295e4b85025ad9e9",
+      "bytes": 32981
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_mid_bp1_dp1.json",
+      "sha256": "be6efec2e847843edd127136c2e85252d30c95ee1595a1c81f2440369ec11e73",
+      "bytes": 32977
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_minimum_bp0_dp0.json",
+      "sha256": "0dd02c9cbf5478d24884f7489eb8ff8cc77c683ef14a1a98e6ffceb21a1791d5",
+      "bytes": 33307
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_minimum_bp0_dp1.json",
+      "sha256": "5f1ec74bf32367026210b4fe1cd02f28fa90156b80acefaae92952d36790aa41",
+      "bytes": 33280
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_minimum_bp1_dp0.json",
+      "sha256": "d1963d6d4a9c55abbb34fda4d06fc849f6e141c742f3778af8a20814e53a15ed",
+      "bytes": 33277
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_minimum_bp1_dp1.json",
+      "sha256": "a8117f6c61e76f19dae57a5d2e70405c9d1aca9057b7b722ed8a88f0ac7ab17f",
+      "bytes": 33272
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_sufficient_bp0_dp0.json",
+      "sha256": "f5aad7ac03808166ba68683886451ac06f71e2c89dbcb2f5782d0d6f11122526",
+      "bytes": 32517
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_sufficient_bp0_dp1.json",
+      "sha256": "80197f6b950fc0c94e97f65f0e300b39fbd15b75a76183e1ddff8c86377fd179",
+      "bytes": 32493
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_sufficient_bp1_dp0.json",
+      "sha256": "e699f8fc9da775961be058936418f29ee521764de98a66f6db909d43167611ec",
+      "bytes": 32502
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/original_sufficient_bp1_dp1.json",
+      "sha256": "3d3c5efb95636dde6a08ba22b4f84187eefcaf3d532653b16c689a0b26fd487d",
+      "bytes": 32479
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/strong_12x8_bp0_dp1.json",
+      "sha256": "e36b1e92786bd58d3ac792881eb227656894946f30e169c7b3fc256bf8284e8c",
+      "bytes": 15210
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/strong_12x8_bp1_dp1.json",
+      "sha256": "9cef15bc7e7cd3f4a11bd80877635346b9a0e8f18ccf1de12221a9c9d7211d31",
+      "bytes": 15205
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/strong_6x8_bp0_dp0.json",
+      "sha256": "0289df48bd8599f3b98ab7595db56b0ea0ed8b4df741175af3d63c20b9bb25e4",
+      "bytes": 10026
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/strong_6x8_bp0_dp1.json",
+      "sha256": "27245eeba246b74b231e0b895bd8ae300264da4be195307405cf4cd84db21859",
+      "bytes": 9956
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/strong_6x8_bp1_dp0.json",
+      "sha256": "0afe2539238348ec09bd99fbdcc06f061b81f1769ef727327c19e45bac9f929c",
+      "bytes": 10022
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/strong_6x8_bp1_dp1.json",
+      "sha256": "9d8bd36bd3ed9ada0d5fb908b4b0cf8aad9050aa30f795a8dbfe6d49b58e8c2e",
+      "bytes": 9946
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_5x5_bp0_dp0.json",
+      "sha256": "b1935bbde9a9cfc125b979b32858b4862a01e99f6f464eb24abea7c006d33a48",
+      "bytes": 9134
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_5x5_bp0_dp1.json",
+      "sha256": "1dae7dee1c90d97b0cb1277f905cb9372151d4938262ca559efe4179c7bac7b1",
+      "bytes": 9128
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_5x5_bp1_dp0.json",
+      "sha256": "de3b59e404ae433f590034da661a9d28e4d35ac38e166e1bc8de58f242de3b04",
+      "bytes": 9126
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_5x5_bp1_dp1.json",
+      "sha256": "18fb2794a8652a250194da3264035219c37b89ea0d00d840a97210d18a4b538a",
+      "bytes": 9123
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_7x5_bp0_dp0.json",
+      "sha256": "c0204b8e851168fa4451248797da58ebfa0965b087ccc8e7ffa84b1896dceacd",
+      "bytes": 10929
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_7x5_bp0_dp1.json",
+      "sha256": "2519395be89146a96e642e3df00eba46c9ca69bb1ea8d051135d2374e092648a",
+      "bytes": 10925
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_7x5_bp1_dp0.json",
+      "sha256": "a6081462f014dde4ce88f7a25be20a004af3185a7eedfbe3a5e795d0db52a4b7",
+      "bytes": 10926
+    },
+    {
+      "path": "03_实验材料/results/performance/runs/weak_7x5_bp1_dp1.json",
+      "sha256": "27ff2dde2125315cb1752a1d877d40c60f8ebabad94fbe0f8cb21d54e4c1d4a4",
+      "bytes": 10920
+    },
+    {
+      "path": "03_实验材料/results/performance/summary.csv",
+      "sha256": "4fb2ee6a33ca6792aea175676f95d27a1380c12a3341a386eb755c9811cbe11b",
+      "bytes": 11735
+    },
+    {
+      "path": "03_实验材料/results/performance/summary.json",
+      "sha256": "6d63809b24a623c07089a99075cf7a2bdbe5dd429c652cd9256f19ecb2c0ff66",
+      "bytes": 176
+    },
+    {
+      "path": "03_实验材料/results/source_audit.csv",
+      "sha256": "ee5bd3bdc1d6067a0720a0a0b401c0009ea8dea110e1ce861df4665f8e5de065",
+      "bytes": 2864
+    },
+    {
+      "path": "03_实验材料/results/source_audit.json",
+      "sha256": "827c12c7b231fd464195c200f392728b3bbc43b1919edd5ff0f0b07affc5f4a4",
+      "bytes": 3699
+    },
+    {
+      "path": "03_实验材料/results/validation/checks.csv",
+      "sha256": "e14e4a3c8a225380782fc67e369a3f4247e033240db919d142e64602d3ae2082",
+      "bytes": 479779
+    },
+    {
+      "path": "03_实验材料/results/validation/failures.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "bytes": 4
+    },
+    {
+      "path": "03_实验材料/results/validation/fixtures.json",
+      "sha256": "45a790732322b81823825e23f07a177057fbee9104932692d0645cfe364d9745",
+      "bytes": 47326
+    },
+    {
+      "path": "03_实验材料/results/validation/original_all_125_combinations.csv",
+      "sha256": "c5317df02ea4f74d95f56628ed12ccb4ff11ca17827723b3077fecf78784de5c",
+      "bytes": 18423
+    },
+    {
+      "path": "03_实验材料/results/validation/original_pareto_switches.json",
+      "sha256": "17a43b90fca1ed410aaa21dafb5bca992025bd8f720cd0e63c8e3f0381e487f2",
+      "bytes": 1579
+    },
+    {
+      "path": "03_实验材料/results/validation/summary.json",
+      "sha256": "750e50a2aed55ac9b4c59cec6a206a1763490a383e9f92a3410fef491b0701b3",
+      "bytes": 1982
+    },
+    {
+      "path": "03_实验材料/results/validation_preliminary_1503/original_all_125_combinations.csv",
+      "sha256": "c5317df02ea4f74d95f56628ed12ccb4ff11ca17827723b3077fecf78784de5c",
+      "bytes": 18423
+    },
+    {
+      "path": "03_实验材料/实验完成.json",
+      "sha256": "db6821acd206a188ce9c56a23c6538b3715a1def4a6e261c4af7ae5cb926c72c",
+      "bytes": 11962
+    },
+    {
+      "path": "03_实验材料/实验报告.md",
+      "sha256": "fa0dbbc382e45a4895b7c35918fd432c778753852a2fd84f820fec95d274892b",
+      "bytes": 13308
+    },
+    {
+      "path": "03_实验材料/实验设计.md",
+      "sha256": "dd7156b8111002a95242910dc9c372cdf799e9fc795483fc1e670dad8151e05e",
+      "bytes": 4905
+    },
+    {
+      "path": "03_实验材料/接口预检问题.md",
+      "sha256": "643986f250b74b196e59b10800f449b608b5e7210a52dc70c52610877e4cfef3",
+      "bytes": 1842
+    },
+    {
+      "path": "03_实验材料/汇报要点.md",
+      "sha256": "2e2e2102e47c179d29b5062374a08f0bc81366fb3aa3d3266a8c4df49a9635fc",
+      "bytes": 3542
+    },
+    {
+      "path": "04_完整工程/.gitattributes",
+      "sha256": "848b6319a0cf10874ad0726def91dd43b7306d7944083c996544674a1904fecb",
+      "bytes": 57
+    },
+    {
+      "path": "04_完整工程/.gitignore",
+      "sha256": "68a5a2cdd1f1d1ba7b3d0c6ca62388e353e11751ac19bc047f7db0689eeb0958",
+      "bytes": 442
+    },
+    {
+      "path": "04_完整工程/baseline.py",
+      "sha256": "dde7558d2a45adfb8da651845ed95e3e97f2d5be298e77e8758a93d08202826d",
+      "bytes": 5691
+    },
+    {
+      "path": "04_完整工程/budget_app.py",
+      "sha256": "d880733ad31a23025de63fa3e5f327b79ae764bda4cb4f2ccc00c8fae6ab9e15",
+      "bytes": 8761
+    },
+    {
+      "path": "04_完整工程/budgetopt/.gitignore",
+      "sha256": "6feaded4e28ea86e001a6751b4e3d960e8b7c31b9616ff9936b79297086e809b",
+      "bytes": 23
+    },
+    {
+      "path": "04_完整工程/budgetopt/__init__.py",
+      "sha256": "ca03abe78935a95dd19d69bd88ed3148fec75d6e273326f40e1b4998c080989a",
+      "bytes": 219
+    },
+    {
+      "path": "04_完整工程/budgetopt/api.py",
+      "sha256": "8d7c5648e6561f41cdf4e363715a7c94f88cd798b25d651b8c8234710ea9e793",
+      "bytes": 17135
+    },
+    {
+      "path": "04_完整工程/budgetopt/cli.py",
+      "sha256": "52f702805c2435453e4fcdb61fd7b3f8e0d8f9a5b2fde4f389dfbd5a6fe9270e",
+      "bytes": 1603
+    },
+    {
+      "path": "04_完整工程/budgetopt/data/central_park_case.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "04_完整工程/budgetopt/data/cost_audit.json",
+      "sha256": "1bbc9958406eb59530899558af3faf3349754333ca0fff4c4a044ea8a65f39e6",
+      "bytes": 34091
+    },
+    {
+      "path": "04_完整工程/budgetopt/data/source_manifest.json",
+      "sha256": "8f42d0610b048d6fbfe4d27cd13ba857d186efff7a60888c67919c4eb2aba2dc",
+      "bytes": 2527
+    },
+    {
+      "path": "04_完整工程/budgetopt/generate_case.py",
+      "sha256": "0513a2b0731e918dab20a801daf4ac7b9665dc616977e35d10de6a03cd239aeb",
+      "bytes": 19330
+    },
+    {
+      "path": "04_完整工程/budgetopt/README.md",
+      "sha256": "080dee3dd06338ff046ad8ed269fa3dc41271a74a5b019a70b06ff0f0812a695",
+      "bytes": 10977
+    },
+    {
+      "path": "04_完整工程/budgetopt/tests/test_budgetopt.py",
+      "sha256": "ef45f1a345b9d433fecfc1a3692dd2a097971647e840f3294f1ceaa33adac45f",
+      "bytes": 19700
+    },
+    {
+      "path": "04_完整工程/compatibility.json",
+      "sha256": "d5da4e0e21600d6dc39d0a9f9eaee8ed12a8ae40cedc32317429254aad74aefc",
+      "bytes": 454
+    },
+    {
+      "path": "04_完整工程/compatibility.patch",
+      "sha256": "c1c7805826d16f9b7f6881955c43f75a25b271bcc231e056420cf8af9925d15e",
+      "bytes": 1189
+    },
+    {
+      "path": "04_完整工程/configs/fig08_outdoor.json",
+      "sha256": "ad55923da43f74f6ca9d0dc16d2cd4b18c57324b5427a3cc4c8fd1f1eae7b762",
+      "bytes": 148
+    },
+    {
+      "path": "04_完整工程/configs/ui_hybrid.json",
+      "sha256": "45bf053656f247768e3056638108f1af4d88f28c4c9e6af0f70b88575a855b68",
+      "bytes": 148
+    },
+    {
+      "path": "04_完整工程/docs/仓库复跑核查.md",
+      "sha256": "778a5933fd0377ab00b4fe9ebc9b519f15a8303b16b03dc514ac1ff44328c28d",
+      "bytes": 1369
+    },
+    {
+      "path": "04_完整工程/docs/复现结果汇总.md",
+      "sha256": "27921c3971e0ce66f28f93f1a3a89c7194b61bcf66670befa14cc4eb1492ae6f",
+      "bytes": 17072
+    },
+    {
+      "path": "04_完整工程/docs/系统交付核查.md",
+      "sha256": "381eed96690327d3938388f04b4edcbb7078a5ee301fcef2b5aea30dbd098c8e",
+      "bytes": 4640
+    },
+    {
+      "path": "04_完整工程/docs/系统展示指南.md",
+      "sha256": "208dd5af08f83ece46cea7367e5834797259f1e9ac939192795e6179a34bc9c1",
+      "bytes": 5302
+    },
+    {
+      "path": "04_完整工程/experiments/data/independent_original_case.json",
+      "sha256": "1685164c81650b98b98bbc4c580cdbae630a6beb77e913d957e904284158c68b",
+      "bytes": 6571
+    },
+    {
+      "path": "04_完整工程/experiments/data/preliminary_nameerror_fixture.json",
+      "sha256": "38d09f476321ec608e797e053e5dea6253529a1d423c6f6a27c00a5ad78c0608",
+      "bytes": 498
+    },
+    {
+      "path": "04_完整工程/experiments/figures/01_预算与碳排.png",
+      "sha256": "68f2b02ff058de58a5ca6698a93bbcc9ebe559cb9b3774e7d3857d17bfba2123",
+      "bytes": 189131
+    },
+    {
+      "path": "04_完整工程/experiments/figures/01_预算与碳排.svg",
+      "sha256": "7b7530ce11d5198629bbcd7b8afe89bf000b37caf16c5dd7334ff3f89a656415",
+      "bytes": 30326
+    },
+    {
+      "path": "04_完整工程/experiments/figures/02_剪枝状态与耗时.png",
+      "sha256": "0c7ef5ed2e41c53d692477df68577eb04b37a714f1fc2865f75aec6ea21490cc",
+      "bytes": 201488
+    },
+    {
+      "path": "04_完整工程/experiments/figures/02_剪枝状态与耗时.svg",
+      "sha256": "29d5f6ded032e47a978cd1bdf5f78962bb2f19d88e3c493932fe880617b0bc97",
+      "bytes": 39100
+    },
+    {
+      "path": "04_完整工程/experiments/figures/chart_data/01_budget_curve.csv",
+      "sha256": "155c107610330bc571600228ccf5d109a31048ade0ff66ab62e55e202bd872e4",
+      "bytes": 47789
+    },
+    {
+      "path": "04_完整工程/experiments/figures/chart_data/02_pruning_comparison.csv",
+      "sha256": "bbae538de84a2b86991ce88870c3b5110b3200387edc797dcc0d55097bd4baaa",
+      "bytes": 4665
+    },
+    {
+      "path": "04_完整工程/experiments/figures/figure_manifest.json",
+      "sha256": "d95d6bffb5fbee8fc35927bf9069e0762ad40daf9a2b3b43a57836bb41f67943",
+      "bytes": 379
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/01_source_audit.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/01_source_audit.stdout.txt",
+      "sha256": "054d6c4eb4aabea70a3b4e5c4049df45bf53ee8f9363552f62a927d7985c39b1",
+      "bytes": 963
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/02_independent_validation.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/02_independent_validation.stdout.txt",
+      "sha256": "40f0f4f6171fb814b4d37c3075bac1d201f86dc247c28f8838c66032511de2e4",
+      "bytes": 43
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/03_budget_scan.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/03_budget_scan.stdout.txt",
+      "sha256": "863b5448790f20f06c1fea7d50a76a5e92c7a7cc91e183a4e446c6a8a309d2c5",
+      "bytes": 556
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/04_performance.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/04_performance.stdout.txt",
+      "sha256": "4e7c26d86c046158458f62e178cfd757fa8218d479244a33af574a8772276a30",
+      "bytes": 2610
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/05_plot_results.stderr.txt",
+      "sha256": "c968bef9592031179f53f2bd4daa2c4e7e6be00286c5546a2205ee98f67b7711",
+      "bytes": 579
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/05_plot_results.stdout.txt",
+      "sha256": "954f9c8f18ca04c90fdbbed8932fe4cf436d555c87c3a6273ab219e0ca9df975",
+      "bytes": 56
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/commands.json",
+      "sha256": "637b44972786a55ce536fa4e3730344a0ca0ed256f43b4545217acb15bf1937e",
+      "bytes": 4260
+    },
+    {
+      "path": "04_完整工程/experiments/logs/acceptance_1509/input_stability.json",
+      "sha256": "8626660b1a1564c5b76182370e5b4142c95a02b6b8a9dda2bcda62b3039ce066",
+      "bytes": 711
+    },
+    {
+      "path": "04_完整工程/experiments/logs/artifact_verification.txt",
+      "sha256": "3b9d60a60b8e3f08d559c1fcd42f779ff1541c8a0b127ed8b999c77b6eb54566",
+      "bytes": 40
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/commands.json",
+      "sha256": "b9e3ad8ad34e3fef03e611056ea1a8a5753583d3bedd01f02df0594124623f1f",
+      "bytes": 1806
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/plot_results.py.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/plot_results.py.stdout.txt",
+      "sha256": "954f9c8f18ca04c90fdbbed8932fe4cf436d555c87c3a6273ab219e0ca9df975",
+      "bytes": 56
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/verify_artifacts.py.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/verify_artifacts.py.stdout.txt",
+      "sha256": "3b9d60a60b8e3f08d559c1fcd42f779ff1541c8a0b127ed8b999c77b6eb54566",
+      "bytes": 40
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/write_report.py.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/experiments/logs/finalization_1521/write_report.py.stdout.txt",
+      "sha256": "5e748645db091be9e8ce58e895a6cb95c4cd6c6a4e3be39d7bcc21650cbe089d",
+      "bytes": 66
+    },
+    {
+      "path": "04_完整工程/experiments/logs/machine.json",
+      "sha256": "367fe4a115f1ca961fc7f175a475645ae85bc5bf1858c0f74923dc61f8fe6f53",
+      "bytes": 438
+    },
+    {
+      "path": "04_完整工程/experiments/logs/report_final_text.txt",
+      "sha256": "5e748645db091be9e8ce58e895a6cb95c4cd6c6a4e3be39d7bcc21650cbe089d",
+      "bytes": 66
+    },
+    {
+      "path": "04_完整工程/experiments/logs/report_generation.txt",
+      "sha256": "8a7c87e0e14e8ef4e01ae9b414db5c3c40bf66a04d420b6ec7ac5ac6aa6900e7",
+      "bytes": 425
+    },
+    {
+      "path": "04_完整工程/experiments/logs/report_generation_retry.txt",
+      "sha256": "5e748645db091be9e8ce58e895a6cb95c4cd6c6a4e3be39d7bcc21650cbe089d",
+      "bytes": 66
+    },
+    {
+      "path": "04_完整工程/experiments/logs/source_audit.txt",
+      "sha256": "054d6c4eb4aabea70a3b4e5c4049df45bf53ee8f9363552f62a927d7985c39b1",
+      "bytes": 963
+    },
+    {
+      "path": "04_完整工程/experiments/logs/validation_preliminary_1503.txt",
+      "sha256": "388006a1063ce1cc69074fa87732d9fba1b4aa34e12b6a01fc48c590fed1c0f7",
+      "bytes": 1402
+    },
+    {
+      "path": "04_完整工程/experiments/README.md",
+      "sha256": "6308b79e5a74df26f378ef7aeba0e61e5266135a09415f49cf5b3da6d394b0cd",
+      "bytes": 3725
+    },
+    {
+      "path": "04_完整工程/experiments/results/artifact_verification.json",
+      "sha256": "de793d73709c64ec3405a280927a5f9a429582694f3fcf22060b360e40d50026",
+      "bytes": 8166
+    },
+    {
+      "path": "04_完整工程/experiments/results/budget_scan/full_results.json",
+      "sha256": "5c892e277b647010f40dbea8a2c114ee665fb719d98af0911b017bf49369ee21",
+      "bytes": 1637628
+    },
+    {
+      "path": "04_完整工程/experiments/results/budget_scan/pareto_switches.json",
+      "sha256": "17a43b90fca1ed410aaa21dafb5bca992025bd8f720cd0e63c8e3f0381e487f2",
+      "bytes": 1579
+    },
+    {
+      "path": "04_完整工程/experiments/results/budget_scan/scan.csv",
+      "sha256": "abbdc1a4308de40dd108bf6af91c5ddc9982ab2efdf68fded0d3c4b1b931b054",
+      "bytes": 102776
+    },
+    {
+      "path": "04_完整工程/experiments/results/budget_scan/summary.json",
+      "sha256": "168f70b3b6b66f80cc1bbde68c8848254563524acc051c4437e5396b7b260631",
+      "bytes": 2220
+    },
+    {
+      "path": "04_完整工程/experiments/results/delivery_inventory.json",
+      "sha256": "eb6ab46f460c74727b2080bd352b19f199d465188d612295fcfe40e938315197",
+      "bytes": 21279
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/commands.json",
+      "sha256": "e9ffe4949e6d1da614674518f7d9a4200df21157d36295681b2e137d8485f516",
+      "bytes": 44233
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/environment.json",
+      "sha256": "77c6eea28c5eb9b4ae8351f4766c9fa23d16d35449f0bc560f4b4eb8da403224",
+      "bytes": 1630
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/copied_20x5.json",
+      "sha256": "1d83ad40b980f6952f033c0f6eb8e349b3365e6db6094161d6a6bfc94cd7c6e1",
+      "bytes": 577165
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/copied_6x5.json",
+      "sha256": "d6ac0c8ce553d6209b6aecc55234ab0282c6ea281f6b40f98500d2929ccc410d",
+      "bytes": 173279
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/copied_8x5.json",
+      "sha256": "56074245e66b36b80bdb75f89aa6654013a3aabb1b142f548bfa22635d7dd917",
+      "bytes": 231093
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/original_mid.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/original_minimum.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/original_sufficient.json",
+      "sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+      "bytes": 90882
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/strong_12x8.json",
+      "sha256": "7d6b79543fda8f06f70808c06745b4f40c829b8c0662c9b3b1b5950d42b69166",
+      "bytes": 17644
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/strong_6x8.json",
+      "sha256": "89255a3a22887a27df7c046a96b6605b01d96593c82b1621ede1d7802993f37e",
+      "bytes": 8973
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/weak_5x5.json",
+      "sha256": "6c3049d8b18a032afba19a1664dfad9f1634cb2b579b2808f0a18711764b3c60",
+      "bytes": 5067
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/inputs/weak_7x5.json",
+      "sha256": "fbf30590cfd70b0b6291a10e325bb4ae2b9e2296ad204a21319341094e04d87a",
+      "bytes": 6977
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/mismatches.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "bytes": 4
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_20x5_bp0_dp1.json",
+      "sha256": "73b845f0504e1a042c6343f7668493b8f816d13de122e6cfce26a0b6fd038ed6",
+      "bytes": 189337
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_20x5_bp1_dp1.json",
+      "sha256": "ceda9f6abf7313257a0057e7fefc39aaa81e481b13f12ba773a1f59deb899f27",
+      "bytes": 189337
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_6x5_bp0_dp0.json",
+      "sha256": "7c37778d8e92b4d737c720f9ff35171420185c9a1d230a45a5cacdab945c7ab9",
+      "bytes": 60730
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_6x5_bp0_dp1.json",
+      "sha256": "0edf518f7af691a7fc58c2d4495164d7ed6508252fe0832751729c78a99d5c74",
+      "bytes": 60682
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_6x5_bp1_dp0.json",
+      "sha256": "aa3d922a7d3cfd5b12e53b05473ca0acace23abe6671c3a08749251533babd77",
+      "bytes": 60703
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_6x5_bp1_dp1.json",
+      "sha256": "af6756b7cf2d6bacb18603c5b060faeda425abe238f652bac9d3b7e52cbd89cc",
+      "bytes": 60682
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_8x5_bp0_dp0.json",
+      "sha256": "d5e9e3672b25d808f41730872388b30bae96994549886e5fae2e666c6ea816a3",
+      "bytes": 78846
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_8x5_bp0_dp1.json",
+      "sha256": "391b5333b879e1c1168a01157082d4a0af9e92cd53dcfd8c34a3a7bb4f8c278a",
+      "bytes": 78799
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_8x5_bp1_dp0.json",
+      "sha256": "38ed08a487ef806ae2e4c02eabce0657daee5f49c8ccb270f0b759ae6ef9a9de",
+      "bytes": 78820
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/copied_8x5_bp1_dp1.json",
+      "sha256": "4d98f5ce8256871218ed973ca65451273d2cdf72bcc54cefb195f01d9f61f69e",
+      "bytes": 78787
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_mid_bp0_dp0.json",
+      "sha256": "fd8b30772dbe2cd07461c1fd6a952f7eefa0acf23f785538029c82c89ece3c3f",
+      "bytes": 33006
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_mid_bp0_dp1.json",
+      "sha256": "189fbfbe1f4a6e1bb476692a859cf7b185347714178268eda752dfd9a264a0ae",
+      "bytes": 32983
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_mid_bp1_dp0.json",
+      "sha256": "f86957a2056eece40d6ee5db4db27ab6c15df8a88bb10331295e4b85025ad9e9",
+      "bytes": 32981
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_mid_bp1_dp1.json",
+      "sha256": "be6efec2e847843edd127136c2e85252d30c95ee1595a1c81f2440369ec11e73",
+      "bytes": 32977
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_minimum_bp0_dp0.json",
+      "sha256": "0dd02c9cbf5478d24884f7489eb8ff8cc77c683ef14a1a98e6ffceb21a1791d5",
+      "bytes": 33307
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_minimum_bp0_dp1.json",
+      "sha256": "5f1ec74bf32367026210b4fe1cd02f28fa90156b80acefaae92952d36790aa41",
+      "bytes": 33280
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_minimum_bp1_dp0.json",
+      "sha256": "d1963d6d4a9c55abbb34fda4d06fc849f6e141c742f3778af8a20814e53a15ed",
+      "bytes": 33277
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_minimum_bp1_dp1.json",
+      "sha256": "a8117f6c61e76f19dae57a5d2e70405c9d1aca9057b7b722ed8a88f0ac7ab17f",
+      "bytes": 33272
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_sufficient_bp0_dp0.json",
+      "sha256": "f5aad7ac03808166ba68683886451ac06f71e2c89dbcb2f5782d0d6f11122526",
+      "bytes": 32517
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_sufficient_bp0_dp1.json",
+      "sha256": "80197f6b950fc0c94e97f65f0e300b39fbd15b75a76183e1ddff8c86377fd179",
+      "bytes": 32493
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_sufficient_bp1_dp0.json",
+      "sha256": "e699f8fc9da775961be058936418f29ee521764de98a66f6db909d43167611ec",
+      "bytes": 32502
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/original_sufficient_bp1_dp1.json",
+      "sha256": "3d3c5efb95636dde6a08ba22b4f84187eefcaf3d532653b16c689a0b26fd487d",
+      "bytes": 32479
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/strong_12x8_bp0_dp1.json",
+      "sha256": "e36b1e92786bd58d3ac792881eb227656894946f30e169c7b3fc256bf8284e8c",
+      "bytes": 15210
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/strong_12x8_bp1_dp1.json",
+      "sha256": "9cef15bc7e7cd3f4a11bd80877635346b9a0e8f18ccf1de12221a9c9d7211d31",
+      "bytes": 15205
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/strong_6x8_bp0_dp0.json",
+      "sha256": "0289df48bd8599f3b98ab7595db56b0ea0ed8b4df741175af3d63c20b9bb25e4",
+      "bytes": 10026
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/strong_6x8_bp0_dp1.json",
+      "sha256": "27245eeba246b74b231e0b895bd8ae300264da4be195307405cf4cd84db21859",
+      "bytes": 9956
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/strong_6x8_bp1_dp0.json",
+      "sha256": "0afe2539238348ec09bd99fbdcc06f061b81f1769ef727327c19e45bac9f929c",
+      "bytes": 10022
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/strong_6x8_bp1_dp1.json",
+      "sha256": "9d8bd36bd3ed9ada0d5fb908b4b0cf8aad9050aa30f795a8dbfe6d49b58e8c2e",
+      "bytes": 9946
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_5x5_bp0_dp0.json",
+      "sha256": "b1935bbde9a9cfc125b979b32858b4862a01e99f6f464eb24abea7c006d33a48",
+      "bytes": 9134
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_5x5_bp0_dp1.json",
+      "sha256": "1dae7dee1c90d97b0cb1277f905cb9372151d4938262ca559efe4179c7bac7b1",
+      "bytes": 9128
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_5x5_bp1_dp0.json",
+      "sha256": "de3b59e404ae433f590034da661a9d28e4d35ac38e166e1bc8de58f242de3b04",
+      "bytes": 9126
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_5x5_bp1_dp1.json",
+      "sha256": "18fb2794a8652a250194da3264035219c37b89ea0d00d840a97210d18a4b538a",
+      "bytes": 9123
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_7x5_bp0_dp0.json",
+      "sha256": "c0204b8e851168fa4451248797da58ebfa0965b087ccc8e7ffa84b1896dceacd",
+      "bytes": 10929
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_7x5_bp0_dp1.json",
+      "sha256": "2519395be89146a96e642e3df00eba46c9ca69bb1ea8d051135d2374e092648a",
+      "bytes": 10925
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_7x5_bp1_dp0.json",
+      "sha256": "a6081462f014dde4ce88f7a25be20a004af3185a7eedfbe3a5e795d0db52a4b7",
+      "bytes": 10926
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/runs/weak_7x5_bp1_dp1.json",
+      "sha256": "27ff2dde2125315cb1752a1d877d40c60f8ebabad94fbe0f8cb21d54e4c1d4a4",
+      "bytes": 10920
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/summary.csv",
+      "sha256": "4fb2ee6a33ca6792aea175676f95d27a1380c12a3341a386eb755c9811cbe11b",
+      "bytes": 11735
+    },
+    {
+      "path": "04_完整工程/experiments/results/performance/summary.json",
+      "sha256": "6d63809b24a623c07089a99075cf7a2bdbe5dd429c652cd9256f19ecb2c0ff66",
+      "bytes": 176
+    },
+    {
+      "path": "04_完整工程/experiments/results/source_audit.csv",
+      "sha256": "ee5bd3bdc1d6067a0720a0a0b401c0009ea8dea110e1ce861df4665f8e5de065",
+      "bytes": 2864
+    },
+    {
+      "path": "04_完整工程/experiments/results/source_audit.json",
+      "sha256": "827c12c7b231fd464195c200f392728b3bbc43b1919edd5ff0f0b07affc5f4a4",
+      "bytes": 3699
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation/checks.csv",
+      "sha256": "e14e4a3c8a225380782fc67e369a3f4247e033240db919d142e64602d3ae2082",
+      "bytes": 479779
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation/failures.json",
+      "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+      "bytes": 4
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation/fixtures.json",
+      "sha256": "45a790732322b81823825e23f07a177057fbee9104932692d0645cfe364d9745",
+      "bytes": 47326
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation/original_all_125_combinations.csv",
+      "sha256": "c5317df02ea4f74d95f56628ed12ccb4ff11ca17827723b3077fecf78784de5c",
+      "bytes": 18423
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation/original_pareto_switches.json",
+      "sha256": "17a43b90fca1ed410aaa21dafb5bca992025bd8f720cd0e63c8e3f0381e487f2",
+      "bytes": 1579
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation/summary.json",
+      "sha256": "750e50a2aed55ac9b4c59cec6a206a1763490a383e9f92a3410fef491b0701b3",
+      "bytes": 1982
+    },
+    {
+      "path": "04_完整工程/experiments/results/validation_preliminary_1503/original_all_125_combinations.csv",
+      "sha256": "c5317df02ea4f74d95f56628ed12ccb4ff11ca17827723b3077fecf78784de5c",
+      "bytes": 18423
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/audit_sources.py",
+      "sha256": "c9910c99308daad3260771cce5e3e28dff476bc70f1a4a4f2a5e6db59df36ec0",
+      "bytes": 7132
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/common.py",
+      "sha256": "8750f1ef53195b15dc383cb75567162ae3fa7534dd4a9805d34afd74ab8fb9df",
+      "bytes": 1758
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/oracle.py",
+      "sha256": "4e82d70f8247bfff8194ee491933e373e81612f037bc98142dcd96a5a2cb20fb",
+      "bytes": 2007
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/plot_results.py",
+      "sha256": "b63052f9882c9448d17e4ff5772b5d21660dd6a612653fe4ac0d44e145516107",
+      "bytes": 7624
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/run_all.py",
+      "sha256": "0d17e6b22559b234ab7c4e7c0f995ca8562c6a975c45ef5e6d3c7301f2fd4b0e",
+      "bytes": 3737
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/run_budget_scan.py",
+      "sha256": "a5601eb97982f5f197a34a5601fed483f9646575e5c150fa5398d88e6d432b7c",
+      "bytes": 6585
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/run_performance.py",
+      "sha256": "98f37fa38fd1c3ee4afd89e04e441b27215dfbb465c61c1e11ae907064e69c8d",
+      "bytes": 11714
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/validate_solver.py",
+      "sha256": "fb618c8a589606dc0dc092d180361c22901695de1a99395de3202f743442787b",
+      "bytes": 17213
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/verify_artifacts.py",
+      "sha256": "3a0199c48ec26247185372b98b6c10169f03fbff63a611380848d9bb5ce66c04",
+      "bytes": 4064
+    },
+    {
+      "path": "04_完整工程/experiments/scripts/write_report.py",
+      "sha256": "d2b1680ad52566f3daa91ab36e9b597008d275c5821ed153baf367fb7340e1f8",
+      "bytes": 16304
+    },
+    {
+      "path": "04_完整工程/experiments/实验完成.json",
+      "sha256": "db6821acd206a188ce9c56a23c6538b3715a1def4a6e261c4af7ae5cb926c72c",
+      "bytes": 11962
+    },
+    {
+      "path": "04_完整工程/experiments/实验报告.md",
+      "sha256": "fa0dbbc382e45a4895b7c35918fd432c778753852a2fd84f820fec95d274892b",
+      "bytes": 13308
+    },
+    {
+      "path": "04_完整工程/experiments/实验设计.md",
+      "sha256": "dd7156b8111002a95242910dc9c372cdf799e9fc795483fc1e670dad8151e05e",
+      "bytes": 4905
+    },
+    {
+      "path": "04_完整工程/experiments/接口预检问题.md",
+      "sha256": "643986f250b74b196e59b10800f449b608b5e7210a52dc70c52610877e4cfef3",
+      "bytes": 1842
+    },
+    {
+      "path": "04_完整工程/experiments/汇报要点.md",
+      "sha256": "2e2e2102e47c179d29b5062374a08f0bc81366fb3aa3d3266a8c4df49a9635fc",
+      "bytes": 3542
+    },
+    {
+      "path": "04_完整工程/LICENSE",
+      "sha256": "24320e3956f0a97a2c09cf991627abefd9ba146c202229dfa93b5b364f2085d6",
+      "bytes": 1118
+    },
+    {
+      "path": "04_完整工程/MicroGreen/database/board_carbon.csv",
+      "sha256": "008bd56c4cb4ec888cbda45b580f72c0645bf6ba4c14ce041dd36e80117e7d85",
+      "bytes": 800
+    },
+    {
+      "path": "04_完整工程/MicroGreen/database/profiling_results.csv",
+      "sha256": "baeb2b7ab4842af017d25e286f7b9c603985c30e6f0f052de251a323c1ef89ef",
+      "bytes": 2548
+    },
+    {
+      "path": "04_完整工程/MicroGreen/figures/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/battery_only.py",
+      "sha256": "0b8e630d06764b19913933e3286289921b013f703402e87958c5ab85fc2d0f6f",
+      "bytes": 7030
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/constants.py",
+      "sha256": "f97bb5f927e39bd1f47d0db60c8c03a5f61f64b275b17b2b87df864361706659",
+      "bytes": 6162
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/helper.py",
+      "sha256": "d16598d1022ee344f9c2617fdd51a4d4212a44a751399303f228493897ffd76e",
+      "bytes": 2296
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/heterogeneousDeployment.py",
+      "sha256": "7e43ca0897bf6e9ce46593890baffa9d79047d9cab3e5de1e2433d2fe2974fc1",
+      "bytes": 12155
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/hybrid.py",
+      "sha256": "ee82a236e2ed799a0689f12a27c2ba3e5fe8926d75cdb08ed9f65b571f937e81",
+      "bytes": 10865
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/main.py",
+      "sha256": "b59755bf96e4786baf92a9c9f60bc265145cfc2c730d78aba3cfcc3f1bc4c2c9",
+      "bytes": 12502
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/Mobisys_battery_plots.py",
+      "sha256": "6c465f88e3525bfc5b5f90d246b1146e990ec09b22dca2617477650a611cd7f4",
+      "bytes": 11596
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/Mobisys_lifetime_plots.py",
+      "sha256": "a462b0553de4c298e31a0c7da54318c394a429f3b03a699d5836c81d3bcf0433",
+      "bytes": 3679
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/Mobisys_solar_plots.py",
+      "sha256": "18176aadf95cf467124e041572045d0b93cf8458b677f28afc7268df7e2b7807",
+      "bytes": 9813
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/solar_only.py",
+      "sha256": "ffbed540f9fe1bcab7da4e7a90d3341ff06fc07365bbe095349cc0b3949bf8ad",
+      "bytes": 9009
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/synthetic_traces/solar_pkl/synthetic_irradiance_day_0_10000_1s_sinwave.pkl",
+      "sha256": "2a8798f866a67d11f84911bd723b439b0d4ce56f6b8b365639035a2ae55b4952",
+      "bytes": 3456876
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/synthetic_traces/solar_pkl/synthetic_irradiance_day_0_50000_1s_sinwave.pkl",
+      "sha256": "5451811eb1f8ef50bb395077036df38d65ef454bfae2fa311f3de7e20933b5b8",
+      "bytes": 3456876
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/synthetic_traces/solar_pkl/synthetic_irradiance_day_0_5000_1s_sinwave.pkl",
+      "sha256": "0aadc93989b07031b5e92787f66c4d01f992a0beb8a67515e22e7c8f4ee70429",
+      "bytes": 3456876
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/synthetic_traces/visitorFlow_pkl/large_Columbus_Circle.pkl",
+      "sha256": "2e64d71bc10e7ec2816dbf0912d90d2d5c34876ef0ae730019f73f57a551d5e1",
+      "bytes": 3456764
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/synthetic_traces/visitorFlow_pkl/mid_E_72nd.pkl",
+      "sha256": "2cd6734f458f8934e562646bf409961eafeca32b715b685f3cfc4fb8cfeb738c",
+      "bytes": 3456764
+    },
+    {
+      "path": "04_完整工程/MicroGreen/framework/synthetic_traces/visitorFlow_pkl/small_Central_Park_North.pkl",
+      "sha256": "7ee6a26d58469712fc8464951c0c43daef950e171042c1244d64a0adba28c0d8",
+      "bytes": 3456764
+    },
+    {
+      "path": "04_完整工程/MicroGreen/LICENSE",
+      "sha256": "24320e3956f0a97a2c09cf991627abefd9ba146c202229dfa93b5b364f2085d6",
+      "bytes": 1118
+    },
+    {
+      "path": "04_完整工程/MicroGreen/README.md",
+      "sha256": "728ee0459d8bebc809ea4515a1faca6a77bda7a3d7b4f785c9fb972e7f906606",
+      "bytes": 4251
+    },
+    {
+      "path": "04_完整工程/MicroGreen/requirements.txt",
+      "sha256": "ecf5afd58808ab6306fda2dc66f29f2604a37b7457e511a93d5b155ccaa84896",
+      "bytes": 1238
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/board_carbon_csv_generator.py",
+      "sha256": "899b1d076b6d3ad9468187e13112388d76a57c24e224032ef9bd390702d6aa62",
+      "bytes": 4198
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/carbon_component_composition_plotter.py",
+      "sha256": "614d745eaf245abb683f610f84bce9a37a3760a7e54c4268d626858939d02df3",
+      "bytes": 2481
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/case_study_plot.py",
+      "sha256": "b997953606d40abc3303b3d4fe2f60bc58f84378def767921c267415a6bce6a2",
+      "bytes": 20843
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/characterization_fig.py",
+      "sha256": "7c5a0e080f4f4bbc1ee1ae42ea7345e97757f8ba72e011a34253e3756ddd13b7",
+      "bytes": 6009
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/network_plot.py",
+      "sha256": "5439d39f4e6a4c4a771386ff9e01422ec158659442a4f87995263521498da1bd",
+      "bytes": 6994
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/overall_eval_carbon.py",
+      "sha256": "f68d85baeb45255a98f18958faf4b00585ecd57fa8b41b4d6f49e66a13853a09",
+      "bytes": 16130
+    },
+    {
+      "path": "04_完整工程/MicroGreen/scripts/overall_eval_energy.py",
+      "sha256": "979d614f40d0b470dee5be3dd94141fb8628247b31d5a38dcd4f361111055443",
+      "bytes": 4166
+    },
+    {
+      "path": "04_完整工程/presentations/第一次技术方案汇报.pptx",
+      "sha256": "edd776258af68d9be34363c3b5ecde91130a65fbb47055996fc2e113b52136c9",
+      "bytes": 628497
+    },
+    {
+      "path": "04_完整工程/presentations/第二次系统展示.pptx",
+      "sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+      "bytes": 73940
+    },
+    {
+      "path": "04_完整工程/README.md",
+      "sha256": "b1f54990aa0e92c6152ceb421ebe8a208f2469cc764925e5ea8826e4b8def708",
+      "bytes": 10630
+    },
+    {
+      "path": "04_完整工程/requirements-framework.txt",
+      "sha256": "33095bb5417d9e1dd470a11c3f97fb4ff2e91e72bf459130b916e1356ace3d84",
+      "bytes": 272
+    },
+    {
+      "path": "04_完整工程/requirements-lock-windows-py312.txt",
+      "sha256": "dd229b66b45e14d409a5bf4e7826db4a0a22024c7e6ebdf9a8c7e79dfe55699b",
+      "bytes": 951
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/invocation.json",
+      "sha256": "fa07bf78ec0e7c28c8dfc6c5cfa0155fe055eb691b102932d4e940a55ea35d05",
+      "bytes": 605
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/plots/figure3_board_carbon_composition_stacked_bar.data.json",
+      "sha256": "a64b09d87634734832f9c2acb3db77c244277384f1e80abd61d37e565ba2f771",
+      "bytes": 18261
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/plots/figure3_board_carbon_composition_stacked_bar.pdf",
+      "sha256": "486992e0720ecdd420b7a9a57e086c90496fbf6165c18e7f3987d1b90d22258c",
+      "bytes": 25395
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/plots/figure3_board_carbon_composition_stacked_bar.png",
+      "sha256": "d5f57686722ff5fe658324303dbe99a486df95940efa63fd5aa8e639e4f7c0e1",
+      "bytes": 64419
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/plots/figure3_board_carbon_composition_stacked_bar.readable.pdf",
+      "sha256": "0f426da3b86fba89cd1d6e59726bfbd7e8c6461e3e78a0cd13166d5dcfac6c71",
+      "bytes": 25414
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/saved_figures.json",
+      "sha256": "d0920140a94e22ad8bf6380e72090b6041da74508c829368e4fe1ed4051d4338",
+      "bytes": 493
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/script_globals.json",
+      "sha256": "64c3254e09bca0d823572e4d6c08ddecdb6a1d068b9ed98a3844b72ac1e09684",
+      "bytes": 1922
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/tables/df.csv",
+      "sha256": "8765b522ebbe75fc1cee669fd713877539e691f86ea509082c25e026398b2591",
+      "bytes": 741
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig03/tables/df_pct.csv",
+      "sha256": "a3cc1b7b4371b107fa01c79796c1a6749649d6ee4067d415b387a90771bc28ba",
+      "bytes": 1353
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/invocation.json",
+      "sha256": "2c381ef16583d586da0009b4bd78ca86e7f5ec1f502d847ab38a21fb0b44a44a",
+      "bytes": 573
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/plots/per_inference_runtime_energy.data.json",
+      "sha256": "745dbaf826bb17f3857b42e58fc7e1389eea7c7e249dda33dbceb8a545dcffce",
+      "bytes": 21263
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/plots/per_inference_runtime_energy.pdf",
+      "sha256": "d3df0919924a4f34f08373392a833204c467694da07783d30c8b438cd642f808",
+      "bytes": 30172
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/plots/per_inference_runtime_energy.png",
+      "sha256": "1797e1f980993ee7ab8dd2ba9305c54eca009f702d6a1df9563f4152595d1e60",
+      "bytes": 80408
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/plots/per_inference_runtime_energy.readable.pdf",
+      "sha256": "74ccb6c5151dc90a7246bc04cbb55085b0142a53a5a919f716451383d99b0f48",
+      "bytes": 30176
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/saved_figures.json",
+      "sha256": "e9d758d4ba3b190ea33e52912d8247442da20371aa9532b81007df17bdb6ee67",
+      "bytes": 461
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/script_globals.json",
+      "sha256": "d5332f625c8c050c94a588a87db6a1e5951d4deab6a0ee39d76e21fa838d8660",
+      "bytes": 4803
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/tables/dev_df.csv",
+      "sha256": "a2503eefd76073307fbc45cd5946a4b7bbcd1b96a0a405740b7a3872ffbdcbe7",
+      "bytes": 272
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/tables/df.csv",
+      "sha256": "51415a15a0b668e185a4b1009ca8c2d832563898e82a377b796b6df8a9ae87b3",
+      "bytes": 2692
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/tables/trimmed_df.csv",
+      "sha256": "51415a15a0b668e185a4b1009ca8c2d832563898e82a377b796b6df8a9ae87b3",
+      "bytes": 2692
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig05/tables/wl_df.csv",
+      "sha256": "0e352e372ededbf8b8fb28bcb49c885262508ec326b41670d2e7c36def5b7a35",
+      "bytes": 343
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/invocation.json",
+      "sha256": "283bb6e16d94500d518f3c7d556d44ff2526c3e6ae2b14ca66292ed9d791be7a",
+      "bytes": 649
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/kws-l_Bright_embodied_carbon.csv",
+      "sha256": "70bfd915f5552bbfed31aabbd80c5406583b00d7eebc32c19f617f9ad14a2f5d",
+      "bytes": 143984
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/kws-l_Dim_embodied_carbon.csv",
+      "sha256": "6683d8492d09a9f98805953da5b99b647d7e77df427f9fcdf2e70206e0c9d16d",
+      "bytes": 142268
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/kws-l_Medium_embodied_carbon.csv",
+      "sha256": "8c5c08cbd56dcf3f70a5d9a7f124a475687953733b079c46ff622fde858ce248",
+      "bytes": 143572
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/kws-s_Bright_embodied_carbon.csv",
+      "sha256": "020fb9d3cca898384fcb4359aab0129f754b7d4745d3828ff77784cb0a82dbfb",
+      "bytes": 207786
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/kws-s_Dim_embodied_carbon.csv",
+      "sha256": "5243df8e82267e6566b894b5cf0ea7e0fa7ebb2efecc7a862ecff0ef8e13484d",
+      "bytes": 203886
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/kws-s_Medium_embodied_carbon.csv",
+      "sha256": "ac17c25a916670f0081f51900c7bc894ebbe573d246257d777729941f6d0b093",
+      "bytes": 207410
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/ppd-l_Bright_embodied_carbon.csv",
+      "sha256": "3da64fdb14bc1d8710a1e8c860ef9f02752b81b9665785f01cd5e53cff679704",
+      "bytes": 14625
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/ppd-l_Dim_embodied_carbon.csv",
+      "sha256": "b228c004d1f98f027d67e5d9623f22d9035d893098147c92d9c01792b721ee61",
+      "bytes": 14685
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/ppd-l_Medium_embodied_carbon.csv",
+      "sha256": "b0098970de55918c2a8cd51da41c74ef6562abce8e6f4de5a8e728e49651b49f",
+      "bytes": 14559
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/ppd-s_Bright_embodied_carbon.csv",
+      "sha256": "3e6f3f2f33f90d03fe4dacbaa46f76eaa026df9a846f343e7377151f4dd083a7",
+      "bytes": 7926
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/ppd-s_Dim_embodied_carbon.csv",
+      "sha256": "35a934a3e8e215e43614318b60b36504e174627a7358a42120cf4428376199ec",
+      "bytes": 7942
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/native_intermediate_results/ppd-s_Medium_embodied_carbon.csv",
+      "sha256": "4ddc534ac856969894af9b005ab8b87a4356df7af5881774669e14119c6df38a",
+      "bytes": 7933
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/plots/figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.data.json",
+      "sha256": "bc4965a33b08d2136ffba785abad6a148dfed02ce3816a115e89b88fc3a6c7b9",
+      "bytes": 4020891
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/plots/figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.pdf",
+      "sha256": "bc31864eacbd9e70478d71cce37e7792efcf51fcbae82f7e9255322bc4d59410",
+      "bytes": 69260
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/plots/figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.png",
+      "sha256": "1f2a2c712b51f680429e33e6a7caa364782ef4e8671a03dd23772c301ad76668",
+      "bytes": 94317
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/plots/figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.readable.pdf",
+      "sha256": "aff3332e35ba13899423c1669c46552be075a3e877c5d5210c27851193999654",
+      "bytes": 69291
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/saved_figures.json",
+      "sha256": "287f960b9625dd4657eddf4a1b08b7ea751aeeb654c18b5611991979b2494806",
+      "bytes": 400
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/script_globals.json",
+      "sha256": "ca50fad816ae900125450719e40a024f3330d7a9ee709ebe1a1c49a7ba9e303c",
+      "bytes": 92148
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/device_models.csv",
+      "sha256": "b45d34232753cb7e8d7013b551740e61f66a01d75fafc6b30dfff7933b1cc028",
+      "bytes": 716
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/df.csv",
+      "sha256": "3da64fdb14bc1d8710a1e8c860ef9f02752b81b9665785f01cd5e53cff679704",
+      "bytes": 14625
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/df_.csv",
+      "sha256": "90177a315b98bfeba7d9a12b0c4c8d35148423f1e3a47359994a8e74b7fe3f36",
+      "bytes": 579
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/result_df.csv",
+      "sha256": "3da64fdb14bc1d8710a1e8c860ef9f02752b81b9665785f01cd5e53cff679704",
+      "bytes": 14625
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__kws-l__Bright.csv",
+      "sha256": "70bfd915f5552bbfed31aabbd80c5406583b00d7eebc32c19f617f9ad14a2f5d",
+      "bytes": 143984
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__kws-l__Dim.csv",
+      "sha256": "6683d8492d09a9f98805953da5b99b647d7e77df427f9fcdf2e70206e0c9d16d",
+      "bytes": 142268
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__kws-l__Medium.csv",
+      "sha256": "8c5c08cbd56dcf3f70a5d9a7f124a475687953733b079c46ff622fde858ce248",
+      "bytes": 143572
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__kws-s__Bright.csv",
+      "sha256": "020fb9d3cca898384fcb4359aab0129f754b7d4745d3828ff77784cb0a82dbfb",
+      "bytes": 207786
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__kws-s__Dim.csv",
+      "sha256": "5243df8e82267e6566b894b5cf0ea7e0fa7ebb2efecc7a862ecff0ef8e13484d",
+      "bytes": 203886
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__kws-s__Medium.csv",
+      "sha256": "ac17c25a916670f0081f51900c7bc894ebbe573d246257d777729941f6d0b093",
+      "bytes": 207410
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__ppd-l__Bright.csv",
+      "sha256": "3da64fdb14bc1d8710a1e8c860ef9f02752b81b9665785f01cd5e53cff679704",
+      "bytes": 14625
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__ppd-l__Dim.csv",
+      "sha256": "b228c004d1f98f027d67e5d9623f22d9035d893098147c92d9c01792b721ee61",
+      "bytes": 14685
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__ppd-l__Medium.csv",
+      "sha256": "b0098970de55918c2a8cd51da41c74ef6562abce8e6f4de5a8e728e49651b49f",
+      "bytes": 14559
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__ppd-s__Bright.csv",
+      "sha256": "3e6f3f2f33f90d03fe4dacbaa46f76eaa026df9a846f343e7377151f4dd083a7",
+      "bytes": 7926
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__ppd-s__Dim.csv",
+      "sha256": "35a934a3e8e215e43614318b60b36504e174627a7358a42120cf4428376199ec",
+      "bytes": 7942
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/results__ppd-s__Medium.csv",
+      "sha256": "4ddc534ac856969894af9b005ab8b87a4356df7af5881774669e14119c6df38a",
+      "bytes": 7933
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/template.csv",
+      "sha256": "24e3d38b6f744e9ed1a2feaa1b1af2250ef0680e8e6d42431fbffa92c0865e6d",
+      "bytes": 5836
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/totals.csv",
+      "sha256": "0943c29f54d64869b70c6fa689dd39a4003bc1599dc7ff3803ce500d6c501182",
+      "bytes": 127
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/trimmed_df.csv",
+      "sha256": "01d8e11b538f9cda44d547ee523082d41c623f75347d9c1210f8e413b9159ace",
+      "bytes": 2640
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/wdf.csv",
+      "sha256": "90177a315b98bfeba7d9a12b0c4c8d35148423f1e3a47359994a8e74b7fe3f36",
+      "bytes": 579
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/workload_df_map__kws-l.csv",
+      "sha256": "3c765f1a54c0fa9a0499e4325184c67afdfe605e3e1539330b203c9440f2ee64",
+      "bytes": 568
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/workload_df_map__kws-s.csv",
+      "sha256": "4916fc90f4ac10c9417e62b5795d9d53dff9347e05286c47b9892e792727de59",
+      "bytes": 553
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/workload_df_map__ppd-l.csv",
+      "sha256": "90177a315b98bfeba7d9a12b0c4c8d35148423f1e3a47359994a8e74b7fe3f36",
+      "bytes": 579
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/workload_df_map__ppd-s.csv",
+      "sha256": "cedb21a4d5d127aac028746e1c9c0ce688c0a10a06146c86c486a98d73fa3451",
+      "bytes": 576
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig06/tables/workload_df_master.csv",
+      "sha256": "01d8e11b538f9cda44d547ee523082d41c623f75347d9c1210f8e413b9159ace",
+      "bytes": 2640
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/invocation.json",
+      "sha256": "6a337d5b2a9188bfdf32206cce95857a0545b72f9c59616e390f4de5adedd4e4",
+      "bytes": 571
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/plots/energy_optimal_device_rank_vs_ips.data.json",
+      "sha256": "a7d269a3c4b8b32464ada75234f8f7bf80d1df264c74ac7b1c404762986198a2",
+      "bytes": 1340403
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/plots/energy_optimal_device_rank_vs_ips.pdf",
+      "sha256": "0b928f2a00200bcf10b461eb987e6f60b501808bf28849bb8b8ee78abd663db9",
+      "bytes": 38889
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/plots/energy_optimal_device_rank_vs_ips.png",
+      "sha256": "21f1d14faf8da59eebb9a10410e19c311c3e74db2c083b4fdbabe4a589873fd4",
+      "bytes": 49849
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/plots/energy_optimal_device_rank_vs_ips.readable.pdf",
+      "sha256": "088d2ade7e7863246bd28247991caed437115bd5e160a75ee6c29d7432cf7de1",
+      "bytes": 38884
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/saved_figures.json",
+      "sha256": "771d49efeda8c0c58376121b461f0771c746bdca836c31a677ea02b79e70cb24",
+      "bytes": 350
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/script_globals.json",
+      "sha256": "7b75958ebbcb0b08b2553c7e93824ff9a3430c9715242a6a68caf850023233a0",
+      "bytes": 102061
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/df.csv",
+      "sha256": "22012060bc3034231eaf592ab9c3530ba88374ef5e4684253a00d520a223fe6b",
+      "bytes": 1284
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/energy_rank_results__kws-l.csv",
+      "sha256": "f6cf3d17e5f6e21d59c88d81897e081f8cf6be1721fd660dfb86f7f9eb77f164",
+      "bytes": 57379
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/energy_rank_results__kws-s.csv",
+      "sha256": "657ed513c7fa28d75d78c2ddd2d00e95da2e0ca087a557993f32542b4e0a9ad0",
+      "bytes": 67993
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/energy_rank_results__ppd-l.csv",
+      "sha256": "f9f7f640c90f08645026fc19a363454d39efe326bc24e952a05a6099592370f6",
+      "bytes": 7360
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/energy_rank_results__ppd-s.csv",
+      "sha256": "cd6a5d9bec045b303cdc2070cef3f950675b1ae4e402c91b6e4d87b01cc5e7b0",
+      "bytes": 3344
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/rank_df.csv",
+      "sha256": "f9f7f640c90f08645026fc19a363454d39efe326bc24e952a05a6099592370f6",
+      "bytes": 7360
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/wdf.csv",
+      "sha256": "0e690ade278743a480be624043b878a6ee7905e28a79b230f8561707ba415ab6",
+      "bytes": 337
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/workload_df_map__kws-l.csv",
+      "sha256": "bb6075fc276e8d8dd704feef0722c3eb9fadb1d871fd1574e6e1c21ed1cac6e1",
+      "bytes": 326
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/workload_df_map__kws-s.csv",
+      "sha256": "a407dbd6893b628972d100803834e94d201532c7811f11eea053c4a950e9d805",
+      "bytes": 310
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/workload_df_map__ppd-l.csv",
+      "sha256": "0e690ade278743a480be624043b878a6ee7905e28a79b230f8561707ba415ab6",
+      "bytes": 337
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig07/tables/workload_df_map__ppd-s.csv",
+      "sha256": "25003147cc4aab560a5a0c090b0b9f2bd0d9751441302c5c18ba9bec610fc030",
+      "bytes": 333
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/invocation.json",
+      "sha256": "a9f82eded38f64f6f70ce252f9b18593da8bbdcaacceb46de5c417bad016eb3e",
+      "bytes": 599
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/Figure7_Mobisys_irradiance_plot.data.json",
+      "sha256": "6306ca23514f715dc404e2cad18a649f85445678102a9922540c93ee5bfc8cac",
+      "bytes": 2845027
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/Figure7_Mobisys_irradiance_plot.pdf",
+      "sha256": "1c71317d9b4020e0bef0dcb1c27cfb1d0da1dec3ead4d83fcc4d27b7656bf409",
+      "bytes": 29101
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/Figure7_Mobisys_irradiance_plot.png",
+      "sha256": "4a409529abb7954907e0591c23d849b63693ee24e1a475efa8c5dd762f861d33",
+      "bytes": 86604
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/Figure7_Mobisys_irradiance_plot.readable.pdf",
+      "sha256": "ad1871204236108924d8f05f881c122cb87f84cb3a6d61da04008c08f08f3da2",
+      "bytes": 29214
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/solar_harvesting_embodied_carbon.data.json",
+      "sha256": "28e04eabc846bc80184ac4d39a1e670b0e9ebf397c5b71407902f11fdb0add76",
+      "bytes": 10557
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/solar_harvesting_embodied_carbon.pdf",
+      "sha256": "40c58bf067624e7b6e7a5f2c58a34b5c2ae38b5d801a5f68f2b1e9a4cbb1dacb",
+      "bytes": 25266
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/solar_harvesting_embodied_carbon.png",
+      "sha256": "712ed91ae6806c8a1c4e297a4f37fcacd40dc13e38216d21e9efbf1cd3102a6b",
+      "bytes": 56793
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/plots/solar_harvesting_embodied_carbon.readable.pdf",
+      "sha256": "5d2fedebfb0d4ed42a755d187b52a950c888a8d000bc7af0a4694a7f8c8eddfb",
+      "bytes": 25341
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/saved_figures.json",
+      "sha256": "6f847950dc676513ad86ad6857f65dd14a68371b969b3a51127d50761a810c0b",
+      "bytes": 691
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/script_globals.json",
+      "sha256": "a4d15f382897261f21db5e0b2230e650b08475de2d4de2f6e1a834ecb09c9e46",
+      "bytes": 27178
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/device_models.csv",
+      "sha256": "b45d34232753cb7e8d7013b551740e61f66a01d75fafc6b30dfff7933b1cc028",
+      "bytes": 716
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/df.csv",
+      "sha256": "51415a15a0b668e185a4b1009ca8c2d832563898e82a377b796b6df8a9ae87b3",
+      "bytes": 2692
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/group.csv",
+      "sha256": "5f352950508a1652faf3936736a23824fb6ea50b8ba831ea699cf7eae21d1cad",
+      "bytes": 1401
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/high_ips_workload_df_battery.csv",
+      "sha256": "cab1e5f211b3fd97f488ac05162f6d2b1969bd0c1249192d500ab905b6d05de3",
+      "bytes": 1437
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/indoor_workload_df_solar.csv",
+      "sha256": "e49fcc56ccf3552142385dbe443c7ebe9eadfdb2e29f8b500f4f9667a720de4c",
+      "bytes": 2298
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/lifetime_workload_df_battery.csv",
+      "sha256": "094e75265fc6a5399adc646ef230dbf6829c0f0a2361b31b8560be1dc290dff3",
+      "bytes": 1782
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/lifetime_workload_df_hybrid.csv",
+      "sha256": "eda5d78e25b73ace58069c79d4fa68d3f10da312aee7b784313d5ad584eb898d",
+      "bytes": 2718
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/lifetime_workload_df_solar.csv",
+      "sha256": "954e0dc47adadae62ae702d9665ab6531480b530fd31fe34368c68180cb3516c",
+      "bytes": 1756
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/low_ips_workload_df_battery.csv",
+      "sha256": "62baa7a7ecbc454118c215853607bcc20a102c9e3a6bd82c3b1c5b689bf4ed39",
+      "bytes": 2932
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/outdoor_workload_df_solar.csv",
+      "sha256": "562e14efa6216acaa3dd2b4d472550b01ef74eee445417492c92236ed71f1746",
+      "bytes": 2404
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/row.csv",
+      "sha256": "2f3c7680afa17ece98c515f6b2438d463ac4fe6b5cd4d5d9367f34e8b6e907cd",
+      "bytes": 1334
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/trimmed_df.csv",
+      "sha256": "8b091941257b05b47508dd13a1a0edd7e88956186f8b0cb69f72e3c03cdd1449",
+      "bytes": 2640
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/workload_df.csv",
+      "sha256": "4271128c99d7e2e80218eed5b2d54ae230e82b0cd9de60f3d0eef3e108d4a49f",
+      "bytes": 1565
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/workload_df_battery.csv",
+      "sha256": "0516918fda1556fb5570f2e8f2d0790ae65b70640952c7dd600ee95afeaa6cb1",
+      "bytes": 2959
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/workload_df_hybrid.csv",
+      "sha256": "9efcb0c1d43dd8f76505dffa94e3517b46442566e3e58707453de945ec0115ec",
+      "bytes": 4489
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig08/tables/workload_df_solar.csv",
+      "sha256": "d0d9d2a16110d4caae761cb742965b47aadbde59f8c56f068bbb3d4601626df6",
+      "bytes": 2988
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/invocation.json",
+      "sha256": "2020eecf04e27c9998f6a4acc8b677c6bae7b0ef9628d3b855bde2d79a6da547",
+      "bytes": 601
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/Figure8_Mobisys_battery_plot.data.json",
+      "sha256": "a09b00896b75d2a0b3be18c973c53e53d8b1764e52e66be3bc41faac44368f6d",
+      "bytes": 9808
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/Figure8_Mobisys_battery_plot.pdf",
+      "sha256": "e5e461e6919f7c69788196d05d4e1c725de13d9cb63543f3108c2ec96af57c5c",
+      "bytes": 24336
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/Figure8_Mobisys_battery_plot.png",
+      "sha256": "c9b9f6665ebfe4c634ac74f9c574b300317f8d96ed70aa1f863c704ee0f116f9",
+      "bytes": 44857
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/Figure8_Mobisys_battery_plot.readable.pdf",
+      "sha256": "27094cde46f249670e2bb3a7ad1ddfdeed0e03a330199ef7fda3b091bdb9d72e",
+      "bytes": 24394
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/solar_harvesting_embodied_carbon.data.json",
+      "sha256": "c1d0538f5faf9f9ff1a984946daedfcadd6e741cf4068abda818b232e799829f",
+      "bytes": 10488
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/solar_harvesting_embodied_carbon.pdf",
+      "sha256": "2f2e8fb1caa8c0fc797081e7fc79ee5b9d12b346168a348d360bf36ec3763d1a",
+      "bytes": 25228
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/solar_harvesting_embodied_carbon.png",
+      "sha256": "f439427bae1a631d3e6cd66abc29ff686011f89f31fa484562112cfec8d3d59b",
+      "bytes": 54432
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/plots/solar_harvesting_embodied_carbon.readable.pdf",
+      "sha256": "1ab2d13f5e0981c1edad5e7bb83fb1250d39f9665728a97b33ec79a9e34a7076",
+      "bytes": 25303
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/saved_figures.json",
+      "sha256": "ce8c7924e47bcf23f1b31f9d6b6f65210b71be1eb9b40bdd782302750c5d10d3",
+      "bytes": 685
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/script_globals.json",
+      "sha256": "3aa5a1d2308015e90737775d888289625406ad79213bcab512df672b27235181",
+      "bytes": 27195
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/device_models.csv",
+      "sha256": "b45d34232753cb7e8d7013b551740e61f66a01d75fafc6b30dfff7933b1cc028",
+      "bytes": 716
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/df.csv",
+      "sha256": "51415a15a0b668e185a4b1009ca8c2d832563898e82a377b796b6df8a9ae87b3",
+      "bytes": 2692
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/group.csv",
+      "sha256": "ad122ee714e4a4895b75b7f2918f4a32f4c112dbb420eedf93e0cad3a927a567",
+      "bytes": 1312
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/high_ips_workload_df_battery.csv",
+      "sha256": "bb05500b155515fffb0ce309d5fda55e70f5737e0940e1628599496d65298d76",
+      "bytes": 2344
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/indoor_workload_df_solar.csv",
+      "sha256": "231eddf97e961e4adb31e6a1ff954927a1c9792820cb4eb6bb4cddd14562fe9e",
+      "bytes": 2899
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/lifetime_workload_df_battery.csv",
+      "sha256": "c3e6ddec03c8bf68a29ef11ebb786b22bab43fe8810c3027ee5496b733c57c40",
+      "bytes": 2322
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/lifetime_workload_df_hybrid.csv",
+      "sha256": "e7ff67ced90eb2117b86341746ca63509aac4064861ba73981e6d35b13f67dff",
+      "bytes": 3364
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/lifetime_workload_df_solar.csv",
+      "sha256": "0cc21b45123c882e027ab6c175c4657b89cdead8dc1b1ad11d1f29a4e58bf87d",
+      "bytes": 2358
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/low_ips_workload_df_battery.csv",
+      "sha256": "b86ce7bf2e29df847c0f737339ec23013f751407a048f69c461aa36b466a4a25",
+      "bytes": 2943
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/outdoor_workload_df_solar.csv",
+      "sha256": "dddefbcfb24db6df6f583dbab557664ec23855296711655c1afd7b690bf197c9",
+      "bytes": 3059
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/row.csv",
+      "sha256": "26b8aa59576f4c36825d5b9b4118f26410de70feb7305876c6e32a3fff734ada",
+      "bytes": 1455
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/trimmed_df.csv",
+      "sha256": "8b091941257b05b47508dd13a1a0edd7e88956186f8b0cb69f72e3c03cdd1449",
+      "bytes": 2640
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/workload_df.csv",
+      "sha256": "81f7f5a887493198b68118a056f01625865944bde9c084dd92668c2494f08fad",
+      "bytes": 1581
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/workload_df_battery.csv",
+      "sha256": "27a0f52f09eccfcd1bba227d2e489a67bfc148bc4ccc783773ff890420d7c1f4",
+      "bytes": 3007
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/workload_df_hybrid.csv",
+      "sha256": "2030b3c5385f9059c3547085bfeb79d00dc2e59748498d38484c8918b68bb9a0",
+      "bytes": 4445
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig09/tables/workload_df_solar.csv",
+      "sha256": "6bb6d03363e3173e932104144367b4b52ee7de68360b8b4b878d2bc0e96fdaba",
+      "bytes": 2995
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/invocation.json",
+      "sha256": "34c50d8f2bb7a09b8e3a18e57088c3e2af5b8140614f6c96a39869d9e00ee2e4",
+      "bytes": 557
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/plots/figure9_networking_crossover_plot.pdf",
+      "sha256": "d976eddb69a5e837e59c29807e4dd5d2dc7bee520e6572565d73cf90d82fc62e",
+      "bytes": 40899
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/plots/figure9_networking_crossover_plot.png",
+      "sha256": "e9024d7511aec761851149486702e9d737d5ee1ba59b3c3e53674c9e28e0de01",
+      "bytes": 74398
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/plots/figure9_networking_crossover_plot.vega.json",
+      "sha256": "c0bb427b61e929eec1b1a89ad74ed242b72859fd3637103084eeb9dce4e3c517",
+      "bytes": 2916
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/saved_figures.json",
+      "sha256": "a185b7d4eb62378c5765ce13ba8a24d8adf6668959d0420b9a5787cfe69a3cc8",
+      "bytes": 349
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/script_globals.json",
+      "sha256": "cd2840bd5c30c66c0bd875db7286d77a70f344c2c19fb53bcf1713f23eb87d9b",
+      "bytes": 1030
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/combined_df.csv",
+      "sha256": "547b47d45b2321a4d8d181a6d2a67c81a234c3c774f53d138dc02058ace7659a",
+      "bytes": 1978
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/df.csv",
+      "sha256": "5ce18540a8e44e23e5943c9c929ca420713b42b1686ec7f0f1278bbe340bb115",
+      "bytes": 501
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/inf_df.csv",
+      "sha256": "2630bf764edb44f130fcdeec50010431e688fb35701e8fdd1d412858362a59cb",
+      "bytes": 851
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/model_sizes.csv",
+      "sha256": "15cc36779fcfabf3bb503b699acb6d8299b66fac78db5568624e3aa745755762",
+      "bytes": 63
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/plot_df.csv",
+      "sha256": "ca335046038db3a560ac195d947c4806f855279ebde5beadaf76fd3b218f2c9a",
+      "bytes": 367
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/scatter_df.csv",
+      "sha256": "3d856a386d9cc1900be47a0ad0282991cb8102eb4649b36d05fd6dd89d7d6ead",
+      "bytes": 4152
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/transmission_df.csv",
+      "sha256": "73429e046a61c9a9eeebe99855fa322f636b2dcded0abd444fbd270527f7c9ae",
+      "bytes": 371
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig10/tables/wifi_antenna_idle.csv",
+      "sha256": "eb08dca14bb99af24ed39c4e6dad2c84359308b7f274d2a3131bbc6dc2144651",
+      "bytes": 229
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/invocation.json",
+      "sha256": "bf993dbd99d0b829d53ca9a5ee9775e26a275fe2dc43d7361f0ccc3d1230c422",
+      "bytes": 602
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/Figure10_Mobisys_lifetime_plot.data.json",
+      "sha256": "4c53e5c2e2b63d12b5beca975a12030a8a490969a9ad7191482bf61a964f6631",
+      "bytes": 388886
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/Figure10_Mobisys_lifetime_plot.pdf",
+      "sha256": "3dda8bd2f4ac8135c314e67664bd500a8930c17978978224967b54c7d4f3b01a",
+      "bytes": 28931
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/Figure10_Mobisys_lifetime_plot.png",
+      "sha256": "19b4e6ea571c1941c5ba66c2e19167ce016cfad9853982e04a5ee0b5704d6fa9",
+      "bytes": 45724
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/Figure10_Mobisys_lifetime_plot.readable.pdf",
+      "sha256": "80761b758167a20681561e78652b9d6281ef05aaa92269b6c28d0317dbc765c6",
+      "bytes": 28982
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/solar_harvesting_embodied_carbon.data.json",
+      "sha256": "28e04eabc846bc80184ac4d39a1e670b0e9ebf397c5b71407902f11fdb0add76",
+      "bytes": 10557
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/solar_harvesting_embodied_carbon.pdf",
+      "sha256": "66a51b1417ca973c5b5c638fdf20281c774fe497a724891b1a81191f688e091d",
+      "bytes": 25266
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/solar_harvesting_embodied_carbon.png",
+      "sha256": "712ed91ae6806c8a1c4e297a4f37fcacd40dc13e38216d21e9efbf1cd3102a6b",
+      "bytes": 56793
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/plots/solar_harvesting_embodied_carbon.readable.pdf",
+      "sha256": "f019b153dc26ca7bc555a4ca9cee84de8284bba7f6e882f50323fb71c57cb331",
+      "bytes": 25341
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/saved_figures.json",
+      "sha256": "33b97862be71bd5ec62ef680a2fd59cf2296170a8c0e85507d625ec4b6ed1269",
+      "bytes": 689
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/script_globals.json",
+      "sha256": "5ae36090ef46e0ef190e7e51da3666939503c1235f1e87d119b9dafece86b171",
+      "bytes": 27178
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/device_models.csv",
+      "sha256": "b45d34232753cb7e8d7013b551740e61f66a01d75fafc6b30dfff7933b1cc028",
+      "bytes": 716
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/df.csv",
+      "sha256": "51415a15a0b668e185a4b1009ca8c2d832563898e82a377b796b6df8a9ae87b3",
+      "bytes": 2692
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/group.csv",
+      "sha256": "5f352950508a1652faf3936736a23824fb6ea50b8ba831ea699cf7eae21d1cad",
+      "bytes": 1401
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/high_ips_workload_df_battery.csv",
+      "sha256": "cab1e5f211b3fd97f488ac05162f6d2b1969bd0c1249192d500ab905b6d05de3",
+      "bytes": 1437
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/indoor_workload_df_solar.csv",
+      "sha256": "e49fcc56ccf3552142385dbe443c7ebe9eadfdb2e29f8b500f4f9667a720de4c",
+      "bytes": 2298
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/lifetime_workload_df_battery.csv",
+      "sha256": "094e75265fc6a5399adc646ef230dbf6829c0f0a2361b31b8560be1dc290dff3",
+      "bytes": 1782
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/lifetime_workload_df_hybrid.csv",
+      "sha256": "eda5d78e25b73ace58069c79d4fa68d3f10da312aee7b784313d5ad584eb898d",
+      "bytes": 2718
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/lifetime_workload_df_solar.csv",
+      "sha256": "954e0dc47adadae62ae702d9665ab6531480b530fd31fe34368c68180cb3516c",
+      "bytes": 1756
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/low_ips_workload_df_battery.csv",
+      "sha256": "62baa7a7ecbc454118c215853607bcc20a102c9e3a6bd82c3b1c5b689bf4ed39",
+      "bytes": 2932
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/outdoor_workload_df_solar.csv",
+      "sha256": "562e14efa6216acaa3dd2b4d472550b01ef74eee445417492c92236ed71f1746",
+      "bytes": 2404
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/row.csv",
+      "sha256": "2f3c7680afa17ece98c515f6b2438d463ac4fe6b5cd4d5d9367f34e8b6e907cd",
+      "bytes": 1334
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/trimmed_df.csv",
+      "sha256": "8b091941257b05b47508dd13a1a0edd7e88956186f8b0cb69f72e3c03cdd1449",
+      "bytes": 2640
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/workload_df.csv",
+      "sha256": "4271128c99d7e2e80218eed5b2d54ae230e82b0cd9de60f3d0eef3e108d4a49f",
+      "bytes": 1565
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/workload_df_battery.csv",
+      "sha256": "0516918fda1556fb5570f2e8f2d0790ae65b70640952c7dd600ee95afeaa6cb1",
+      "bytes": 2959
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/workload_df_hybrid.csv",
+      "sha256": "9efcb0c1d43dd8f76505dffa94e3517b46442566e3e58707453de945ec0115ec",
+      "bytes": 4489
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig11/tables/workload_df_solar.csv",
+      "sha256": "d0d9d2a16110d4caae761cb742965b47aadbde59f8c56f068bbb3d4601626df6",
+      "bytes": 2988
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/invocation.json",
+      "sha256": "725541a387e4e76a57dae5fe01d9c80dc3a040118dc61648a1411cb2b13db118",
+      "bytes": 563
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/plots/figure13_heterogeneous_deployment.data.json",
+      "sha256": "04e08a44fd2f6b288bd55e2058c9f87f87d2e1f9ad130bb09a8d171f2aa37d42",
+      "bytes": 9967
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/plots/figure13_heterogeneous_deployment.pdf",
+      "sha256": "ef11514f8251cad7ce79617bac2b02bb044b1a9b3247a6332f575a12c8696b0f",
+      "bytes": 43293
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/plots/figure13_heterogeneous_deployment.png",
+      "sha256": "cfef344aa183b7af92d06207e2f5a974d605a5903cf03a9844f1fa94d9fa397c",
+      "bytes": 78155
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/plots/figure13_heterogeneous_deployment.readable.pdf",
+      "sha256": "76b0b4ec7b7074d66a6c194aea76924f63dd6751c74875a739c1e183d1f7eec9",
+      "bytes": 43326
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/saved_figures.json",
+      "sha256": "cc0aae56eb0ff09c9f6935329fcb2f0ca0eb3907be97a6731eb31ea8fc1fd3b1",
+      "bytes": 476
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/script_globals.json",
+      "sha256": "dfcebc5e01d7da3b23b8a4fe16b0811945b3dacd3dbf797a7d1ae0701454a085",
+      "bytes": 10497
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/baseline_df.csv",
+      "sha256": "e1f896426cbdc5655bd8c3968a70879070932c5e0d861beed2ecceeed0f97c43",
+      "bytes": 566
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/deploy_df.csv",
+      "sha256": "a5c3b13cacf418d4a59102212edbdff92a252d5532a755be1da56d044b103009",
+      "bytes": 581
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/df.csv",
+      "sha256": "eeb7e78b40102fd71dedd0577ad91e8510ebce96f791a2314b7cd9420b1b3203",
+      "bytes": 2728
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/filtered_dfs.csv",
+      "sha256": "eb84c2c45c3c4c34163b8232a65c24d540cd5520041d7d322c05fad1c25c18d3",
+      "bytes": 2172
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/heterogeneous_deployment_df.csv",
+      "sha256": "a5c3b13cacf418d4a59102212edbdff92a252d5532a755be1da56d044b103009",
+      "bytes": 581
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/hybrid_large_solar_panel_df.csv",
+      "sha256": "47359186a74d0438d95fe29365a42f6ebc5cf4e52fb9aed7af5a2b79dec7c37a",
+      "bytes": 546
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/hybrid_medium_solar_panel_df.csv",
+      "sha256": "1f39c4722a80556035eee0265a5dde1f2b52997ba0a56a9b5b67adfc4ded6677",
+      "bytes": 546
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/hybrid_small_solar_panel_df.csv",
+      "sha256": "4d5aa678c74dda37b759aef2bf5163c28e621c903282f2ca1d2afca779f2ae75",
+      "bytes": 632
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/max_baseline_row.csv",
+      "sha256": "85f436347bd6d935c939813a3f60241843a4ad4fcfd8a07c400c670dd6c152d0",
+      "bytes": 322
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/max_large_solar_panel_row.csv",
+      "sha256": "3aac580a1497c2a8dfe480777935f59ae58e3f550c566090f94c36f81d57c91b",
+      "bytes": 317
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/max_medium_solar_panel_row.csv",
+      "sha256": "daa27b90e5004f34481cb52543f96fc74c75135bb0311589cfa4c553be44cac7",
+      "bytes": 321
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/max_small_solar_panel_row.csv",
+      "sha256": "c74a6da23e26e5eb2bdfa2e1edbc29844c609340cb49bffb7d88054dc8d27266",
+      "bytes": 333
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/max_solar_only_row.csv",
+      "sha256": "41ffd3c25731ced9c25573ec927f140b907fd6676e25f40339c010f1840cb788",
+      "bytes": 316
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/min_row.csv",
+      "sha256": "b3f98f20c0224107a72adea1e2a84244a6b7aa588211da5b817c90065ea258ea",
+      "bytes": 330
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/row.csv",
+      "sha256": "28fb0088532d7503d82f965e4727d7fa329b3e645429bfd7427e647fad391899",
+      "bytes": 330
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/solar_only_df.csv",
+      "sha256": "7c24eb944bcd78e65145d5a2523076aac422671ba0c34a63fa2ac3f7fd2be0d6",
+      "bytes": 590
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/subset.csv",
+      "sha256": "6728c340bb2581959543ddee6ca6d7f17ebf39d241f5adff9a140b13089b9f51",
+      "bytes": 842
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_plot/tables/temp_df.csv",
+      "sha256": "9f69c389d45eac44a6964fbe8526b6d568abc0b1473d084a5699233f566421b5",
+      "bytes": 1106
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_simulate/invocation.json",
+      "sha256": "261353c84e65fc823fbc7e8a328b9fdb1fbd3c9b071a3d20718396584485fc88",
+      "bytes": 583
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_simulate/saved_figures.json",
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "bytes": 2
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_simulate/script_globals.json",
+      "sha256": "71192912f7ddd2cd3ded6bfb764f047ccef837dfcfa63bef706ec8b8dbda39ae",
+      "bytes": 14171
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/fig14_simulate/tables/results_df.csv",
+      "sha256": "f54a91c5ac52c9d3b3b06e7b54c2c4b2a5d05e16c04e1a8580d8f4dcbf483906",
+      "bytes": 2773
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig03/run.json",
+      "sha256": "12e44a1487b8212f02fbe3ca71211f5991b608b4a93eca064b1d862beff29318",
+      "bytes": 958
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig03/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig03/stdout.txt",
+      "sha256": "5676398577f536fc48a5320d57865ed960d5965fd6fc19d9b65897cb3b01ab60",
+      "bytes": 174
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig05/run.json",
+      "sha256": "47be09b5db28ea5c49c87aee982f4c3fe6d876ca05e992b5c402e718c0f730ba",
+      "bytes": 926
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig05/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig05/stdout.txt",
+      "sha256": "f428e10f99916adad0d667f0d70c157a964363b20c3bb1ecac011d5bd1e9ba7e",
+      "bytes": 835
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig06/run.json",
+      "sha256": "af88ef08e39622f774720d383d9072a738bcc2d95a26961591a107a19c8346ce",
+      "bytes": 1287
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig06/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig06/stdout.txt",
+      "sha256": "dc8160e76aa3a8ec07069e04927b8b8b329e07a78533127a24a41ec2b25b048d",
+      "bytes": 611
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig07/run.json",
+      "sha256": "8067ddbe18fc16b9468aa8446c7ef605d60c71d897165c656bbb7d43c91d3207",
+      "bytes": 1039
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig07/stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig07/stdout.txt",
+      "sha256": "753f249e07902fbb3053bd8a7fa51a8e44303166415c0fee649929482b35d52b",
+      "bytes": 228
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig08/run.json",
+      "sha256": "d926a3f5fecaecfb24df4c36d5cc34d01a4e754ccd1eb5b4ef7f170350b94e23",
+      "bytes": 1117
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig08/stderr.txt",
+      "sha256": "74dec9d32f4a77b3d77201246630bf7731e254c259fa908954de2ec8efd0e2c0",
+      "bytes": 16089
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig08/stdout.txt",
+      "sha256": "3194170b681435b216915db5f22cf519fdc3b6549f07a72f1e10e422e9b21f22",
+      "bytes": 5275
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig09/run.json",
+      "sha256": "421bb4cb5ce1676517ff9f056a4737fbd67f378b017bfa78d65068da2b8af8b8",
+      "bytes": 1024
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig09/stderr.txt",
+      "sha256": "51f1d40a9783f1a7dfe88a3b353aa052c078d2f23a6a5e53ddc482dd9fff5a6a",
+      "bytes": 17634
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig09/stdout.txt",
+      "sha256": "f94ea8eced633bb28aaa07df3acee611997b0105071e8665c7d612ba24d8385c",
+      "bytes": 4530
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig10/run.json",
+      "sha256": "a4fbc69845030e5facd1edaf242a932eddcb86d2be345f883f837a8e0f110db3",
+      "bytes": 1075
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig10/stderr.txt",
+      "sha256": "8a8e5fd23e5f42dcd56de976ff5313de82e2a2568f5a67dca200ad81a174aec9",
+      "bytes": 121
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig10/stdout.txt",
+      "sha256": "af06ba58535d1fceaab28d7b5b5739ae8d39542cd47f73279fcee41b871c523e",
+      "bytes": 174
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig11/run.json",
+      "sha256": "c3d189d5210b26ca3287e8d51423ad77f1167cd2d8f1c587ccac3d67c8b12d2f",
+      "bytes": 1071
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig11/stderr.txt",
+      "sha256": "bf8caeaad30645d77d80973cab63ad5a375cc739790de4a4ff3dd9e22800a13e",
+      "bytes": 16089
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig11/stdout.txt",
+      "sha256": "bf942c9ddcd9dcd3a3feaf88da25e49eb3dbf0c0e0c15b7948913cf12eba46b7",
+      "bytes": 4584
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig14_plot/run.json",
+      "sha256": "ada74cdc6f39a016959d7874e4deea71df7553ccaf54aa35474314edb8f64511",
+      "bytes": 1056
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig14_plot/stderr.txt",
+      "sha256": "49d39d9378d043cb1700c44dc5ccdbffd8f6e660b8d31fdc3209348b287bf250",
+      "bytes": 6520
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig14_plot/stdout.txt",
+      "sha256": "8b4f1a538aa9128bc92728b67d1b58768c27ab8a1d50a227bfb7633438189220",
+      "bytes": 7364
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig14_simulate/run.json",
+      "sha256": "41a862429ecefbfe48dba0ba616fa7cbf0d50e3ea17cbcf5995a332c704b19bc",
+      "bytes": 1258
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig14_simulate/stderr.txt",
+      "sha256": "620ac6c286ba85073a23f5ba3aae3e37b2b31b4e533bd422952fa23369ef67b8",
+      "bytes": 277
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/logs/fig14_simulate/stdout.txt",
+      "sha256": "812a7792ef6f727da05384c27c1f2f7fb49a1570ed3adbd615a0ea9f5899eaeb",
+      "bytes": 16990
+    },
+    {
+      "path": "04_完整工程/results/author_v0_locked/suite.json",
+      "sha256": "d724472bd213adb91f6f9343486540ec2066c7b5b0768f405f44651550cff0d0",
+      "bytes": 3250
+    },
+    {
+      "path": "04_完整工程/results/baseline_hybrid.json",
+      "sha256": "e7385a413b7fbb39d91514cf01f9209f8ef89865aa0ae0f6960d123e1499925d",
+      "bytes": 16391
+    },
+    {
+      "path": "04_完整工程/results/baseline_outdoor.json",
+      "sha256": "491a0c8a3badbb3fdb811f427fa89c4148555b02c97e5871358dd1521a7f2a9d",
+      "bytes": 12700
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/browser_visual_review.json",
+      "sha256": "35e825e00527c100da8fe62443561c3ecc331a0c6c09df3918c4ac1c17ff7cdc",
+      "bytes": 432
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/clean_directory_summary.json",
+      "sha256": "78a5c9d9d3d2ce1140b542abf8b013ca810e02d3c08a67cc1aa64c637205f4cb",
+      "bytes": 97483
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/comparison_280.json",
+      "sha256": "0e0b42fae28de5a3f6fbdd9e0a2fc39cade5cc69b14030fc8e6b332583b97a46",
+      "bytes": 30821
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/engineering_validation.json",
+      "sha256": "168b62503634d60cdab77d27775e7642a7949b6ee6c271072ac41547657a8a77",
+      "bytes": 2637
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/final_materials_audit.json",
+      "sha256": "1374826ecf239229a78b4f77c44c36877c2dc5b6f98af84a0fe531baa13497ba",
+      "bytes": 2212
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/presentation_validation.json",
+      "sha256": "f11e8be51dca4d6177fe4d4d5c547ccbf6de4f0092ef42dbb2ac8da60fcd1224",
+      "bytes": 10103
+    },
+    {
+      "path": "04_完整工程/results/budget_extension/ui_verification.json",
+      "sha256": "ce0b012e5970b40d0c9df972081208156e65c80d9907eeef08f1f98f3f946437",
+      "bytes": 3058
+    },
+    {
+      "path": "04_完整工程/results/case_12months/explicit_period.json",
+      "sha256": "828eb075bd7f56c2ca1c1dfd63ef1d815932a2dc3681883a73d546caf0277b8e",
+      "bytes": 114
+    },
+    {
+      "path": "04_完整工程/results/case_12months/invocation.json",
+      "sha256": "725541a387e4e76a57dae5fe01d9c80dc3a040118dc61648a1411cb2b13db118",
+      "bytes": 563
+    },
+    {
+      "path": "04_完整工程/results/case_12months/plots/figure13_heterogeneous_deployment.data.json",
+      "sha256": "43b0f6ea03f191de603dd6177ae82eebc2df6f1f5d55fd38489f50e2ea641a0e",
+      "bytes": 9408
+    },
+    {
+      "path": "04_完整工程/results/case_12months/plots/figure13_heterogeneous_deployment.pdf",
+      "sha256": "03435482d4a7a840f5bc52187414d052e27a1292a914fe7f5fe49a67370a9a70",
+      "bytes": 42977
+    },
+    {
+      "path": "04_完整工程/results/case_12months/plots/figure13_heterogeneous_deployment.png",
+      "sha256": "d3424b07d7a6301e6f49f66cb62fb78766786e4e3b76e3f3a9bb0351b9316ad3",
+      "bytes": 78069
+    },
+    {
+      "path": "04_完整工程/results/case_12months/plots/figure13_heterogeneous_deployment.readable.pdf",
+      "sha256": "562fe861056fd8fa379021d8fc964f37d9e90936928eb94439405c67ed7825f8",
+      "bytes": 43012
+    },
+    {
+      "path": "04_完整工程/results/case_12months/saved_figures.json",
+      "sha256": "2d23e3ed76e38de9b8543b52098eb2b29a645c5ac9556655ba0785568b5658b7",
+      "bytes": 461
+    },
+    {
+      "path": "04_完整工程/results/case_12months/script_globals.json",
+      "sha256": "a79d09002eacc2341cff2307edc641cb55fa704e73ab77175a01f64686db2d31",
+      "bytes": 10467
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/baseline_df.csv",
+      "sha256": "ef237d30a34d1668fcfc5d8ab2c48b72169b906f9560d321f3f644a538923eb9",
+      "bytes": 559
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/deploy_df.csv",
+      "sha256": "65ae612f75441fcefd56b11e9cd30d28a361a1939c29e4136412a0b9cab29410",
+      "bytes": 569
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/df.csv",
+      "sha256": "eeb7e78b40102fd71dedd0577ad91e8510ebce96f791a2314b7cd9420b1b3203",
+      "bytes": 2728
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/filtered_dfs.csv",
+      "sha256": "595af1fd17466cc9889435dd0b748f71ed9a3ad76aa99cfcceafdf92cb5cbefc",
+      "bytes": 2159
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/heterogeneous_deployment_df.csv",
+      "sha256": "65ae612f75441fcefd56b11e9cd30d28a361a1939c29e4136412a0b9cab29410",
+      "bytes": 569
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/hybrid_large_solar_panel_df.csv",
+      "sha256": "a75eb6251316f9f47570f47d48846538d07cefd5f699a842c24886d5323fa6f4",
+      "bytes": 544
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/hybrid_medium_solar_panel_df.csv",
+      "sha256": "304255a4c5a73e1013ee94896886812571c22c018eddd9165a1a43e38a56a4ab",
+      "bytes": 545
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/hybrid_small_solar_panel_df.csv",
+      "sha256": "4e741f2b6147945e222ed99694b182f535511b0faac6c195115d7692809a6095",
+      "bytes": 632
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/max_baseline_row.csv",
+      "sha256": "57c8cf06cd19111222a593ce264b217976ea3da7598d145a665bc6d2d5ed66c1",
+      "bytes": 319
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/max_large_solar_panel_row.csv",
+      "sha256": "47b46d89784ea53468e24bd1168b3f29d0a8904fbce3249f1bfbfa71fea57da6",
+      "bytes": 317
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/max_medium_solar_panel_row.csv",
+      "sha256": "61a954a27e4ef46cc9d80074bde208e647a136aa0ca48e13c3778c35561c0e7c",
+      "bytes": 322
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/max_small_solar_panel_row.csv",
+      "sha256": "df91b83814187e97644bfad6aa94589e698df1363dd36288121eb5e017fe6529",
+      "bytes": 332
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/max_solar_only_row.csv",
+      "sha256": "536cc972859183eb9d01a62318e72b09387bf7ec26c3506331a39e2b719d23e1",
+      "bytes": 315
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/min_row.csv",
+      "sha256": "1f249662b4879fe745220449b03c4eebe6907212c50f64fc2e6d0c08aa777779",
+      "bytes": 329
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/row.csv",
+      "sha256": "59e899f0ac90075641861aa3cf4a614c1605373d373682a3da614ed5e60021cd",
+      "bytes": 321
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/solar_only_df.csv",
+      "sha256": "a8d86b526bb6daae35a90e758e63b8edd002390a954f96fc8be01e04e95a0c59",
+      "bytes": 587
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/subset.csv",
+      "sha256": "a14d598e868576f47423def502ea1d4a4520fc51927e43012cc362ec48607971",
+      "bytes": 837
+    },
+    {
+      "path": "04_完整工程/results/case_12months/tables/temp_df.csv",
+      "sha256": "9f69c389d45eac44a6964fbe8526b6d568abc0b1473d084a5699233f566421b5",
+      "bytes": 1106
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig03_component_sum_audit.csv",
+      "sha256": "3b6ce8abce905ee3e4c2b0cb625278c0b1b3d5d1327e2272a557e7a117ba9b2e",
+      "bytes": 1154
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig03_IC_comparison.csv",
+      "sha256": "bb624db33f098842443a4a0a0cdda94ff2efe01e1aa042f99aa9304815ea86dc",
+      "bytes": 510
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig05_runtime_energy_maxips.csv",
+      "sha256": "2c9542c247d31326653d1291cce9145259f04387e91e03eef40a3aa3f71b5bbf",
+      "bytes": 3571
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_kws-l_Bright.csv",
+      "sha256": "6134a172630820af5886eb449f8024220985395b7b023ca4a5e476cdd3cb4949",
+      "bytes": 57379
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_kws-l_Dim.csv",
+      "sha256": "1ea43d4e1fd983801ec2749f4ac793957b3bc021764616038cbdf62b8917e26d",
+      "bytes": 57379
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_kws-l_Medium.csv",
+      "sha256": "0628a29d59a4288f8df8a2785a2a2da0aadd4f0b9cca105b531def64500cb168",
+      "bytes": 57379
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_kws-s_Bright.csv",
+      "sha256": "07ef832d3710a1856bfa6f5b3a72e1d2c09dde1c10897760df1d4dd5a5aaf2c5",
+      "bytes": 67993
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_kws-s_Dim.csv",
+      "sha256": "15236ca5933e2339b7083662a424715521a689dad8d4f20070ee0c468daff5f2",
+      "bytes": 67993
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_kws-s_Medium.csv",
+      "sha256": "28d153a1f5fc8ba6b4e4938030298f77e8996d3f71902b52385b41c69ee40d42",
+      "bytes": 67993
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_ppd-l_Bright.csv",
+      "sha256": "9538f1299b5dd3e7690b57643cbaeae190db0ee7b8981dd25b018a3386592b78",
+      "bytes": 7360
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_ppd-l_Dim.csv",
+      "sha256": "12d53bc40ede304e3b101024a95f4b8dd4eca3d18dda87b8c6fb982f39b8ab51",
+      "bytes": 7360
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_ppd-l_Medium.csv",
+      "sha256": "6b73b6d5fadf366a1cdf13b07c84f67677e659b0c207a95157fba83df1290424",
+      "bytes": 7360
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_ppd-s_Bright.csv",
+      "sha256": "99cbd4bd915efd0893052c654e0c0331ae4d4cf12e4da49186890cf268fa9941",
+      "bytes": 3344
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_ppd-s_Dim.csv",
+      "sha256": "507462ce84fbf6113d8a0f6fb1265b7696732a96754542050afc5d1452423787",
+      "bytes": 3344
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_rank_ppd-s_Medium.csv",
+      "sha256": "1714e156db8a1bfb3a93b166eab5147ede8dd07ad3ba91e142d0300d13e223c8",
+      "bytes": 3344
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig06_winner_segments.csv",
+      "sha256": "d66d4ee889538e27c4136faf852994312ff2ffba5a37a8c30e2ae716b08dc5ca",
+      "bytes": 1476
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig08_solar_totals.csv",
+      "sha256": "ac07da402e2088bb0eadd8c5ba1bec51defe788a69b3ec1b9402e4ecca80f4a4",
+      "bytes": 912
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig09_battery_totals.csv",
+      "sha256": "fdea52ddb72346b507859d08d23fa6a42a0365f1f855832bc2316033c70d8478",
+      "bytes": 1056
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig10_native_and_linear_1ips_comparison.csv",
+      "sha256": "2d2d2640dc700a2cb4b58a5454269933d2575789716950eac161625fd53cbd5f",
+      "bytes": 556
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig11_native_curve_samples.csv",
+      "sha256": "04de1e5ddf2d3740fa6c0050f3abfc947c8f643ff4971d160fcc5f4bbd4a798b",
+      "bytes": 1136
+    },
+    {
+      "path": "04_完整工程/results/comparison/fig14_period_and_aggregation_comparison.csv",
+      "sha256": "dedac321c7e106efb915d58fff6ba226894a1dc322b9579e6f86b552d21a38cf",
+      "bytes": 1333
+    },
+    {
+      "path": "04_完整工程/results/comparison/summary.json",
+      "sha256": "25373b66d81b7c339fd4e84076070137043556b0698769055d05485fcad595fb",
+      "bytes": 34945
+    },
+    {
+      "path": "04_完整工程/results/compatibility_model_equality.json",
+      "sha256": "f52f19deb77270fcaf7cb3ca16719b44621f4bbb9008f1ee83da5cdce9d3577e",
+      "bytes": 599
+    },
+    {
+      "path": "04_完整工程/results/final_checks.json",
+      "sha256": "be9c132bad086372538935261b8cf4d188959bc9bdc078acc4546915541fb716",
+      "bytes": 2706
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_12.data.json",
+      "sha256": "66b2d4a8db63c913b5c98ef217ef1f7f037f2306be0f0fe0bb8b699ea163cbd2",
+      "bytes": 12110
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_12.png",
+      "sha256": "5dd5f0c8d984b148e676437278eae21a8fc52a565d02eeaed6cd96d4a05f6645",
+      "bytes": 35347
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_13.data.json",
+      "sha256": "882bf594e603050f1e9db4542b74da5a6c0badc7c2ac15c61bafdd597da75b34",
+      "bytes": 11667
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_13.png",
+      "sha256": "54c006fe46fa32e499bfe14bf0b444ac832d7328817bd65e51f12caeab550548",
+      "bytes": 27827
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_14.data.json",
+      "sha256": "9a1797d4807b538ffeddb0e7c58509bf43f6ab92a1392a0689d4bb8f971df41c",
+      "bytes": 3156
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_14.png",
+      "sha256": "50c4109aa7194da2b34297f5f0d7665b4e6a47ea4f8427bc7fd85bae91b87058",
+      "bytes": 31989
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_15.data.json",
+      "sha256": "64791d95f9d722d82221e0fd147c6b71a9ffc1cc19c19bf951ae62693417164f",
+      "bytes": 9339
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_15.png",
+      "sha256": "0025cfe980a7f2838858f145749d4a5a783ba65bc028edefa73863a928d5c3e7",
+      "bytes": 33722
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_16.data.json",
+      "sha256": "910d5a5645c1c48b28b8acd880d0752dcd22960d753306814cead90269686b2b",
+      "bytes": 8981
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_16.png",
+      "sha256": "a873dc026d792cdf3460812f0655a6849a62bcc4d8b62a0aa8fc3c954841d5c2",
+      "bytes": 24828
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_17.data.json",
+      "sha256": "31de29ff54530ba8434e78e86fc96effa6c40a3a995135e89af5e8f880a72335",
+      "bytes": 2621
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/hybrid_only_17.png",
+      "sha256": "3ec6e0ffbc1870d2b0a6461d31f7921dea76c39dadeec59830068a93231bc41e",
+      "bytes": 29645
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_00.data.json",
+      "sha256": "28e04eabc846bc80184ac4d39a1e670b0e9ebf397c5b71407902f11fdb0add76",
+      "bytes": 10557
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_00.png",
+      "sha256": "d81fee0b2415d4ace71e19351cb089dfa15a8e8be8b059047382725937cc20d3",
+      "bytes": 32004
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_01.data.json",
+      "sha256": "af776ef7c91a6e661aa2ae61d9ba30385809b3b85b8514fc393a0adb59e012e8",
+      "bytes": 10263
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_01.png",
+      "sha256": "e5f6aaca3e80e1399cb02ea7bc7b52f80d90f81e4b210636ba82e0162780b598",
+      "bytes": 26434
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_02.data.json",
+      "sha256": "eaebe0ad42008ede433e15908e2f0a3d1d0b8e24fde09e1365e19bd194de54ce",
+      "bytes": 5372
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_02.png",
+      "sha256": "c9a708cf1b893d61e3c321a201057cc796c592f28923c4af74539ceb7b18a362",
+      "bytes": 26340
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_03.data.json",
+      "sha256": "4afc16e42e5290b2ad7213d768c07c22d4dd95e3657908690a24cd001dcc0f0e",
+      "bytes": 5058
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_03.png",
+      "sha256": "3e2cc9b1f4d19610a63ef0f9480ee712141296735efe8bf289952d2a9c49a47d",
+      "bytes": 22759
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_04.data.json",
+      "sha256": "6695dd85ae8d6ad25b5f47b43ff00ec2c0912087e734eed5eb8aa381e5217899",
+      "bytes": 12143
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_04.png",
+      "sha256": "ac0afe86612c6484d6b0f05150928f7b00a0ad662caf202c1744dffa9524e9c5",
+      "bytes": 35291
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_05.data.json",
+      "sha256": "f34a844bbdfd6fdab4d665cbe09ed1742ad8c9773b57d19a0cad0115c847c76d",
+      "bytes": 11822
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_05.png",
+      "sha256": "fd01692d0672f7972b5fe9fa6d14f188e521001903a4c065d529567fef472c76",
+      "bytes": 28452
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_06.data.json",
+      "sha256": "2246e1e9276830b7304580c4e501cf20f242ee8753d6918a5237124623388031",
+      "bytes": 7288
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_06.png",
+      "sha256": "a8da94f241f14bc77c911ea443dfb4ed90b498a57190b745a6f0991d9a5e60a8",
+      "bytes": 61799
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_07.data.json",
+      "sha256": "c8c3853ff69381ead453a6070f9fd33fa0d05893a311fdac835b269a399e3f4a",
+      "bytes": 780457
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/initial_07.png",
+      "sha256": "c0fa35e0d423f7723f65c46fbc286116f955c0a5e1ba28c6ffa90de38bf9da68",
+      "bytes": 80519
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_08.data.json",
+      "sha256": "d748b748c1400cb084efa4b07d47108e445208e065b61afe3cd73d8188a943e7",
+      "bytes": 8101
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_08.png",
+      "sha256": "02f23e956fb7af938de7e3e461600c0b64f41f33b944dcd093a4e000116fe121",
+      "bytes": 28312
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_09.data.json",
+      "sha256": "07bc91ed2471bb1727f2a21a5f267c6ff6610e459c2c8ce1452d2962b05dd56c",
+      "bytes": 7885
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_09.png",
+      "sha256": "6cf338533fcd14ed0acf99f673b3839b8ca59763f0cf53fcab3715fd44245653",
+      "bytes": 23221
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_10.data.json",
+      "sha256": "9fe0f06b7e536dda56fc57575d92b25ad83450d698d5a3d1c405e45695f05762",
+      "bytes": 2594
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_10.png",
+      "sha256": "c84d89f93acb5941959c06fa0e417367b35587c33e371a828487cef9d4a82b9b",
+      "bytes": 28894
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_11.data.json",
+      "sha256": "61dbbdf567656cf3ae006f06dcb7c3db99187b7510fab431ffd5e5c00cabeb55",
+      "bytes": 195630
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_outdoor_11.png",
+      "sha256": "839cf48f1ea6ae75406a4eaa253fb5ebb558dfbf333158ec8f6ebd49be5edf19",
+      "bytes": 29453
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/solar_output_check.json",
+      "sha256": "4d0a4564af9f8e27852f394a7b6a288501c706601338f1c740a349fedc11cb3c",
+      "bytes": 278
+    },
+    {
+      "path": "04_完整工程/results/ui_compatible/ui_results.json",
+      "sha256": "2b29f6273f40f045e1032995713c74ceb1decfa79dd8988a664a59cb39ab347a",
+      "bytes": 10118
+    },
+    {
+      "path": "04_完整工程/run.ps1",
+      "sha256": "6fe5c1a13a8b5889b2b9fdb370653b0fd307a6e5e06569f4c5e86b6ee32588e4",
+      "bytes": 1865
+    },
+    {
+      "path": "04_完整工程/run_budget.ps1",
+      "sha256": "5c8332cd77f605f2f4c7e1487726824328a5bb104b8ea06d102e66cfe6a9de24",
+      "bytes": 2509
+    },
+    {
+      "path": "04_完整工程/run_suite.py",
+      "sha256": "6ebe4f00802395e70cfb172b0f123f6fbf2553dbeb09aabb753afa628cbae899",
+      "bytes": 4052
+    },
+    {
+      "path": "04_完整工程/setup.ps1",
+      "sha256": "ae3471cda331b94d15ed6f6f543845b4d55b1e06155c8668224eaf6f74b3adb3",
+      "bytes": 2963
+    },
+    {
+      "path": "04_完整工程/THIRD_PARTY_NOTICES.md",
+      "sha256": "da0a2e24473536fd88c75db91237ecdf551b2dc913f26c9152c18fb0bd418e5f",
+      "bytes": 1753
+    },
+    {
+      "path": "04_完整工程/tools/apply_compat.py",
+      "sha256": "681bf4da774a654749894e57e76c785545e19d85af67d89faf78d1284ec4711a",
+      "bytes": 1682
+    },
+    {
+      "path": "04_完整工程/tools/budget_compare.py",
+      "sha256": "540be8083f02770e8ed19cb69214c4b7ee061946c0ec363f98dc648be5c4d7d8",
+      "bytes": 1789
+    },
+    {
+      "path": "04_完整工程/tools/case_period.py",
+      "sha256": "5d7ff3fd9ee62c86a713d2f8497bbf8e3da4b55231733c416c642339b4725ce0",
+      "bytes": 1109
+    },
+    {
+      "path": "04_完整工程/tools/execute_figure.py",
+      "sha256": "fbea9f3db98c46681bed9370f8a3f8a0547b45297e95a54acd75cb7c5b633921",
+      "bytes": 7595
+    },
+    {
+      "path": "04_完整工程/tools/run_budget_experiments.py",
+      "sha256": "600fa07efd9949e4038842c0841c8bf9921db1205731befd2bbb5a26106b31eb",
+      "bytes": 1501
+    },
+    {
+      "path": "04_完整工程/tools/run_capture.py",
+      "sha256": "fe25cf106a7471ad7563a4172b6a0f43790f3713b5cc81d2fa8131e507ec0967",
+      "bytes": 1695
+    },
+    {
+      "path": "04_完整工程/tools/verify_compat_model.py",
+      "sha256": "c8a7e028027e4dee421406414362341ad972b612abda3aa5ac9dd1ae2c4dad1d",
+      "bytes": 2090
+    },
+    {
+      "path": "04_完整工程/tools/verify_ui.py",
+      "sha256": "b020b6cd4b68802163a1a4a6395f62b6c785eaf00e8cf6c0fe9f67e464baf0ef",
+      "bytes": 4306
+    },
+    {
+      "path": "04_完整工程/verify_budget_engineering.py",
+      "sha256": "c498ad057157d6d75a56a638bf29885d8f76f0ba33884fc0afba4c9e0f1d5c95",
+      "bytes": 3272
+    },
+    {
+      "path": "04_完整工程/verify_budget_ui.py",
+      "sha256": "766e170f53082e54641e14f423d0dbaeca1fe63a5e4eedc3590027ea7066feaf",
+      "bytes": 4178
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig03_组件碳排构成.data.json",
+      "sha256": "a64b09d87634734832f9c2acb3db77c244277384f1e80abd61d37e565ba2f771",
+      "bytes": 18261
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig03_组件碳排构成.original.pdf",
+      "sha256": "486992e0720ecdd420b7a9a57e086c90496fbf6165c18e7f3987d1b90d22258c",
+      "bytes": 25395
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig03_组件碳排构成.pdf",
+      "sha256": "0f426da3b86fba89cd1d6e59726bfbd7e8c6461e3e78a0cd13166d5dcfac6c71",
+      "bytes": 25414
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig03_组件碳排构成.png",
+      "sha256": "d5f57686722ff5fe658324303dbe99a486df95940efa63fd5aa8e639e4f7c0e1",
+      "bytes": 64419
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig05_推理时延与能耗.data.json",
+      "sha256": "745dbaf826bb17f3857b42e58fc7e1389eea7c7e249dda33dbceb8a545dcffce",
+      "bytes": 21263
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig05_推理时延与能耗.original.pdf",
+      "sha256": "d3df0919924a4f34f08373392a833204c467694da07783d30c8b438cd642f808",
+      "bytes": 30172
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig05_推理时延与能耗.pdf",
+      "sha256": "74ccb6c5151dc90a7246bc04cbb55085b0142a53a5a919f716451383d99b0f48",
+      "bytes": 30176
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig05_推理时延与能耗.png",
+      "sha256": "1797e1f980993ee7ab8dd2ba9305c54eca009f702d6a1df9563f4152595d1e60",
+      "bytes": 80408
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig06_碳排排名.data.json",
+      "sha256": "bc4965a33b08d2136ffba785abad6a148dfed02ce3816a115e89b88fc3a6c7b9",
+      "bytes": 4020891
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig06_碳排排名.original.pdf",
+      "sha256": "bc31864eacbd9e70478d71cce37e7792efcf51fcbae82f7e9255322bc4d59410",
+      "bytes": 69260
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig06_碳排排名.pdf",
+      "sha256": "aff3332e35ba13899423c1669c46552be075a3e877c5d5210c27851193999654",
+      "bytes": 69291
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig06_碳排排名.png",
+      "sha256": "1f2a2c712b51f680429e33e6a7caa364782ef4e8671a03dd23772c301ad76668",
+      "bytes": 94317
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig07_能效排名.data.json",
+      "sha256": "a7d269a3c4b8b32464ada75234f8f7bf80d1df264c74ac7b1c404762986198a2",
+      "bytes": 1340403
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig07_能效排名.original.pdf",
+      "sha256": "0b928f2a00200bcf10b461eb987e6f60b501808bf28849bb8b8ee78abd663db9",
+      "bytes": 38889
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig07_能效排名.pdf",
+      "sha256": "088d2ade7e7863246bd28247991caed437115bd5e160a75ee6c29d7432cf7de1",
+      "bytes": 38884
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig07_能效排名.png",
+      "sha256": "21f1d14faf8da59eebb9a10410e19c311c3e74db2c083b4fdbabe4a589873fd4",
+      "bytes": 49849
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig08_光照选型.data.json",
+      "sha256": "6306ca23514f715dc404e2cad18a649f85445678102a9922540c93ee5bfc8cac",
+      "bytes": 2845027
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig08_光照选型.original.pdf",
+      "sha256": "1c71317d9b4020e0bef0dcb1c27cfb1d0da1dec3ead4d83fcc4d27b7656bf409",
+      "bytes": 29101
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig08_光照选型.pdf",
+      "sha256": "ad1871204236108924d8f05f881c122cb87f84cb3a6d61da04008c08f08f3da2",
+      "bytes": 29214
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig08_光照选型.png",
+      "sha256": "4a409529abb7954907e0591c23d849b63693ee24e1a475efa8c5dd762f861d33",
+      "bytes": 86604
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig09_电池碳排与成本.data.json",
+      "sha256": "a09b00896b75d2a0b3be18c973c53e53d8b1764e52e66be3bc41faac44368f6d",
+      "bytes": 9808
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig09_电池碳排与成本.original.pdf",
+      "sha256": "e5e461e6919f7c69788196d05d4e1c725de13d9cb63543f3108c2ec96af57c5c",
+      "bytes": 24336
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig09_电池碳排与成本.pdf",
+      "sha256": "27094cde46f249670e2bb3a7ad1ddfdeed0e03a330199ef7fda3b091bdb9d72e",
+      "bytes": 24394
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig09_电池碳排与成本.png",
+      "sha256": "c9b9f6665ebfe4c634ac74f9c574b300317f8d96ed70aa1f863c704ee0f116f9",
+      "bytes": 44857
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig10_本地与BLE卸载.original.pdf",
+      "sha256": "d976eddb69a5e837e59c29807e4dd5d2dc7bee520e6572565d73cf90d82fc62e",
+      "bytes": 40899
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig10_本地与BLE卸载.pdf",
+      "sha256": "d976eddb69a5e837e59c29807e4dd5d2dc7bee520e6572565d73cf90d82fc62e",
+      "bytes": 40899
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig10_本地与BLE卸载.png",
+      "sha256": "e9024d7511aec761851149486702e9d737d5ee1ba59b3c3e53674c9e28e0de01",
+      "bytes": 74398
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig10_本地与BLE卸载.vega.json",
+      "sha256": "c0bb427b61e929eec1b1a89ad74ed242b72859fd3637103084eeb9dce4e3c517",
+      "bytes": 2916
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig11_寿命曲线.data.json",
+      "sha256": "4c53e5c2e2b63d12b5beca975a12030a8a490969a9ad7191482bf61a964f6631",
+      "bytes": 388886
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig11_寿命曲线.original.pdf",
+      "sha256": "3dda8bd2f4ac8135c314e67664bd500a8930c17978978224967b54c7d4f3b01a",
+      "bytes": 28931
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig11_寿命曲线.pdf",
+      "sha256": "80761b758167a20681561e78652b9d6281ef05aaa92269b6c28d0317dbc765c6",
+      "bytes": 28982
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig11_寿命曲线.png",
+      "sha256": "19b4e6ea571c1941c5ba66c2e19167ce016cfad9853982e04a5ee0b5704d6fa9",
+      "bytes": 45724
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig14_异构部署_6IPS_48个月.data.json",
+      "sha256": "04e08a44fd2f6b288bd55e2058c9f87f87d2e1f9ad130bb09a8d171f2aa37d42",
+      "bytes": 9967
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig14_异构部署_6IPS_48个月.original.pdf",
+      "sha256": "ef11514f8251cad7ce79617bac2b02bb044b1a9b3247a6332f575a12c8696b0f",
+      "bytes": 43293
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig14_异构部署_6IPS_48个月.pdf",
+      "sha256": "76b0b4ec7b7074d66a6c194aea76924f63dd6751c74875a739c1e183d1f7eec9",
+      "bytes": 43326
+    },
+    {
+      "path": "04_完整工程/成果/图件/fig14_异构部署_6IPS_48个月.png",
+      "sha256": "cfef344aa183b7af92d06207e2f5a974d605a5903cf03a9844f1fa94d9fa397c",
+      "bytes": 78155
+    },
+    {
+      "path": "04_完整工程/成果/图件/图件来源与校验.json",
+      "sha256": "563d6e35c37e0bb40ace69ee384ee63b8768ddf8fa6702a63e7e18307c7b8ff3",
+      "bytes": 10276
+    },
+    {
+      "path": "04_完整工程/来源文件/archive_vs_github_main.json",
+      "sha256": "c5ebbd47388ab6a792fb42b57b15128385c6a21b12295a78d43ac45e6a07d6cf",
+      "bytes": 10335
+    },
+    {
+      "path": "04_完整工程/来源文件/selected_source.json",
+      "sha256": "4f0d9efc00c608e431d665f7b91d8e7b457856abfb3791d7509d589a1f51afcb",
+      "bytes": 452
+    },
+    {
+      "path": "04_完整工程/来源文件/zenodo_record_19501837.json",
+      "sha256": "266e2d644bc76b6d2ded7397e1e2eb82e7eebb5c1dd3d38f155ed0eda5918567",
+      "bytes": 4600
+    },
+    {
+      "path": "04_完整工程/来源文件/zenodo_v0_manifest.json",
+      "sha256": "1bd7fbdde60f77bee36c4398370665a53cbd0dce0f1780fefeeef5110d775e45",
+      "bytes": 971631
+    },
+    {
+      "path": "04_完整工程/来源文件/zenodo_v0_original/MicroGreen-main/framework/hybrid.py",
+      "sha256": "c6f3bb668469a128491e891fa4085bde355b369e8b44244fa8f5fe58848416cb",
+      "bytes": 10861
+    },
+    {
+      "path": "04_完整工程/来源文件/第一次PPT校验.json",
+      "sha256": "b71a4484e4c50a4bdf30ff7f23ec5f0b0a7880746561770434483bf5d4555d38",
+      "bytes": 145
+    },
+    {
+      "path": "04_完整工程/来源文件/软件子集清单.json",
+      "sha256": "de778a260cec7086a64d2c5971623a21b75f691dc662dcf9e55f0699ea6a8fd6",
+      "bytes": 7938
+    },
+    {
+      "path": "README.md",
+      "sha256": "0c817679e97e2a074a1262e404e4649544e86ead6cd8a1a527a367ec967be866",
+      "bytes": 3503
+    }
+  ],
+  "copies_preserve_originals": true,
+  "translation_changes": "only three absolute links made relative",
+  "paper_license": "CC BY 4.0, verified on original page 1",
+  "archive_created": false
+}

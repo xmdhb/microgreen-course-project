@@ -2,6 +2,8 @@
 
 本项目复现 MicroGreen 原框架，并增加**共享总预算下的多地点联合选型**：每个地点选一个原配置，在总费用不超过预算时，使全网模型碳排最低。提供精确解、独立剪枝开关、两种简单对照、交互演示、实验数据和两次课程汇报材料。
 
+小组成员从 [小组共享资料](小组共享资料/README.md) 统一获取PPT、讲稿、论文原文与译稿、实验材料和可独立运行的工程副本。
+
 公开仓库：[xmdhb/microgreen-course-project](https://github.com/xmdhb/microgreen-course-project)。已验收的原方法基线固定在标签 `baseline-v0-reproduction`。
 
 ## 来源与本组工作

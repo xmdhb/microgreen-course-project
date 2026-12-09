@@ -1,0 +1,154 @@
+{
+  "size_inches": [
+    8.0,
+    5.5
+  ],
+  "axes": [
+    {
+      "title": "",
+      "xlabel": "Total Carbon Emissions (kg CO₂e)",
+      "ylabel": "Monetary Cost ($)",
+      "xscale": "linear",
+      "yscale": "linear",
+      "xticks": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5
+      ],
+      "yticks": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0,
+        50.0,
+        60.0,
+        70.0,
+        80.0,
+        90.0
+      ],
+      "xticklabels": [
+        "0.0",
+        "0.5",
+        "1.0",
+        "1.5",
+        "2.0",
+        "2.5",
+        "3.0",
+        "3.5"
+      ],
+      "yticklabels": [
+        "0",
+        "10",
+        "20",
+        "30",
+        "40",
+        "50",
+        "60",
+        "70",
+        "80",
+        "90"
+      ],
+      "lines": [],
+      "patches": [],
+      "collections": [
+        {
+          "type": "PathCollection",
+          "label": "esp32 (Hybrid)",
+          "offsets": [
+            [
+              1.475668944748774,
+              24.052106241353112
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32C6 (Hybrid)",
+          "offsets": [
+            [
+              0.9254723862104605,
+              26.84948942398421
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "esp32S3 (Hybrid)",
+          "offsets": [
+            [
+              1.2493293999608048,
+              31.395278399370387
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nf52840 (Hybrid)",
+          "offsets": [
+            [
+              0.5664012390297216,
+              27.942731202450002
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "nxprt1176+TPU (Hybrid)",
+          "offsets": [
+            [
+              1.3123252967982697,
+              80.99701229861837
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2040 (Hybrid)",
+          "offsets": [
+            [
+              0.5171003304697719,
+              5.0535927250873725
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "rp2350 (Hybrid)",
+          "offsets": [
+            [
+              0.5771100092615137,
+              8.01204732696007
+            ]
+          ]
+        },
+        {
+          "type": "PathCollection",
+          "label": "stm32f411fe (Hybrid)",
+          "offsets": [
+            [
+              2.9054596292962724,
+              42.74185497601647
+            ]
+          ]
+        }
+      ],
+      "texts": [],
+      "legend": [
+        "esp32 (Hybrid)",
+        "esp32C6 (Hybrid)",
+        "esp32S3 (Hybrid)",
+        "nf52840 (Hybrid)",
+        "nxprt1176+TPU (Hybrid)",
+        "rp2040 (Hybrid)",
+        "rp2350 (Hybrid)",
+        "stm32f411fe (Hybrid)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+duplicate drops device: ['esp32' 'esp32C6' 'esp32S3' 'nf52840' 'rp2040' 'rp2350' 'stm32f411fe'
+ 'nxprt1176+TPU' 'nxprt1176']
+✅ workload_df_map generated successfully:
+  kws-s: 8 rows
+  kws-l: 8 rows
+  ppd-s: 8 rows
+  ppd-l: 8 rows
+✅ Generated results[workload][irradiance_label] DataFrames and saved CSVs in ./intermediate_results/
+📄 Saved figure to figures/figure6_overall_device_carbon_rank_lifetime1.0_solarcap611.pdf
+Exported 1 native figures and numerical evidence to C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\results\author_v0_locked\fig06

@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\.venv\\Scripts\\python.exe",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\tools\\execute_figure.py",
+    "--output",
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\results\\author_v0_locked\\fig07",
+    "scripts/overall_eval_energy.py"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\MicroGreen",
+  "started_utc": "2026-12-09T03:21:57.366450+00:00",
+  "finished_utc": "2026-12-09T03:22:00.360954+00:00",
+  "elapsed_seconds": 2.994854499818757,
+  "exit_code": 0,
+  "metadata": {
+    "figure": 7,
+    "settings": {
+      "workloads": [
+        "kws-s",
+        "kws-l",
+        "ppd-s",
+        "ppd-l"
+      ],
+      "IPS_grids": "same as fig06",
+      "rank_basis": "mJ per inference times IPS, latency filter"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+PASS source audit: 15 candidates; 125 complete combinations
+{'budget_usd': '261.47874986403244512', 'total_cost_usd': '261.47874986403244512', 'total_carbon_kg': '49.833461327207772', 'candidate_ids': ['battery', 'battery', 'battery']}
+{'budget_usd': '267.29388499916752544', 'total_cost_usd': '267.29388499916752544', 'total_carbon_kg': '39.453659126138004', 'candidate_ids': ['battery', 'battery', 'hybrid_s']}
+{'budget_usd': '269.01283151499688120', 'total_cost_usd': '269.01283151499688120', 'total_carbon_kg': '30.3742908405567793', 'candidate_ids': ['battery', 'battery', 'solar_only']}
+{'budget_usd': '279.20625854202391576', 'total_cost_usd': '279.20625854202391576', 'total_carbon_kg': '29.3851304003362513', 'candidate_ids': ['battery', 'hybrid_s', 'solar_only']}
+{'budget_usd': '296.81193693858472944', 'total_cost_usd': '296.81193693858472944', 'total_carbon_kg': '26.3563795008953673', 'candidate_ids': ['battery', 'solar_only', 'solar_only']}

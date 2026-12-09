@@ -1,0 +1,12 @@
+,14
+solar_panel_size_cm2,139.15949833316006
+visitor_trace_name,large_Columbus_Circle
+solar_trace_max_irradiance,solar_50000
+deployment_day,1440
+solar_panel,2.337879571997089
+board,1.2336968580464862
+capacitor,0.1012
+switch,0.004356
+battery_18650,0.0
+battery_grid_operational,0.0
+total_carbon_kgCO2e,3.6771324300435753

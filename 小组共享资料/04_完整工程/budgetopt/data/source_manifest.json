@@ -1,0 +1,65 @@
+{
+  "baseline": "Zenodo 19501837 v0",
+  "doi": "https://doi.org/10.5281/zenodo.19501837",
+  "archive_sha256": "3938afeec6e2c934b85d910fee4f79d0e68d8af2c25873018adce0eb40e87299",
+  "matching_author_code_commit": "90193d7d0e59f7231260aebe9e058a67ed798b00",
+  "source_path_base": "--baseline-root；所有 path_relative_to_baseline 均相对该目录",
+  "sources": [
+    {
+      "id": "constants",
+      "path_relative_to_baseline": "MicroGreen/framework/constants.py",
+      "sha256": "f97bb5f927e39bd1f47d0db60c8c03a5f61f64b275b17b2b87df864361706659",
+      "size_bytes": 6162,
+      "locked": true
+    },
+    {
+      "id": "simulation_code",
+      "path_relative_to_baseline": "MicroGreen/framework/heterogeneousDeployment.py",
+      "sha256": "7e43ca0897bf6e9ce46593890baffa9d79047d9cab3e5de1e2433d2fe2974fc1",
+      "size_bytes": 12155,
+      "locked": true
+    },
+    {
+      "id": "plot_code",
+      "path_relative_to_baseline": "MicroGreen/scripts/case_study_plot.py",
+      "sha256": "b997953606d40abc3303b3d4fe2f60bc58f84378def767921c267415a6bce6a2",
+      "size_bytes": 20843,
+      "locked": true
+    },
+    {
+      "id": "simulation_table",
+      "path_relative_to_baseline": "results/author_v0_locked/fig14_simulate/tables/results_df.csv",
+      "sha256": "f54a91c5ac52c9d3b3b06e7b54c2c4b2a5d05e16c04e1a8580d8f4dcbf483906",
+      "size_bytes": 2773,
+      "locked": true
+    },
+    {
+      "id": "carbon_table",
+      "path_relative_to_baseline": "results/author_v0_locked/fig14_plot/tables/filtered_dfs.csv",
+      "sha256": "eb84c2c45c3c4c34163b8232a65c24d540cd5520041d7d322c05fad1c25c18d3",
+      "size_bytes": 2172,
+      "locked": true
+    },
+    {
+      "id": "simulation_stdout",
+      "path_relative_to_baseline": "results/author_v0_locked/logs/fig14_simulate/stdout.txt",
+      "sha256": "812a7792ef6f727da05384c27c1f2f7fb49a1570ed3adbd615a0ea9f5899eaeb",
+      "size_bytes": 16990,
+      "locked": false
+    },
+    {
+      "id": "simulation_run",
+      "path_relative_to_baseline": "results/author_v0_locked/logs/fig14_simulate/run.json",
+      "sha256": "41a862429ecefbfe48dba0ba616fa7cbf0d50e3ea17cbcf5995a332c704b19bc",
+      "size_bytes": 1258,
+      "locked": false
+    },
+    {
+      "id": "plot_run",
+      "path_relative_to_baseline": "results/author_v0_locked/logs/fig14_plot/run.json",
+      "sha256": "ada74cdc6f39a016959d7874e4deea71df7553ccaf54aa35474314edb8f64511",
+      "size_bytes": 1056,
+      "locked": false
+    }
+  ]
+}

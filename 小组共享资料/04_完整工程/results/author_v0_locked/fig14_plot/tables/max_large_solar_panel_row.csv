@@ -1,0 +1,12 @@
+,3
+solar_panel_size_cm2,611.0
+visitor_trace_name,mid_E_72nd
+solar_trace_max_irradiance,solar_5000
+deployment_day,1440
+solar_panel,10.2648
+board,1.2336968580464862
+capacitor,0.1012
+switch,0.004356
+battery_18650,3.362858935292076
+battery_grid_operational,2.40732043488
+total_carbon_kgCO2e,17.37423222821856

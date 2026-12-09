@@ -1,0 +1,431 @@
+===== Solar Panel Size (cm^2): 0  =====
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_5000  *****
+
+----- Visitor Trace: mid_E_72nd  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 42232834.43996716
+total 18650 batteries used daily: 0.3202659814357324
+battery grid carbon footprint (kg CO2): 0.0044579103019965335
+total execution time (ms): 46700400.63818182
+total capacitor energy needed (mJ): 0.0
+number of capacitor recharges: 0.0
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 0.0
+capacitor CO2 (kg): 0
+capacitor switch CO2 (kg): 0
+daily energy needed (mJ): 42232824.359967165
+total energy harvested per cm2 (mJ): 43199.999999999134
+batteries needed to support two weeks of operation: 2.2418613349695917
+18650 battery carbon footprint (kg CO2): 4.4837226699391834
+total embodied carbon footprint (kg CO2): 5.71741952798567
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.0044579103019965335
+----- End of Simulation -----
+solar panel area used (cm^2): 0
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_10000  *****
+
+----- Visitor Trace: small_Central_Park_North  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 24271524.720028095
+total 18650 batteries used daily: 0.18405924651945957
+battery grid carbon footprint (kg CO2): 0.002561994276002966
+total execution time (ms): 25979966.498181816
+total capacitor energy needed (mJ): 0.0
+number of capacitor recharges: 0.0
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 0.0
+capacitor CO2 (kg): 0
+capacitor switch CO2 (kg): 0
+daily energy needed (mJ): 24271514.640028097
+total energy harvested per cm2 (mJ): 86399.99999999946
+batteries needed to support two weeks of operation: 1.2884141905556818
+18650 battery carbon footprint (kg CO2): 2.5768283811113637
+total embodied carbon footprint (kg CO2): 3.81052523915785
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.002561994276002966
+----- End of Simulation -----
+solar panel area used (cm^2): 0
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_50000  *****
+
+----- Visitor Trace: large_Columbus_Circle  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 60116913.35992575
+total 18650 batteries used daily: 0.4558870488664858
+battery grid carbon footprint (kg CO2): 0.006345674187992163
+total execution time (ms): 67331740.17818181
+total capacitor energy needed (mJ): 0.0
+number of capacitor recharges: 0.0
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 0.0
+capacitor CO2 (kg): 0
+capacitor switch CO2 (kg): 0
+daily energy needed (mJ): 60116903.27992575
+total energy harvested per cm2 (mJ): 432000.00000000437
+batteries needed to support two weeks of operation: 3.1912088069848656
+18650 battery carbon footprint (kg CO2): 6.382417613969731
+total embodied carbon footprint (kg CO2): 7.616114472016218
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.006345674187992163
+----- End of Simulation -----
+solar panel area used (cm^2): 0
+
+
+
+===== Solar Panel Size (cm^2): 74.58  =====
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_5000  *****
+
+----- Visitor Trace: mid_E_72nd  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 39010978.4399993
+total 18650 batteries used daily: 0.2958335490035437
+battery grid carbon footprint (kg CO2): 0.004117825501999926
+total execution time (ms): 46700400.63818182
+total capacitor energy needed (mJ): 3221855.9999999823
+number of capacitor recharges: 0.0042958079999999765
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 1.2529439999999998
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 42232824.359967165
+total energy harvested per cm2 (mJ): 43199.999999999134
+batteries needed to support two weeks of operation: 2.0708343079425684
+18650 battery carbon footprint (kg CO2): 4.141668615885137
+total embodied carbon footprint (kg CO2): 6.733865473931623
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.004117825501999926
+----- End of Simulation -----
+solar panel area used (cm^2): 74.58
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_10000  *****
+
+----- Visitor Trace: small_Central_Park_North  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 17827812.719999887
+total 18650 batteries used daily: 0.13519438165438077
+battery grid carbon footprint (kg CO2): 0.001881824675999988
+total execution time (ms): 25979966.498181816
+total capacitor energy needed (mJ): 6443712.000000024
+number of capacitor recharges: 0.008591616000000033
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 1.2529439999999998
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 24271514.640028097
+total energy harvested per cm2 (mJ): 86399.99999999946
+batteries needed to support two weeks of operation: 0.9463601365016301
+18650 battery carbon footprint (kg CO2): 1.8927202730032602
+total embodied carbon footprint (kg CO2): 4.484917131049746
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.001881824675999988
+----- End of Simulation -----
+solar panel area used (cm^2): 74.58
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_50000  *****
+
+----- Visitor Trace: large_Columbus_Circle  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 27898353.360000096
+total 18650 batteries used daily: 0.21156272454272526
+battery grid carbon footprint (kg CO2): 0.00294482618800001
+total execution time (ms): 67331740.17818181
+total capacitor energy needed (mJ): 32218559.999999516
+number of capacitor recharges: 0.04295807999999936
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 1.2529439999999998
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 60116903.27992575
+total energy harvested per cm2 (mJ): 432000.00000000437
+batteries needed to support two weeks of operation: 1.4809385367145782
+18650 battery carbon footprint (kg CO2): 2.9618770734291564
+total embodied carbon footprint (kg CO2): 5.554073931475642
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.00294482618800001
+----- End of Simulation -----
+solar panel area used (cm^2): 74.58
+
+
+
+===== Solar Panel Size (cm^2): 304.0  =====
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_5000  *****
+
+----- Visitor Trace: mid_E_72nd  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 29100034.439999674
+total 18650 batteries used daily: 0.22067548184547936
+battery grid carbon footprint (kg CO2): 0.0030716703019999657
+total execution time (ms): 46700400.63818182
+total capacitor energy needed (mJ): 13132799.999999935
+number of capacitor recharges: 0.017510399999999912
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 5.1072
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 42232824.359967165
+total energy harvested per cm2 (mJ): 43199.999999999134
+batteries needed to support two weeks of operation: 1.5447278378361087
+18650 battery carbon footprint (kg CO2): 3.0894556756722173
+total embodied carbon footprint (kg CO2): 9.535908533718704
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.0030716703019999657
+----- End of Simulation -----
+solar panel area used (cm^2): 304.0
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_10000  *****
+
+----- Visitor Trace: small_Central_Park_North  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 3132801.300484174
+total 18650 batteries used daily: 0.02375710028577194
+battery grid carbon footprint (kg CO2): 0.0003306845817177739
+total execution time (ms): 25979966.498181816
+total capacitor energy needed (mJ): 26265599.999999955
+number of capacitor recharges: 0.03502079999999994
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 5.1072
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 24271514.640028097
+total energy harvested per cm2 (mJ): 86399.99999999946
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0.0
+total embodied carbon footprint (kg CO2): 6.446452858046486
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 304.0
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_50000  *****
+
+----- Visitor Trace: large_Columbus_Circle  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 2406844.0845193677
+total 18650 batteries used daily: 0.0182519192261911
+battery grid carbon footprint (kg CO2): 0.0002540557644770444
+total execution time (ms): 67331740.17818181
+total capacitor energy needed (mJ): 131328000.00000033
+number of capacitor recharges: 0.17510400000000043
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 5.1072
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 60116903.27992575
+total energy harvested per cm2 (mJ): 432000.00000000437
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0.0
+total embodied carbon footprint (kg CO2): 6.446452858046486
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 304.0
+
+
+
+===== Solar Panel Size (cm^2): 611.0  =====
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_5000  *****
+
+----- Visitor Trace: mid_E_72nd  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 15837634.440000117
+total 18650 batteries used daily: 0.12010218127218215
+battery grid carbon footprint (kg CO2): 0.0016717503020000123
+total execution time (ms): 46700400.63818182
+total capacitor energy needed (mJ): 26395199.999999847
+number of capacitor recharges: 0.0351935999999998
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 10.2648
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 42232824.359967165
+total energy harvested per cm2 (mJ): 43199.999999999134
+batteries needed to support two weeks of operation: 0.840714733823019
+18650 battery carbon footprint (kg CO2): 1.681429467646038
+total embodied carbon footprint (kg CO2): 13.285482325692524
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0.0016717503020000123
+----- End of Simulation -----
+solar panel area used (cm^2): 611.0
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_10000  *****
+
+----- Visitor Trace: small_Central_Park_North  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 2152917.8108521607
+total 18650 batteries used daily: 0.016326309725271944
+battery grid carbon footprint (kg CO2): 0.00022725243558995028
+total execution time (ms): 25979966.498181816
+total capacitor energy needed (mJ): 52790399.99999982
+number of capacitor recharges: 0.07038719999999976
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 10.2648
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 24271514.640028097
+total energy harvested per cm2 (mJ): 86399.99999999946
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0.0
+total embodied carbon footprint (kg CO2): 11.604052858046485
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 611.0
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_50000  *****
+
+----- Visitor Trace: large_Columbus_Circle  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: 1673513.083053079
+total 18650 batteries used daily: 0.012690820237306086
+battery grid carbon footprint (kg CO2): 0.00017664860321115836
+total execution time (ms): 67331740.17818181
+total capacitor energy needed (mJ): 263952000.00000018
+number of capacitor recharges: 0.35193600000000025
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): 10.2648
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 60116903.27992575
+total energy harvested per cm2 (mJ): 432000.00000000437
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0.0
+total embodied carbon footprint (kg CO2): 11.604052858046485
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 611.0
+
+
+
+===== Solar Panel Size (cm^2): inf  =====
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_5000  *****
+
+----- Visitor Trace: mid_E_72nd  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: nan
+total 18650 batteries used daily: nan
+battery grid carbon footprint (kg CO2): nan
+total execution time (ms): 46700400.63818182
+total capacitor energy needed (mJ): nan
+number of capacitor recharges: nan
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): inf
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 42232824.359967165
+total energy harvested per cm2 (mJ): 43199.999999999134
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0
+total embodied carbon footprint (kg CO2): 17.763128998034045
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 977.6116749992595
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_10000  *****
+
+----- Visitor Trace: small_Central_Park_North  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: nan
+total 18650 batteries used daily: nan
+battery grid carbon footprint (kg CO2): nan
+total execution time (ms): 25979966.498181816
+total capacitor energy needed (mJ): nan
+number of capacitor recharges: nan
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): inf
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 24271514.640028097
+total energy harvested per cm2 (mJ): 86399.99999999946
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0
+total embodied carbon footprint (kg CO2): 6.058714038051979
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 280.9203083336603
+
+
+
+***** Solar Trace Max Irradiance (microW/cm^2): solar_50000  *****
+
+----- Visitor Trace: large_Columbus_Circle  -----
+
+wireless energy (J): 0.01008
+battery energy needed (mJ) daily: nan
+total 18650 batteries used daily: nan
+battery grid carbon footprint (kg CO2): nan
+total execution time (ms): 67331740.17818181
+total capacitor energy needed (mJ): nan
+number of capacitor recharges: nan
+----- Embodied Carbon Footprint Calculation -----
+board CO2 (kg): 1.2336968580464862
+solar panel CO2 (kg): inf
+capacitor CO2 (kg): 0.1012
+capacitor switch CO2 (kg): 0.004356
+daily energy needed (mJ): 60116903.27992575
+total energy harvested per cm2 (mJ): 432000.00000000437
+batteries needed to support two weeks of operation: 0.0
+18650 battery carbon footprint (kg CO2): 0
+total embodied carbon footprint (kg CO2): 3.6771324300435753
+----- Operational Carbon Footprint Calculation -----
+daily battery grid carbon footprint (kg CO2): 0
+----- End of Simulation -----
+solar panel area used (cm^2): 139.15949833316006
+
+
+
+Exported 0 native figures and numerical evidence to C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\原框架复现_20261209\results\author_v0_locked\fig14_simulate
