@@ -1,0 +1,347 @@
+{
+  "schemaVersion": "presentation-finalization.v1",
+  "finalSha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+  "byteCount": 73940,
+  "packageIntegrity": {
+    "chart_count": 2,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 10,
+    "relationship_part_count": 33,
+    "slide_count": 10,
+    "status": "pass",
+    "exitCode": 0,
+    "findingCount": 0,
+    "warnings": []
+  },
+  "presentationLayout": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {
+        "ppt/embeddings/chart-data-snapshot-001.xlsx": 23,
+        "ppt/slides/charts/embeddings/package.xlsx": 10
+      },
+      "checked_text_script_count": 236,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "微软雅黑"
+      ],
+      "observed_font_use_counts": {
+        "微软雅黑": 236
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "微软雅黑"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "semantic_headings_checked_by_slide": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2
+    },
+    "slide_count": 10,
+    "slide_size_in": [
+      13.3333,
+      7.5
+    ],
+    "speaker_notes_slides_checked": 10,
+    "subtitle_rules": {
+      "checked_slides": 10,
+      "matched_rules": [],
+      "passed": true,
+      "performed": true,
+      "template_sha256": null
+    },
+    "warning_count": 0,
+    "warnings": [],
+    "exitCode": 0,
+    "findingCount": 0,
+    "fontPolicy": {
+      "chart_workbook_text_uses": {
+        "ppt/embeddings/chart-data-snapshot-001.xlsx": 23,
+        "ppt/slides/charts/embeddings/package.xlsx": 10
+      },
+      "checked_text_script_count": 236,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "微软雅黑"
+      ],
+      "observed_font_use_counts": {
+        "微软雅黑": 236
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "微软雅黑"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    }
+  },
+  "fontSelection": {
+    "basis": "reference",
+    "approvedFamilies": [
+      "微软雅黑"
+    ],
+    "scriptFonts": {},
+    "userRequestQuoteSha256": null,
+    "referenceSha256": "edd776258af68d9be34363c3b5ecde91130a65fbb47055996fc2e113b52136c9",
+    "referenceFontsVerifiedInEncodedText": true,
+    "chart_workbook_text_uses": {
+      "ppt/embeddings/chart-data-snapshot-001.xlsx": 23,
+      "ppt/slides/charts/embeddings/package.xlsx": 10
+    },
+    "checked_text_script_count": 236,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "微软雅黑"
+    ],
+    "observed_font_use_counts": {
+      "微软雅黑": 236
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "微软雅黑"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "firstPartyImport": {
+    "performed": true,
+    "passed": true,
+    "slideCount": 10,
+    "sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+    "runtimeNodeModules": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1207-868-0_26.1207.868.0_x64__3k8sg7r9htsxt\\dependencies\\node\\node_modules",
+    "nodeExecutable": "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1207-868-0_26.1207.868.0_x64__3k8sg7r9htsxt\\dependencies\\node\\bin\\node.exe"
+  },
+  "nativeTableArithmetic": {
+    "performed": true,
+    "checked_column_count": 0,
+    "checks": [],
+    "claim_boundary": "Displayed-value arithmetic with rounding tolerance; not source-data verification.",
+    "eligible_table_count": 0,
+    "finding_count": 0,
+    "findings": [],
+    "native_table_count": 4,
+    "passed": true,
+    "schema_version": "presentation-native-table-arithmetic.v1",
+    "skipped_tables": [
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 2,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 4,
+        "table": 1
+      },
+      {
+        "reason": "no_unambiguous_bottom_total",
+        "slide": 5,
+        "table": 1
+      },
+      {
+        "reason": "no_numeric_amounts",
+        "slide": 6,
+        "table": 1
+      }
+    ],
+    "slide_count": 10,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "nativeChartTitles": {
+    "performed": true,
+    "checks": [
+      {
+        "chart": 1,
+        "slide": 5,
+        "status": "absent"
+      },
+      {
+        "chart": 1,
+        "slide": 8,
+        "status": "absent"
+      }
+    ],
+    "finding_count": 0,
+    "findings": [],
+    "native_chart_count": 2,
+    "native_powerpoint_verified": false,
+    "passed": true,
+    "presentation_sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+    "review_items": [],
+    "schema_version": "presentation-native-chart-titles.v1",
+    "slide_count": 10,
+    "source_text_emitted": false,
+    "unresolved_linked_title_count": 0
+  },
+  "sourceDerivedPolicyFlags": [
+    "--expected-slide-size-emu",
+    "12192000,6858000",
+    "--validate-bullet-geometry",
+    "--require-native-table-slide",
+    "2",
+    "--require-native-table-slide",
+    "4",
+    "--require-native-table-slide",
+    "5",
+    "--require-native-table-slide",
+    "6",
+    "--cover-role",
+    "cover",
+    "--require-semantic-heading-punctuation",
+    "--approved-font-family",
+    "微软雅黑",
+    "--check-subtitle-rules"
+  ],
+  "nativeChartValidation": {
+    "detectedOwnerSlides": [
+      5,
+      8
+    ],
+    "detectedChartCount": 2,
+    "targetApplication": "portable",
+    "sourceChartOwnersExplicitlyDeclared": true,
+    "validatorRan": true,
+    "passed": true
+  },
+  "nativeQuantitativeCharts": {
+    "report": {
+      "claim_boundary": "OOXML/workbook structural validation only; source provenance and native PowerPoint opening remain separate checks.",
+      "expected_quantitative_chart_slides": [
+        5,
+        8
+      ],
+      "failed_slide_count": 0,
+      "failed_slides": [],
+      "formal_human_reviewed": false,
+      "native_application_open_verified": false,
+      "package_sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+      "passed": true,
+      "results": [
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "barChart"
+              ],
+              "numeric_cache_point_count": 3,
+              "series_formula_count": 3,
+              "workbook_numeric_cell_count": 3
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 5,
+          "status": "passed"
+        },
+        {
+          "approved_source_figure_exception": false,
+          "charts": [
+            {
+              "cache_reference_ranges_verified": true,
+              "embedded_workbook_count": 1,
+              "embedded_workbook_sheet_count": 1,
+              "native_chart_types": [
+                "scatterChart"
+              ],
+              "numeric_cache_point_count": 20,
+              "series_formula_count": 2,
+              "workbook_numeric_cell_count": 20
+            }
+          ],
+          "failure_codes": [],
+          "native_chart_count": 1,
+          "raster_picture_count": 0,
+          "required_native_chart_count": 1,
+          "slide_number": 8,
+          "status": "passed"
+        }
+      ],
+      "schema_version": "owner-private.quantitative-chart-native-gate.v1",
+      "slide_count": 10,
+      "source_attachments_accessed": false,
+      "validated_slide_count": 2
+    },
+    "exitCode": 0,
+    "validatedSlideCount": 2,
+    "requiredOwnerSlides": [
+      5,
+      8
+    ],
+    "approvedSourceFigureExceptionSlides": []
+  },
+  "chartDataPackaging": {
+    "conversion": "chart_data_snapshot",
+    "converted_chart_count": 1,
+    "converted_charts": [
+      {
+        "chart_part": "ppt/slides/charts/chart2.xml",
+        "owner_slide": 8,
+        "point_count": 10,
+        "series_count": 1,
+        "source_note": "Independent enumeration of all 125 original combinations. Five exact switching costs/carbon values: experiments/results/budget_scan/pareto_switches.json. Duplicate x values encode vertical steps; 310 USD is the display endpoint. Modeled carbon kg CO2e, 1440 days, 6 IPS.",
+        "workbook_part": "ppt/embeddings/chart-data-snapshot-001.xlsx"
+      }
+    ],
+    "detected_chart_owner_slides": [
+      5,
+      8
+    ],
+    "experimental": true,
+    "input_sha256": "b274797fcb0774b0ace36ba8889bf7a8c8fa3e69f2e636ce4f48dc002d44a49c",
+    "new_formulas_describe_snapshot_only": true,
+    "output_bytes": 73940,
+    "output_sha256": "b4374ccb80ce8a2e335f83e006b6dfd46060e30f77eaaf7f14d9770ed1d6b6a8",
+    "portable_chart_validation_passed": true,
+    "portable_validated_owner_slides": [
+      5,
+      8
+    ],
+    "preserved_existing_workbook_chart_count": 1,
+    "preserved_existing_workbook_charts": [
+      {
+        "chart_part": "ppt/slides/charts/chart1.xml",
+        "owner_slide": 5
+      }
+    ],
+    "schema_version": "experimental.literal-chart-workbook-snapshot.v1",
+    "source_formula_required_slides": [],
+    "source_formulas_preserved": false,
+    "source_workbook_preserved": false,
+    "source_workbook_required_slides": []
+  }
+}

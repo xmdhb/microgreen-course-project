@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\实验\scripts\validate_solver.py", line 234, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\实验\scripts\validate_solver.py", line 211, in main
+    r = solve(p, budget, method=method)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\工程\budgetopt\api.py", line 337, in solve
+    state = _equal_share(groups, bound, stats)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\工程\budgetopt\api.py", line 243, in _equal_share
+    base = _chain(groups, lambda item: (item.cost, item.carbon, item.id), stats)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\工程\budgetopt\api.py", line 228, in _chain
+    stats["max_frontier_size"] = max(stats["max_frontier_size"], len(allowed))
+                                                                     ^^^^^^^
+NameError: name 'allowed' is not defined

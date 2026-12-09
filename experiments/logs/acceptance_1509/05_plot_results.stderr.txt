@@ -1,0 +1,4 @@
+C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\实验\scripts\plot_results.py:41: UserWarning: Glyph 8322 (\N{SUBSCRIPT TWO}) missing from font(s) Microsoft YaHei.
+  fig.savefig(folder/f"{name}.png", dpi=200, bbox_inches="tight", pad_inches=.15)
+C:\codex\课程作业\普适计算\2026-11-10_汇报论文选题\预算联合选型_20261209\实验\scripts\plot_results.py:42: UserWarning: Glyph 8322 (\N{SUBSCRIPT TWO}) missing from font(s) Microsoft YaHei.
+  fig.savefig(folder/f"{name}.svg", bbox_inches="tight", pad_inches=.15)

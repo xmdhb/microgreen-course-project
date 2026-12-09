@@ -1,0 +1,41 @@
+COMPLETE original_minimum_bp0_dp0: median=0.0005723, states=156
+COMPLETE original_minimum_bp0_dp1: median=0.0006142, states=26
+COMPLETE original_minimum_bp1_dp0: median=0.0005151, states=16
+COMPLETE original_minimum_bp1_dp1: median=0.0004956, states=16
+COMPLETE original_mid_bp0_dp0: median=0.0005694, states=156
+COMPLETE original_mid_bp0_dp1: median=0.00052, states=26
+COMPLETE original_mid_bp1_dp0: median=0.0005198, states=31
+COMPLETE original_mid_bp1_dp1: median=0.0005248, states=21
+COMPLETE original_sufficient_bp0_dp0: median=0.0005622, states=156
+COMPLETE original_sufficient_bp0_dp1: median=0.0004992, states=26
+COMPLETE original_sufficient_bp1_dp0: median=0.0005157, states=56
+COMPLETE original_sufficient_bp1_dp1: median=0.0005135, states=26
+COMPLETE copied_6x5_bp0_dp0: median=0.0128756, states=19531
+COMPLETE copied_6x5_bp0_dp1: median=0.0010601, states=116
+COMPLETE copied_6x5_bp1_dp0: median=0.001256, states=576
+COMPLETE copied_6x5_bp1_dp1: median=0.0010023, states=106
+COMPLETE copied_8x5_bp0_dp0: median=0.5755131, states=488281
+COMPLETE copied_8x5_bp0_dp1: median=0.0014341, states=226
+COMPLETE copied_8x5_bp1_dp0: median=0.0046201, states=5231
+COMPLETE copied_8x5_bp1_dp1: median=0.0014032, states=201
+SKIP copied_20x5_bp0_dp0: no-dominance bound 119209289550781 > 600000
+COMPLETE copied_20x5_bp0_dp1: median=0.0054552, states=1726
+SKIP copied_20x5_bp1_dp0: no-dominance bound 119209289550781 > 600000
+COMPLETE copied_20x5_bp1_dp1: median=0.005043, states=1471
+COMPLETE strong_6x8_bp0_dp0: median=0.4025003, states=299593
+COMPLETE strong_6x8_bp0_dp1: median=0.0002761, states=49
+COMPLETE strong_6x8_bp1_dp0: median=0.4316328, states=299593
+COMPLETE strong_6x8_bp1_dp1: median=0.000284, states=49
+SKIP strong_12x8_bp0_dp0: no-dominance bound 78536544841 > 600000
+COMPLETE strong_12x8_bp0_dp1: median=0.000564, states=97
+SKIP strong_12x8_bp1_dp0: no-dominance bound 78536544841 > 600000
+COMPLETE strong_12x8_bp1_dp1: median=0.0005495, states=97
+COMPLETE weak_5x5_bp0_dp0: median=0.0032525, states=3906
+COMPLETE weak_5x5_bp0_dp1: median=0.0053197, states=3906
+COMPLETE weak_5x5_bp1_dp0: median=0.003514, states=3906
+COMPLETE weak_5x5_bp1_dp1: median=0.0055022, states=3906
+COMPLETE weak_7x5_bp0_dp0: median=0.1108523, states=97656
+COMPLETE weak_7x5_bp0_dp1: median=0.2024603, states=97656
+COMPLETE weak_7x5_bp1_dp0: median=0.1459939, states=97656
+COMPLETE weak_7x5_bp1_dp1: median=0.208597, states=97656
+{'status': 'pass', 'cases': 10, 'flag_settings': 40, 'complete': 36, 'skipped_size_bound': 4, 'timeout': 0, 'failed': 0, 'objective_mismatches': 0}

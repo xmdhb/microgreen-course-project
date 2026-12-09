@@ -1,0 +1,13 @@
+{
+  "scope": "visual layout review; no claim of hardware measurement",
+  "server_stopped": true,
+  "observations": [
+    "budget controls and summary visible",
+    "equal-share/exact/greedy/reference table visible",
+    "chart and selected configurations visible",
+    "found literal markdown marker and repaired source spacing"
+  ],
+  "budget": "280",
+  "passed": true,
+  "browser": "isolated hidden in-app browser"
+}

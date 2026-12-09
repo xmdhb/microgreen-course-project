@@ -1,0 +1,13 @@
+{
+  "source_files_unchanged": true,
+  "problem_unchanged": true,
+  "solver_sources": {
+    "budgetopt\\api.py": "8d7c5648e6561f41cdf4e363715a7c94f88cd798b25d651b8c8234710ea9e793",
+    "budgetopt\\cli.py": "52f702805c2435453e4fcdb61fd7b3f8e0d8f9a5b2fde4f389dfbd5a6fe9270e",
+    "budgetopt\\generate_case.py": "0513a2b0731e918dab20a801daf4ac7b9665dc616977e35d10de6a03cd239aeb",
+    "budgetopt\\__init__.py": "ca03abe78935a95dd19d69bd88ed3148fec75d6e273326f40e1b4998c080989a",
+    "budgetopt\\tests\\test_budgetopt.py": "ef45f1a345b9d433fecfc1a3692dd2a097971647e840f3294f1ceaa33adac45f"
+  },
+  "problem_sha256": "daa4af81c2bb20c50aab6f9417a642c1a4fa2230cc93bbf79f78b3e293813acd",
+  "status": "pass"
+}

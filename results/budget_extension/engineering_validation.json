@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "started": "2026-12-09T15:33:50.482356+08:00",
+  "finished": "2026-12-09T15:33:51.350646+08:00",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\提交仓库\\microgreen-course-project\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "validation_command_argv": [
+    "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\原框架复现_20261209\\提交仓库\\microgreen-course-project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "budgetopt/tests",
+    "-v"
+  ],
+  "cwd": "C:\\codex\\课程作业\\普适计算\\2026-11-10_汇报论文选题\\预算联合选型_20261209\\验证\\clean_checkout",
+  "exit_code": 0,
+  "test_count": 28,
+  "elapsed_seconds": 0.8593069000635296,
+  "data_rebuild_equal": {
+    "central_park_case.json": true,
+    "cost_audit.json": true,
+    "source_manifest.json": true
+  },
+  "protected_sources_unchanged": true,
+  "source_hashes": [
+    {
+      "relative_path": "MicroGreen/framework/constants.py",
+      "expected_sha256": "f97bb5f927e39bd1f47d0db60c8c03a5f61f64b275b17b2b87df864361706659",
+      "actual_sha256": "f97bb5f927e39bd1f47d0db60c8c03a5f61f64b275b17b2b87df864361706659"
+    },
+    {
+      "relative_path": "MicroGreen/framework/heterogeneousDeployment.py",
+      "expected_sha256": "7e43ca0897bf6e9ce46593890baffa9d79047d9cab3e5de1e2433d2fe2974fc1",
+      "actual_sha256": "7e43ca0897bf6e9ce46593890baffa9d79047d9cab3e5de1e2433d2fe2974fc1"
+    },
+    {
+      "relative_path": "MicroGreen/scripts/case_study_plot.py",
+      "expected_sha256": "b997953606d40abc3303b3d4fe2f60bc58f84378def767921c267415a6bce6a2",
+      "actual_sha256": "b997953606d40abc3303b3d4fe2f60bc58f84378def767921c267415a6bce6a2"
+    },
+    {
+      "relative_path": "results/author_v0_locked/fig14_simulate/tables/results_df.csv",
+      "expected_sha256": "f54a91c5ac52c9d3b3b06e7b54c2c4b2a5d05e16c04e1a8580d8f4dcbf483906",
+      "actual_sha256": "f54a91c5ac52c9d3b3b06e7b54c2c4b2a5d05e16c04e1a8580d8f4dcbf483906"
+    },
+    {
+      "relative_path": "results/author_v0_locked/fig14_plot/tables/filtered_dfs.csv",
+      "expected_sha256": "eb84c2c45c3c4c34163b8232a65c24d540cd5520041d7d322c05fad1c25c18d3",
+      "actual_sha256": "eb84c2c45c3c4c34163b8232a65c24d540cd5520041d7d322c05fad1c25c18d3"
+    }
+  ],
+  "no_dependency_installation": true,
+  "no_baseline_rerun": true,
+  "no_git_commit_or_push": true
+}

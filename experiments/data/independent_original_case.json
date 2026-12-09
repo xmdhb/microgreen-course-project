@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "scenario": {
+    "id": "independent_original_table_audit",
+    "note": "Independent audit fixture only; public solver input remains engineering/data/central_park_case.json",
+    "ips": 6,
+    "deployment_months": 48,
+    "budget_scope": "已定价组件的建模费用预算：板卡/稳压器/太阳能板/电容/开关/四年两批18650；排除缺少作者单价的LoRa与充电电费；分数电池不取整。"
+  },
+  "sites": [
+    {
+      "id": "mid_E_72nd",
+      "name": "mid_E_72nd",
+      "candidates": [
+        {
+          "id": "battery",
+          "cost_usd": "87.16395627190269344",
+          "carbon_kg": "16.620533032799813",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "0.0"
+          },
+          "provenance": {
+            "source_simulation_row": "0",
+            "source_carbon_row": "0"
+          }
+        },
+        {
+          "id": "hybrid_s",
+          "cost_usd": "97.90466978541621888",
+          "carbon_kg": "16.805202812696614",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "74.58"
+          },
+          "provenance": {
+            "source_simulation_row": "3",
+            "source_carbon_row": "1"
+          }
+        },
+        {
+          "id": "hybrid_m",
+          "cost_usd": "119.16312908107554784",
+          "carbon_kg": "17.048569444270775",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "304.0"
+          },
+          "provenance": {
+            "source_simulation_row": "6",
+            "source_carbon_row": "2"
+          }
+        },
+        {
+          "id": "hybrid_l",
+          "cost_usd": "147.6102871482336608",
+          "carbon_kg": "17.37423222821856",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "611.0"
+          },
+          "provenance": {
+            "source_simulation_row": "9",
+            "source_carbon_row": "3"
+          }
+        },
+        {
+          "id": "solar_only",
+          "cost_usd": "181.58116749992595",
+          "carbon_kg": "17.763128998034045",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "977.6116749992595"
+          },
+          "provenance": {
+            "source_simulation_row": "12",
+            "source_carbon_row": "4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "small_Central_Park_North",
+      "name": "small_Central_Park_North",
+      "candidates": [
+        {
+          "id": "battery",
+          "cost_usd": "84.11292540977818176",
+          "carbon_kg": "10.076625377713391",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "0.0"
+          },
+          "provenance": {
+            "source_simulation_row": "1",
+            "source_carbon_row": "5"
+          }
+        },
+        {
+          "id": "hybrid_s",
+          "cost_usd": "94.30635243680521632",
+          "carbon_kg": "9.087464937492863",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "74.58"
+          },
+          "provenance": {
+            "source_simulation_row": "4",
+            "source_carbon_row": "6"
+          }
+        },
+        {
+          "id": "hybrid_m",
+          "cost_usd": "114.22",
+          "carbon_kg": "6.446452858046486",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "304.0"
+          },
+          "provenance": {
+            "source_simulation_row": "7",
+            "source_carbon_row": "7"
+          }
+        },
+        {
+          "id": "hybrid_l",
+          "cost_usd": "144.92",
+          "carbon_kg": "11.604052858046485",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "611.0"
+          },
+          "provenance": {
+            "source_simulation_row": "10",
+            "source_carbon_row": "8"
+          }
+        },
+        {
+          "id": "solar_only",
+          "cost_usd": "111.91203083336603",
+          "carbon_kg": "6.058714038051979",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "280.9203083336603"
+          },
+          "provenance": {
+            "source_simulation_row": "13",
+            "source_carbon_row": "9"
+          }
+        }
+      ]
+    },
+    {
+      "id": "large_Columbus_Circle",
+      "name": "large_Columbus_Circle",
+      "candidates": [
+        {
+          "id": "battery",
+          "cost_usd": "90.20186818235156992",
+          "carbon_kg": "23.136302916694568",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "0.0"
+          },
+          "provenance": {
+            "source_simulation_row": "2",
+            "source_carbon_row": "10"
+          }
+        },
+        {
+          "id": "hybrid_s",
+          "cost_usd": "96.01700331748665024",
+          "carbon_kg": "12.7565007156248",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "74.58"
+          },
+          "provenance": {
+            "source_simulation_row": "5",
+            "source_carbon_row": "11"
+          }
+        },
+        {
+          "id": "hybrid_m",
+          "cost_usd": "114.22",
+          "carbon_kg": "6.446452858046486",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "304.0"
+          },
+          "provenance": {
+            "source_simulation_row": "8",
+            "source_carbon_row": "12"
+          }
+        },
+        {
+          "id": "hybrid_l",
+          "cost_usd": "144.92",
+          "carbon_kg": "11.604052858046485",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "611.0"
+          },
+          "provenance": {
+            "source_simulation_row": "11",
+            "source_carbon_row": "13"
+          }
+        },
+        {
+          "id": "solar_only",
+          "cost_usd": "97.735949833316006",
+          "carbon_kg": "3.6771324300435753",
+          "feasible": true,
+          "configuration": {
+            "solar_panel_area_cm2": "139.15949833316006"
+          },
+          "provenance": {
+            "source_simulation_row": "14",
+            "source_carbon_row": "14"
+          }
+        }
+      ]
+    }
+  ]
+}
